@@ -1,0 +1,170 @@
+
+:root {
+  --motion-on: 1;
+
+  
+  --sp-1: 4px;  --sp-2: 8.5px;  --sp-3: 13px; --sp-4: 17px; --sp-5: 21px; --sp-6: 26px; --sp-8: 34px;
+  --stage-inset: var(--sp-4);   
+  --sp-10: 43px; --sp-12: 51px; --sp-14: 60px; --sp-15: 64px; --sp-16: 68px; --sp-20: 86px; --sp-32: 137px; --sp-48: 205px;
+
+  
+  --container: 1200px;          
+  --container-wide: 1360px;     
+  --gutter: 120px;              
+  --gutter-nav: 40px;
+  --gutter-phone: 19.2px;       
+  --grid-cols: 12;
+  --grid-gap: 17px;             
+  --grid-gap-cards: 21px;       
+  --header-h: 60px;             
+  --measure-text: calc(75 * var(--char-w, 7.7px)); 
+
+  
+  --section-gap: 137px;         
+  --section-gap-about: 128px;   
+  --section-gap-footer: 205px;  
+  --section-gap-hero: 68px;     
+  --head-gap: 43px;             
+  --head-gap-lg: 86px;          
+  --head-stack: 17px;           
+  --cta-stack: 17px;            
+  --card-pad: 21px;             
+  --panel-head-h: 40px;         
+
+  
+  --fs-display: 65px; --lh-display: 65px; --ls-display: calc(-0.025em + var(--track-head, 0em));   
+  --fs-h1: 52px;      --lh-h1: 58px;      --ls-h1: calc(-0.021em + var(--track-head, 0em));        
+  --fs-h2-xl: 50px;   --lh-h2-xl: 55px;   --ls-h2-xl: calc(-0.02em + var(--track-head, 0em));      
+  --fs-h2: 36px;      --lh-h2: 42px;      --ls-h2: calc(-0.013em + var(--track-head, 0em));        
+  --fs-title: 25px;   --lh-title: 32px;   --ls-title: 0;            
+  --fs-lead: 20px;    --lh-lead: 26px;    --ls-lead: calc(0.009em * var(--track-k, 1));       
+  --fs-h3: 18px;      --lh-h3: 24px;      --ls-h3: calc(0.014em * var(--track-k, 1));         
+  --fs-body: 16px;    --lh-body: 22px;    --ls-body: calc(0.021em * var(--track-k, 1));       
+  --fs-ui: 14px;      --lh-ui: 18px;      --ls-ui: calc(0.03em * var(--track-k, 1));          
+  --fs-small: 12px;   --lh-small: 16px;   --ls-small: calc(0.042em * var(--track-k, 1));      
+  --fs-micro: 11px;   --lh-micro: 15px;   --ls-micro: calc(0.044em * var(--track-k, 1));      
+  
+  --fs-label: 12px;    --lh-label: 16px;    --ls-label: 0.056em;    
+  --fs-label-sm: 11px; --lh-label-sm: 16px; --ls-label-sm: 0.061em; 
+  --fs-label-xs: 10px; --lh-label-xs: 14px; --ls-label-xs: 0.068em; 
+  --label-font: var(--font-mono); --label-case: uppercase;        
+  --fs-code: 12px;     --lh-code: 14.4px;   --ls-code: 0;           
+  --fs-code-lg: 13px;  --lh-code-lg: 15.6px;                        
+  --fs-ascii: 12px;    --lh-ascii: 12px;                            
+  --fs-ascii-lg: 20px; --lh-ascii-lg: 26px;                         
+
+  
+  --r-xs: calc(1px * var(--round));   
+  --r-sm: calc(2px * var(--round));   
+  --r: calc(4px * var(--round));      
+  --r-pill: 999px;                    
+
+  
+  --line-w: 1px;                      
+  --focus-w: 2px;                     
+
+  
+  --btn-h: 32px;       --btn-pad-x: 12px;   
+  --btn-h-lg: 40px;    --btn-pad-x-lg: 16px;
+  --btn-h-xs: 24px;    --btn-pad-x-xs: 8px; 
+  --field-h: 40px;     --field-pad-x: 12px; 
+  --badge-h: 16px;     --badge-pad: 1px 2px;
+  --fig-pad: 2px 4px;                       
+  --ebenen-main-w: 440px;  
+  --ebenen-sat-w: 260px;   
+  --kurve-h: 200px;        
+  --quote-min-w: 340px;    
+  --row-mini-h: 36px;      
+  --font-unit: var(--font-text); --ls-unit: var(--ls-ui);   
+  --icon-cap: square; --icon-join: miter;   
+  --icon: 16px;        --icon-sm: 12px;     --icon-lg: 20px;     
+  --icon-stroke: 1.5px;                     
+  --tab-h: 40px;
+
+  
+  --dur-hover: calc(0ms * var(--motion-on));      
+  --dur-fast: calc(100ms * var(--motion-on));     
+  --dur-base: calc(150ms * var(--motion-on));     
+  --dur-menu: calc(200ms * var(--motion-on));     
+  --dur-menu-size: calc(250ms * var(--motion-on));
+  --dur-accordion: calc(300ms * var(--motion-on));
+  --dur-swap: calc(300ms * var(--motion-on));     
+  --dur-enter-g: calc(350ms * var(--motion-on));  
+  --dur-crossfade: calc(1000ms * var(--motion-on)); 
+  --dur-ping: calc(2000ms * var(--motion-on));    
+  --dur-caret: calc(800ms * var(--motion-on));    
+  --dur-autoplay: 4000ms;                         
+  --marquee-speed: 20;                            
+  --tab-shift: 8px;                               
+  --enter-y: 0px;                                 
+  --enter-blur: 0px;                              
+  --enter-stagger: 150ms;                         
+  
+  --dur-reveal: calc(500ms * var(--motion-on));   
+  --reveal-rise: 8px;                             
+  --reveal-stagger: 80ms;                         
+  
+  --takt-ereignis: 3200ms;                        
+  --takt-zeiger: 2400ms;                          
+  --takt-lesen: 2000ms;                           
+  --takt-fuell: 1600ms;                           
+  
+  --dur-enter-art: 600ms;     
+  --art-step-d2: 80ms;        
+  --dur-aufbau: 600ms;        
+  --textur-deckung: .42;      
+  --art-step-noise: 160ms;    
+  --art-step-cell: 240ms;     
+  --art-step-type: 600ms;     
+  --art-step-trace: 1800ms;   
+  --ease-base: cubic-bezier(.4, 0, .2, 1);        
+  --ease-out: ease-out;                           
+  --ease-menu: cubic-bezier(0, 0, .2, 1);         
+  --ease-accordion: cubic-bezier(.87, 0, .13, 1); 
+  --ease-step: steps(5, end);                     
+  --ease-linear: linear;                          
+}
+@media (prefers-reduced-motion: reduce) { :root { --motion-on: 0; } }
+@media (max-width: 767px) {
+  :root {
+    --gutter: var(--gutter-phone);  
+    --stage-inset: var(--sp-3);     
+    --section-gap: 86px;            
+    --section-gap-footer: 120px;    
+    --section-gap-about: 68px;      
+    --cta-stack: 39px;              
+    --fs-display: 36px; --lh-display: 42px; --ls-display: calc(-0.013em + var(--track-head, 0em));  
+    --fs-h1: 36px;      --lh-h1: 42px;      --ls-h1: calc(-0.013em + var(--track-head, 0em));
+    --fs-h2-xl: 25px;   --lh-h2-xl: 32px;   --ls-h2-xl: 0;          
+    --fs-h2: 25px;      --lh-h2: 32px;      --ls-h2: 0;
+    --fs-title: 20px;   --lh-title: 26px;   
+  }
+}
+
+
+[data-label="text"] {
+  --label-font: var(--font-text); --label-case: none;
+  --fs-label-sm: var(--fs-small); --lh-label-sm: var(--lh-small); --fs-label-xs: var(--fs-small); --lh-label-xs: var(--lh-small);
+  --ls-label: var(--ls-small); --ls-label-sm: var(--ls-small); --ls-label-xs: var(--ls-small);
+  --mono-features: normal;
+  --badge-h: calc(var(--lh-small) + 4px); --badge-pad: 2px 6px;   
+}
+
+
+
+:root {
+  --ls-display: var(--lw-text-kopf, 0em);
+  --ls-h1: var(--lw-text-kopf, 0em);
+  --ls-h2-xl: var(--lw-text-kopf, 0em);
+  --ls-h2: var(--lw-text-kopf, 0em);
+  --ls-title: var(--lw-text-kopf, 0em);
+  --ls-lead: var(--lw-text-text, 0em);
+  --ls-h3: var(--lw-text-text, 0em);
+  --ls-body: var(--lw-text-text, 0em);
+  --ls-ui: var(--lw-text-text, 0em);
+  --ls-small: var(--lw-text-text, 0em);
+  --ls-micro: var(--lw-text-text, 0em);
+}
+:where(h1, h2, h3, h4, h5, h6) { letter-spacing: var(--lw-text-kopf, normal); }
+:where(p, li, a, button, label, td, th, dd, dt, figcaption, small, blockquote, input, textarea, select, span, div, b, strong, em, i):where(:not(:is(h1, h2, h3, h4, h5, h6, [class*="label"], [class*="eyebrow"], [class*="caps"], [class*="kicker"], [class*="badge"], [class*="tag"], [class*="chip"], [class*="logo"], [class*="wordmark"]) *)) { letter-spacing: var(--lw-text-text, normal); }
+

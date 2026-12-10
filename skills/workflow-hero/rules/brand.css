@@ -1,0 +1,152 @@
+/* =====================================================================
+   brand.css – the brand layer of the Workflow style: colors, fonts, shape.
+   Load it BEFORE rules/tokens.css. Every color of the style is set here,
+   once for light (first block) and once for dark (second block); tokens.css
+   only derives roles from these values.
+   To make your own brand: change the values below (recipe: rules/DESIGN.md
+   §1.2), keep the variable names. Fonts: rules/FONTS.md.
+   ⚑ = a stricter value than the reference had, for contrast.
+   ===================================================================== */
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Figtree:wght@400;500;600&family=Albert+Sans:wght@400;500;600&family=Instrument+Sans:wght@400;500;600&family=Host+Grotesk:wght@400;500;600&display=swap");   /* Head font plus three alternatives loaded: the browser only downloads the family --font-head actually uses */
+
+/* LIGHT block: on :root AND on every art island (same selector list as the color block in tokens.css), so content on
+   brand art keeps its light-mode colors in dark mode. */
+:root, .k-on-art, :has(> .k-wash), :has(> .k-blobs) {
+  /* Fonts (rules/FONTS.md; only families from rules/allowed-fonts.txt) */
+  --font-head: "Figtree", "Geist", system-ui, sans-serif;  /* default head font */
+  /* Alternative head font – swap with the line above:
+  --font-head: "Albert Sans", "Geist", system-ui, sans-serif;   +1.8 % wider, same gray value; also "Instrument Sans" (+1.5 %) or "Host Grotesk" (+0.7 %, darker) */
+  --font-text: "Geist", system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+  --head-weight: 500;          /* all heads */
+  --head-weight-strong: 600;   /* small product-card titles, counters */
+  --stat-weight: 400;          /* mono figure */
+  --head-tracking: -0.025em;   /* display, H1, H2 */
+
+  /* Shape */
+  --round: 1;                  /* radii 10 / 8 / 6 px */
+  --label-case: none;          /* labels (eyebrow, badge, tag, tile label, breadcrumb): none | uppercase – with uppercase also set --label-tracking (e.g. 0.06em) */
+  --label-tracking: var(--lw-text-text, normal);
+  --shade: #000000;            /* shadow color */
+
+  /* Neutral tint – ONE knob for the whole gray ramp (light + dark). Hue in degrees (OKLCH h), chroma (OKLCH C, useful
+     0.004–0.015). 0 = as delivered. Set the gray hex values below to the same hue when you change it (rules/DESIGN.md §1.2). */
+  --neutral-tint-hue: 0;
+  --neutral-tint-chroma: 0;
+
+  /* Surfaces */
+  --page: #FFFFFF;             /* page ground, 41 % of the area */
+  --background: #FDFDFD;       /* secondary ground, field surface 23 % */
+  --surface-subtle: #F4F4F7;   /* stage, tile, form and closing card 16 % */
+  --surface-hover: #F3F3F6;    /* tile hover, a touch darker */
+  --section-bg: #FCFCFE;       /* section change */
+  --muted: #F6F6F6;            /* chips, row hover, burger surface */
+  --hairline: #E4E4EA;         /* badge edge, indicator */
+
+  /* Text */
+  --ink: #161719;              /* text, primary surface, dark band · 17.6:1 */
+  --ink-hover: #2A2B2E;        /* surface on dark */
+  --text-body-muted: #52525B;  /* descriptions, pills · 6.3:1 */
+  --text-subtle: #5F5F68;      /* ⚑ meta, inactive · 4.8:1 on #F6F6F9 */
+  --inverse-muted: #A7A7B1;    /* text-3 on dark · 6.3:1 */
+
+  /* Accent (function only: focus) */
+  --accent: #0095FC;
+
+  /* Primary button (roles; default: ink with page color) */
+  --primary: var(--ink);       /* primary button surface */
+  --on-primary: var(--page);   /* text on the primary button */
+
+  /* Status */
+  --danger: #EF2036;  --danger-text: #C81229;   /* ⚑ required star / error text 5.2:1 on #F6F6F9 */
+  --success: #00AA52; --success-text: #017C2A;  /* check circle (graphic ≥ 3:1) / text 5.1:1 */
+  --warning: #D68014; --warning-text: #965305;
+  --mention-text: #1869C0; --mention-bg: #EDFAFF;
+
+  /* Graphic palette (pastel): ONLY in graphics, mocks, avatars, icon tiles.
+     Role names --g-1 … --g-8 (each with -light/-dark); color names are aliases only. */
+  --g-1: #0095FC; --g-1-light: #C0E3FF; --g-1-dark: #1B7BDA;   /* blue */
+  --g-2: #7065DD; --g-2-light: #D5D1FF; --g-2-dark: #5857C2;   /* purple */
+  --g-3: #E651A9; --g-3-light: #FFD0EC; --g-3-dark: #C0005E;   /* pink */
+  --g-4: #F4614A; --g-4-light: #FFBDAB; --g-4-dark: #D9533B;   /* orange */
+  --g-5: #FFC53E; --g-5-light: #FFF196; --g-5-dark: #411E06;   /* yellow */
+  --g-6: #2DD18A; --g-6-light: #64ECAB; --g-6-dark: #2DC45D;   /* green */
+  --g-7: #FF5EB5; --g-8: #C583FC; --g-soft: #E7D2FF; --g-wash: #FFFDF9;
+  --g-blue: var(--g-1); --g-purple: var(--g-2); --g-pink: var(--g-3);
+  --g-orange: var(--g-4); --g-yellow: var(--g-5); --g-green: var(--g-6);
+
+  /* Art (pastel wash, gradients): stays as in light mode in BOTH modes – never set it in the dark block.
+     Text on art only via --on-art* (tokens.css derives --on-art-2). */
+  --art-base: #FDFDFD;  --art-hi: #FFFFFF;
+  --art-1: #C0E3FF; --art-2: #D5D1FF; --art-3: #FFD0EC; --art-4: #FFBDAB; --art-5: #FFF196; --art-6: #64ECAB; --art-soft: #E7D2FF;
+  --on-art: #161719;  --on-art-3: #5D5D66;
+  /* Objects (device frame, photo base, captions on video): stay dark in both modes – never set them in the dark block */
+  --object: #161719;  --object-raised: #2A2B2E;  --on-object: #FFFFFF;  --on-object-3: #9D9DA7;
+
+  /* Chart colors (order = series 1–6) */
+  --chart-1: #3591F7; --chart-2: #FF5C2A; --chart-3: #FFD53D;
+  --chart-4: #FF4FC9; --chart-5: #7C71FE; --chart-6: #48C2FF;
+  /* tracking:start – generated per font from the measured tracking table (one curve per font and size); do not edit by hand */
+  --lw-head-kopf: calc(0.028em - 0.064 * max(0px, 1em - 12px) + 0.006 * max(0px, 1em - 16px) - 0.024 * max(0px, 1em - 32px) + 0.02 * max(0px, 1em - 72px)); --lw-head-text: calc(0.028em - 0.064 * max(0px, 1em - 12px) + 0.006 * max(0px, 1em - 16px) - 0.024 * max(0px, 1em - 32px) + 0.02 * max(0px, 1em - 72px));   /* Figtree */
+  --lw-text-kopf: calc(0.015em - 0.06 * max(0px, 1em - 12px) + 0.005 * max(0px, 1em - 16px) - 0.0214 * max(0px, 1em - 32px) + 0.0184 * max(0px, 1em - 72px)); --lw-text-text: calc(0.015em - 0.06 * max(0px, 1em - 12px) + 0.005 * max(0px, 1em - 16px) - 0.0214 * max(0px, 1em - 32px) + 0.0184 * max(0px, 1em - 72px));   /* Geist */
+  --lw-mono-kopf: calc(0.005em - 0.02 * max(0px, 1em - 12px) - 0.009 * max(0px, 1em - 16px) - 0.0114 * max(0px, 1em - 32px) + 0.0104 * max(0px, 1em - 72px)); --lw-mono-text: calc(0.005em - 0.02 * max(0px, 1em - 12px) - 0.009 * max(0px, 1em - 16px) - 0.0114 * max(0px, 1em - 32px) + 0.0104 * max(0px, 1em - 72px));   /* Geist Mono */
+  --head-tracking: var(--lw-head-kopf);   /* former hand correction for the previous font, replaced by the table */
+  /* tracking:end */
+}
+
+/* DARK block – the only place for dark-mode colors. Applies to html[data-modus="dunkel"]; rules/head.html sets that
+   attribute when the visitor's system is dark and the page sets no mode (a page that forces light sets data-modus="hell"). */
+:root[data-modus="dunkel"] {
+  /* Dark mode never inverts; the depth order stays: card/raised above page, sunk surfaces (ground, section, chip,
+     stage, tile) darker. Neutrals almost achromatic in the hue of the ink. Bands that are dark in light mode turn LIGHT
+     here, so they still stand out. Objects (--object*) and art (--art*) live only in the light block and stay the same.
+     Status/accent: same hue, lightness raised until text is ≥ 4.5:1 on the card. Graphic palette: same hues, muted. */
+  color-scheme: dark;
+  --page: #111112;  --card: #1B1B1C;  --background: #0F0F10;  --section-bg: #0D0D0E;  --muted: #0B0B0C;
+  --surface-subtle: #080809;  --surface-hover: #060607;  --hairline: color-mix(in srgb, var(--ink) 10%, var(--card));
+  --ink: #ECEDEF;  --ink-hover: #D1D2D4;  --text-body-muted: #CFD0D2;  --text-subtle: #B6B7B9;  --inverse-muted: #4E4E56;
+  --accent: #2B9EFF;
+  --danger: #D1574D; --danger-text: #EF7371;  --success: #34A64C; --success-text: #47AB59;
+  --warning: #D68014; --warning-text: #D0884B;  --mention-text: #5CA9F4; --mention-bg: #122C4A;
+  --g-1: #46A7FF; --g-1-light: #19375A; --g-1-dark: #AFDDFF;
+  --g-2: #9595F0; --g-2-light: #313056; --g-2-dark: #CDD3FF;
+  --g-3: #E677B4; --g-3-light: #4D263F; --g-3-dark: #FFC2E0;
+  --g-4: #E97F62; --g-4-light: #52271B; --g-4-dark: #FFC6B9;
+  --g-5: #FBC653; --g-5-light: #463301; --g-5-dark: #F0D39B;
+  --g-6: #64C993; --g-6-light: #154025; --g-6-dark: #B0E6C7;
+  --g-7: #F275B7; --g-8: #C08CEC; --g-soft: #3C2A4B; --g-wash: #1D1912;
+  --chart-1: #4DA7F9; --chart-2: #FA733B; --chart-3: #F8D959; --chart-4: #F65BCF; --chart-5: #8C93FF; --chart-6: #63C0FA;
+  /* derived roles from tokens.css that need other shares in the dark (selector (0,2,0) beats :root) */
+  --line: color-mix(in srgb, var(--ink) 7%, transparent);   /* contour parity: line on card/page 1.18:1 as in light mode */
+  --mock-tint-4: 30%;   /* tone edge (note box) visible as in light mode */
+  --guide-line: color-mix(in srgb, var(--ink) 7%, transparent);   /* like --line */
+  --line-input: color-mix(in srgb, var(--ink) 10.5%, transparent);   /* field edge 1.28:1 as in light mode */
+  --line-strong: color-mix(in srgb, var(--ink) 25%, transparent);   /* underline, wire, quote rule: 2.05:1 as in light mode */
+  --line-control: color-mix(in srgb, var(--ink) 39.5%, transparent);   /* checkbox/switch 3.3:1 (≥ 3:1) */
+  --sunk-line-input: color-mix(in srgb, var(--ink) 7.6%, transparent);   /* field on a sunk surface: 1.18:1 as in light mode */
+  --line-flat: color-mix(in srgb, var(--ink) 7%, transparent);   /* = --line */
+  --sunk-line-share: 10.5%;
+  --hairline-raised: color-mix(in srgb, var(--ink) 10%, var(--card));   /* = --hairline (reset) */
+  --sunk-ring-raised: color-mix(in srgb, var(--ink) 4%, transparent);   /* = --sunk-ring */   /* share of --sunk-line (for the reset in raised surfaces on the stage) */
+  --raised-line-input: color-mix(in srgb, var(--ink) 15.8%, transparent);   /* field in a card: must beat the lighter card by 1.28:1 */
+  --hairline-sunk: color-mix(in srgb, var(--ink) 6.3%, var(--card));   /* badge on the stage 1.18:1 */
+  --dline-raised: color-mix(in srgb, var(--on-dark) 7.6%, var(--dark));   /* secondary button on the light band 1.18:1 */
+  --mock-gray-1: color-mix(in srgb, #000000 28%, transparent);  --mock-gray-2: color-mix(in srgb, #000000 40%, transparent);   /* mock wells darker than their surface */
+  /* band roles flip: band light, text dark, a card on the band lighter than the band */
+  --tint-base: var(--surface-hover);  --tint-ring: transparent;   /* no line around tinted wells, as in light mode */
+  --dark: #E7E7EB;  --dark-raised: #FAFAFD;  --on-dark: #0F1012;  --on-dark-3: #4E4E56;
+  --dark-card: color-mix(in srgb, #FFFFFF 55%, transparent);  --dark-hover: color-mix(in srgb, #FFFFFF 70%, transparent);
+  --dline-input: color-mix(in srgb, var(--on-dark) 55%, transparent);
+  --dline: color-mix(in srgb, var(--on-dark) 20%, var(--dark));   /* hairline on the (flipped, light) band, opaque from the band: 1.53:1 as in light mode */
+  --mono-filter: brightness(0) invert(1);  --cert-filter-page: grayscale(1) brightness(0) invert(1);
+  /* Contours and depth as in light mode, carried over: an opaque ring --ring (lighter than the card, visible against
+     the ground AND an overlapping card) + the same shadow stack with black at ~5× opacity (otherwise invisible on dark). */
+  --ring: color-mix(in srgb, var(--ink) 6.3%, var(--card));   /* raised surface: opaque ring from the card, 1.18:1 against the card */
+  --sunk-ring: color-mix(in srgb, var(--ink) 4%, transparent);   /* sunk surface (stage, tile, well): outer ring over the ground, contour 1.05–1.1:1 */
+  --sunk-line: color-mix(in srgb, var(--ink) 10.5%, transparent);   /* edge ON a sunk surface: must beat the lighter side by 1.15:1 */
+  --shadow-floating-2xs: var(--sh-ring), 0 1px 1px -0.5px color-mix(in srgb, var(--shade) 6%, transparent), 0 3px 3px -1.5px color-mix(in srgb, var(--shade) 4%, transparent), 0 6px 6px -3px color-mix(in srgb, var(--shade) 4%, transparent);
+  --shadow-floating-xs: var(--sh-ring), 0 1px 1px -0.5px color-mix(in srgb, var(--shade) 8%, transparent), 0 3px 3px -1.5px color-mix(in srgb, var(--shade) 8%, transparent), 0 6px 6px -3px color-mix(in srgb, var(--shade) 6%, transparent), 0 12px 12px -6px color-mix(in srgb, var(--shade) 6%, transparent), 0 24px 24px -12px color-mix(in srgb, var(--shade) 6%, transparent);
+  --shadow-floating-sm: var(--sh-ring), 0 1px 1px -0.5px color-mix(in srgb, var(--shade) 12%, transparent), 0 3px 3px -1.5px color-mix(in srgb, var(--shade) 12%, transparent), 0 6px 6px -3px color-mix(in srgb, var(--shade) 10%, transparent), 0 12px 12px -6px color-mix(in srgb, var(--shade) 10%, transparent), 0 24px 24px -12px color-mix(in srgb, var(--shade) 10%, transparent);
+  --shadow-floating: var(--sh-ring), 0 1px 1px -0.5px color-mix(in srgb, var(--shade) 24%, transparent), 0 3px 3px -1.5px color-mix(in srgb, var(--shade) 24%, transparent), 0 6px 6px -3px color-mix(in srgb, var(--shade) 18%, transparent), 0 12px 12px -6px color-mix(in srgb, var(--shade) 18%, transparent), 0 24px 24px -12px color-mix(in srgb, var(--shade) 18%, transparent);
+  --shadow-field: 0 1px 2px color-mix(in srgb, var(--shade) 24%, transparent);
+}

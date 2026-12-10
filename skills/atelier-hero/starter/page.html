@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(d){if(!d.hasAttribute("data-modus")&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)d.setAttribute("data-modus","dunkel");})(document.documentElement);</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stridewell – online fitness coaching</title>
+<meta name="description" content="A personal training plan that adapts every week, a certified coach you can message and simple nutrition guidance. Start your 7-day free trial.">
+<link rel="stylesheet" href="brand.css">
+<link rel="stylesheet" href="kit/rules/tokens.css">
+<link rel="stylesheet" href="kit/components/components.css">
+<link rel="stylesheet" href="kit/sections/sections.css">
+<style>
+  /* Page CSS: role tokens only. */
+  /* Free art slot whose object sits in the flow (height from content, not a fixed px height). */
+  .x-artflow { display: grid; place-items: center; padding: var(--g-stage-pad-t) var(--g-stage-pad-x) var(--g-stage-pad-b); border-radius: var(--r); }
+  .x-artflow > .k-mini { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; width: 100%; min-width: 0; }
+  /* Feature card icon: the card has no icon slot. */
+  .x-ficon { width: var(--icon); height: var(--icon); color: var(--k-text); }
+  /* Hero quiet link under the primary action. */
+  .m-t1__copy .k-cta-link { margin-top: var(--stack-min); }
+</style>
+<script src="kit/components/components.js" defer></script>
+<script src="kit/sections/js/sections.js" defer></script>
+</head>
+<body>
+<!-- Starter one-pager: replace every text, name and value with the user's product; keep classes and structure. -->
+
+<!-- ============ HERO ============ -->
+<section class="m-section m-t1 k-on-dark" id="start" data-muster="t1" data-pad="hero" data-bg="dark" data-label="text"
+  data-muster-grund="T1 dark split: promise + one action (free trial) + the product at work; base light hero considered – the dark stage carries the workout scene better. Art: verlauf (no user image). Second goal (quiz) as nav button + quiet link, not a second primary.">
+  <nav class="k-nav" aria-label="Main">
+    <a class="k-nav__brand" href="#start"><svg class="k-glyph" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M3 1h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm2.5 13.5 4.6-9h2.6l-4.6 9H5.5Zm5.2 0 3-5.8h2.6l-3 5.8h-2.6Z"/></svg> Stridewell</a>
+    <ul class="k-nav__links">
+      <li><a class="k-nav__link" href="#so-gehts">How it works</a></li>
+      <li><a class="k-nav__link" href="#programme">Programs</a></li>
+      <li><a class="k-nav__link" href="#coaches">Coaches</a></li>
+      <li><a class="k-nav__link" href="#preise">Pricing</a></li>
+      <li><a class="k-nav__link" href="#fragen">FAQ</a></li>
+    </ul>
+    <div class="k-nav__end"><a class="k-btn k-btn--secondary" href="#quiz">Take the 2-min quiz</a><button class="k-icon-btn k-nav__burger" type="button" aria-label="Menu" aria-expanded="false"><svg class="k-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></button></div>
+    <div class="k-nav__sheet"><a class="k-nav__link" href="#so-gehts">How it works</a><a class="k-nav__link" href="#programme">Programs</a><a class="k-nav__link" href="#coaches">Coaches</a><a class="k-nav__link" href="#preise">Pricing</a><a class="k-btn k-btn--secondary" href="#quiz">Take the 2-min quiz</a></div>
+  </nav>
+  <div class="m-t1__grid">
+    <div class="m-t1__copy">
+      <h1 class="k-display">Training that adapts to your week.</h1>
+      <p class="m-t1__text">A personal plan that updates every Sunday, a certified coach you can message in the app and simple nutrition guidance. Workouts take 20–45 minutes, at home or in the gym.</p>
+      <a class="k-btn k-btn--primary" href="#preise">Start free trial</a>
+      <a class="k-cta-link" href="#quiz">Or take the 2-minute quiz <svg class="k-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+    <!-- Scene: SEE a workout running today and the plan updating itself; native = workout timer + push notice from the app -->
+    <div class="m-t1__art k-art" data-art="verlauf" data-art-tex data-tone="1" data-grafik>
+      <div class="k-art__mock k-mini" data-anker="mitte">
+        <div class="k-nscene" data-k-play>
+          <div class="k-nscene__inner">
+            <div class="k-nscene__main">
+              <div class="k-fcard k-timer" data-reveal>
+                <div class="k-fcard__head"><p class="k-fcard__title">Goblet squat</p><p class="k-fcard__meta">Strength · week 3</p></div>
+                <div class="k-timer__dial">
+                  <svg class="k-timer__svg" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><circle class="k-timer__track" cx="60" cy="60" r="54" pathLength="100"/><circle class="k-timer__arc" cx="60" cy="60" r="54" pathLength="100" style="--p:55"/></svg>
+                  <div class="k-timer__centre"><span class="k-timer__time" role="timer" data-k-loop data-k-count>00:40</span><span class="k-timer__unit">left in this set</span></div>
+                </div>
+                <div class="k-timer__sets"><p class="k-timer__set">Set 2 of 3</p><span class="k-timer__pips" style="--n:3" aria-hidden="true"><i class="is-done"></i><i class="is-now"></i><i></i></span></div>
+                <p class="k-fcard__note">Next: rest 60 s, then push-ups</p>
+              </div>
+            </div>
+            <div class="k-nscene__sat">
+              <div class="k-notice" data-reveal>
+                <span class="k-notice__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg></span>
+                <div class="k-notice__body"><p class="k-notice__title">Next week's plan is ready</p><p class="k-notice__text">Squats go up to 14 kg</p></div>
+                <time class="k-notice__time">Sun</time>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main>
+
+<!-- ============ HOW IT WORKS ============ -->
+
+
+<!-- ============ PROGRAMS ============ -->
+
+
+<!-- ============ COACH CHAT ============ -->
+
+
+<!-- ============ APP FEATURES ============ -->
+<section class="m-section" id="app" data-muster="abgeleitet"
+  data-grammatik="K-links + G-raster(5 → 3 + 2, k-grid) + object(k-card with icon, title, text) + surface(page) + motion(none) + density(≤ 20 W. per card)"
+  data-muster-grund="features without a scene each → head + k-grid of cards (BAUANLEITUNG table); T5 tabs considered – already used for programs and these points are small; T14 index needs many entries.">
+  <div class="m-wrap">
+    <header class="m-head k-head"><p class="k-eyebrow">In the app</p><h2 class="k-h2 k-head__title">Everything you need to keep going.</h2></header>
+    <div class="k-grid m-object">
+      <article class="k-card"><div class="k-card__body"><svg class="k-icon x-ficon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"/><circle cx="12" cy="12" r="10"/></svg><h3 class="k-card__title">A video for every exercise</h3><p class="k-card__text">Watch each move before you do it, so your form is right from the first rep.</p></div></article>
+      <article class="k-card"><div class="k-card__body"><svg class="k-icon x-ficon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></svg><h3 class="k-card__title">Weekly check-in</h3><p class="k-card__text">Once a week your coach looks at how training went and what comes next.</p></div></article>
+      <article class="k-card"><div class="k-card__body"><svg class="k-icon x-ficon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></svg><h3 class="k-card__title">Progress you can see</h3><p class="k-card__text">Weights, runs, body measurements and streaks, all in one place.</p></div></article>
+      <article class="k-card"><div class="k-card__body"><svg class="k-icon x-ficon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20h.01"/><path d="M8.5 16.429a5 5 0 0 1 7 0"/><path d="M5 12.859a10 10 0 0 1 5.17-2.69"/><path d="M19 12.859a10 10 0 0 0-2.007-1.523"/><path d="M2 8.82a15 15 0 0 1 4.177-2.643"/><path d="M22 8.82a15 15 0 0 0-11.288-3.764"/><path d="m2 2 20 20"/></svg><h3 class="k-card__title">Works offline</h3><p class="k-card__text">Download your workouts and train without a signal.</p></div></article>
+      <article class="k-card"><div class="k-card__body"><svg class="k-icon x-ficon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/><path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></svg><h3 class="k-card__title">Pulsebook and Stridelog</h3><p class="k-card__text">Your workouts sync with the health app you already use.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESULTS ============ -->
+
+
+<!-- ============ MEMBER STORIES ============ -->
+<section class="m-section m-t7" id="stimmen" data-muster="t7"
+  data-muster-grund="T7 quote slider, 4 quotes (3+ → slider), own head because no T6 precedes it: several named members of similar weight; T6 story panel considered – no single story has enough material.">
+  <div class="m-wrap">
+    <header class="m-head k-head"><p class="k-eyebrow">Member stories</p><h2 class="k-h2 k-head__title">In their own words.</h2></header>
+    <div class="m-object"><div class="k-slider" tabindex="0" aria-roledescription="carousel" aria-label="Member stories"><div class="k-slider__track">
+      <article class="k-slide is-active"><div class="k-card k-card--quote"><p class="k-card__quote">“I've never stuck with anything this long. The Sunday plan update is what keeps me going.”</p><div class="k-person"><img class="k-person__img" src="kit/components/images/avatar-128/project-lead-in-a-candid-meeting-pause.webp" width="128" height="128" alt="" loading="lazy" decoding="async"><div class="k-person__text"><p class="k-person__name">Hannah, 38</p><p class="k-person__role">Strength Foundations · 6 months</p></div></div></div></article>
+      <article class="k-slide"><div class="k-card k-card--quote"><p class="k-card__quote">“Went from struggling with 5K to finishing my first 10K in 58 minutes.”</p><div class="k-person"><img class="k-person__img" src="kit/components/images/avatar-128/focused-data-analyst-glances-up-at-work.webp" width="128" height="128" alt="" loading="lazy" decoding="async"><div class="k-person__text"><p class="k-person__name">Raj, 44</p><p class="k-person__role">Run 5K → 10K</p></div></div></div></article>
+      <article class="k-slide"><div class="k-card k-card--quote"><p class="k-card__quote">“My back pain from sitting all day is basically gone.”</p><div class="k-person"><img class="k-person__img" src="kit/components/images/avatar-128/rooftop-terrace-candid-laugh.webp" width="128" height="128" alt="" loading="lazy" decoding="async"><div class="k-person__text"><p class="k-person__name">Claire, 31</p><p class="k-person__role">Mobility &amp; Back Care</p></div></div></div></article>
+      <article class="k-slide"><div class="k-card k-card--quote"><p class="k-card__quote">“Having a real coach answer my questions makes all the difference.”</p><div class="k-person"><img class="k-person__img" src="kit/components/images/avatar-128/silver-haired-manager-in-a-quiet-office.webp" width="128" height="128" alt="" loading="lazy" decoding="async"><div class="k-person__text"><p class="k-person__name">Leon, 52</p><p class="k-person__role">Strength Foundations</p></div></div></div></article>
+    </div></div>
+    <div class="k-pager"><button class="k-icon-btn" type="button" aria-label="Previous story"><svg class="k-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg></button><p class="k-counter">01 / 04</p><button class="k-icon-btn" type="button" aria-label="Next story"><svg class="k-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></button></div></div>
+  </div>
+</section>
+
+<!-- ============ COACHES ============ -->
+
+
+<!-- ============ PRICING ============ -->
+
+
+<!-- ============ FAQ ============ -->
+
+
+<!-- ============ CLOSE ============ -->
+<section class="m-section m-t13" id="los" data-muster="t13" data-pad="sm" data-bg="card"
+  data-muster-grund="T13 closing band, card surface (the sections before are page and long): one last push to the trial; T13 with inline form considered – the trial starts in the app, no field needed.">
+  <div class="m-wrap"><div class="m-t13__row">
+    <header class="m-head k-head"><h2 class="k-h2 k-head__title">Your first week is free. Start today.</h2></header>
+    <a class="k-btn k-btn--primary m-object" href="#preise">Start free trial</a>
+  </div></div>
+</section>
+
+</main>
+
+<footer class="k-footer">
+  <div class="k-footer__top">
+    <div class="k-footer__brand"><a class="k-nav__brand" href="#start"><svg class="k-glyph" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M3 1h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm2.5 13.5 4.6-9h2.6l-4.6 9H5.5Zm5.2 0 3-5.8h2.6l-3 5.8h-2.6Z"/></svg> Stridewell</a><p class="k-footer__tag">Online fitness coaching with a real coach.</p></div>
+    <ul class="k-footer__col"><li><p class="k-footer__label">Programs</p></li><li><a class="k-footer__link" href="#programme">Strength Foundations</a></li><li><a class="k-footer__link" href="#programme">Run 5K → 10K</a></li><li><a class="k-footer__link" href="#programme">Mobility &amp; Back Care</a></li></ul>
+    <ul class="k-footer__col"><li><p class="k-footer__label">Stridewell</p></li><li><a class="k-footer__link" href="#coaches">Coaches</a></li><li><a class="k-footer__link" href="#preise">Pricing</a></li><li><a class="k-footer__link" href="#fragen">FAQ</a></li></ul>
+    <ul class="k-footer__col"><li><p class="k-footer__label">Get started</p></li><li><a class="k-footer__link" href="#quiz">Take the quiz</a></li><li><a class="k-footer__link" href="#preise">Start free trial</a></li></ul>
+  </div>
+  <div class="k-footer__bottom"><span>© 2026 Stridewell</span><span>Cancel anytime in the app</span></div>
+</footer>
+
+</body>
+</html>

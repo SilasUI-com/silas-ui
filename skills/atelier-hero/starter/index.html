@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(d){if(!d.hasAttribute("data-modus")&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)d.setAttribute("data-modus","dunkel");})(document.documentElement);</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hero example</title>
+<meta name="description" content="A personal training plan that adapts every week, a certified coach you can message and simple nutrition guidance. Start your 7-day free trial.">
+<link rel="stylesheet" href="brand.css">
+<link rel="stylesheet" href="kit/rules/tokens.css">
+<link rel="stylesheet" href="kit/components/components.css">
+<link rel="stylesheet" href="kit/sections/sections.css">
+<style>
+  /* Page CSS: role tokens only. */
+  /* Free art slot whose object sits in the flow (height from content, not a fixed px height). */
+  .x-artflow { display: grid; place-items: center; padding: var(--g-stage-pad-t) var(--g-stage-pad-x) var(--g-stage-pad-b); border-radius: var(--r); }
+  .x-artflow > .k-mini { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; width: 100%; min-width: 0; }
+  /* Feature card icon: the card has no icon slot. */
+  .x-ficon { width: var(--icon); height: var(--icon); color: var(--k-text); }
+  /* Hero quiet link under the primary action. */
+  .m-t1__copy .k-cta-link { margin-top: var(--stack-min); }
+</style>
+<script src="kit/components/components.js" defer></script>
+<script src="kit/sections/js/sections.js" defer></script>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<!-- Starter: replace every text, name and value with the user's product; keep classes and structure. -->
+<section id="hero" class="m-section m-t1 k-on-dark" data-muster="t1" data-pad="hero" data-bg="dark" data-label="text"
+  data-muster-grund="T1 dark split: promise + one action (free trial) + the product at work; base light hero considered – the dark stage carries the workout scene better. Art: verlauf (no user image). Second goal (quiz) as nav button + quiet link, not a second primary.">
+  <nav class="k-nav" aria-label="Main">
+    <a class="k-nav__brand" href="#start"><svg class="k-glyph" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M3 1h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Zm2.5 13.5 4.6-9h2.6l-4.6 9H5.5Zm5.2 0 3-5.8h2.6l-3 5.8h-2.6Z"/></svg> Stridewell</a>
+    <ul class="k-nav__links">
+      <li><a class="k-nav__link" href="#so-gehts">How it works</a></li>
+      <li><a class="k-nav__link" href="#programme">Programs</a></li>
+      <li><a class="k-nav__link" href="#coaches">Coaches</a></li>
+      <li><a class="k-nav__link" href="#preise">Pricing</a></li>
+      <li><a class="k-nav__link" href="#fragen">FAQ</a></li>
+    </ul>
+    <div class="k-nav__end"><a class="k-btn k-btn--secondary" href="#quiz">Take the 2-min quiz</a><button class="k-icon-btn k-nav__burger" type="button" aria-label="Menu" aria-expanded="false"><svg class="k-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg></button></div>
+    <div class="k-nav__sheet"><a class="k-nav__link" href="#so-gehts">How it works</a><a class="k-nav__link" href="#programme">Programs</a><a class="k-nav__link" href="#coaches">Coaches</a><a class="k-nav__link" href="#preise">Pricing</a><a class="k-btn k-btn--secondary" href="#quiz">Take the 2-min quiz</a></div>
+  </nav>
+  <div class="m-t1__grid">
+    <div class="m-t1__copy">
+      <h1 class="k-display">Training that adapts to your week.</h1>
+      <p class="m-t1__text">A personal plan that updates every Sunday, a certified coach you can message in the app and simple nutrition guidance. Workouts take 20–45 minutes, at home or in the gym.</p>
+      <a class="k-btn k-btn--primary" href="#preise">Start free trial</a>
+      <a class="k-cta-link" href="#quiz">Or take the 2-minute quiz <svg class="k-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+    <!-- Scene: SEE a workout running today and the plan updating itself; native = workout timer + push notice from the app -->
+    <div class="m-t1__art k-art" data-art="verlauf" data-art-tex data-tone="1" data-grafik>
+      <div class="k-art__mock k-mini" data-anker="mitte">
+        <div class="k-nscene" data-k-play>
+          <div class="k-nscene__inner">
+            <div class="k-nscene__main">
+              <div class="k-fcard k-timer" data-reveal>
+                <div class="k-fcard__head"><p class="k-fcard__title">Goblet squat</p><p class="k-fcard__meta">Strength · week 3</p></div>
+                <div class="k-timer__dial">
+                  <svg class="k-timer__svg" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><circle class="k-timer__track" cx="60" cy="60" r="54" pathLength="100"/><circle class="k-timer__arc" cx="60" cy="60" r="54" pathLength="100" style="--p:55"/></svg>
+                  <div class="k-timer__centre"><span class="k-timer__time" role="timer" data-k-loop data-k-count>00:40</span><span class="k-timer__unit">left in this set</span></div>
+                </div>
+                <div class="k-timer__sets"><p class="k-timer__set">Set 2 of 3</p><span class="k-timer__pips" style="--n:3" aria-hidden="true"><i class="is-done"></i><i class="is-now"></i><i></i></span></div>
+                <p class="k-fcard__note">Next: rest 60 s, then push-ups</p>
+              </div>
+            </div>
+            <div class="k-nscene__sat">
+              <div class="k-notice" data-reveal>
+                <span class="k-notice__icon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg></span>
+                <div class="k-notice__body"><p class="k-notice__title">Next week's plan is ready</p><p class="k-notice__text">Squats go up to 14 kg</p></div>
+                <time class="k-notice__time">Sun</time>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

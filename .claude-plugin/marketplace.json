@@ -1,0 +1,15 @@
+{
+  "name": "silas-ui",
+  "owner": { "name": "Silas UI", "url": "https://silasui.com/?utm_source=github&utm_medium=marketplace&utm_campaign=free-plugin" },
+  "metadata": { "description": "Free hero kits in 5 design styles for Claude Code, Codex and Cursor." },
+  "plugins": [
+    {
+      "name": "silas-ui",
+      "source": "./",
+      "description": "Premium landing page heroes in your brand: 5 design styles, light/dark, deterministic checker. Free.",
+      "version": "0.1.0",
+      "category": "design",
+      "keywords": ["design-system", "landing-page", "hero", "dark-mode"]
+    }
+  ]
+}

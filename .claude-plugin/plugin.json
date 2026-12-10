@@ -1,0 +1,10 @@
+{
+  "name": "silas-ui",
+  "version": "0.1.0",
+  "description": "Premium landing pages your AI builds in your brand: hero and one-pager kits in 5 design styles (Workflow, Atelier, Datasheet, Vault, Tidewater) with tokens, components, light/dark and a deterministic checker. Free.",
+  "author": { "name": "Silas UI", "url": "https://silasui.com/?utm_source=github&utm_medium=plugin&utm_campaign=free-plugin" },
+  "homepage": "https://silasui.com/?utm_source=github&utm_medium=plugin&utm_campaign=free-plugin",
+  "repository": "https://github.com/SilasUI-com/silas-ui",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["design-system", "landing-page", "hero", "frontend-design", "dark-mode", "brand", "claude-code", "agent-skills"]
+}

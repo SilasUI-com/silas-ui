@@ -1,0 +1,177 @@
+
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap");
+
+:root {
+  
+  --font-text: "IBM Plex Sans", system-ui, sans-serif;    
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;  
+  
+  --track-head: -0.015em;
+  --track-k: 0.5;
+  --char-w: 7px;          
+  --head-weight: 400;          
+  --text-strong-weight: 500;   
+  --mono-features: "ss02", "ss03", "ss06", "ss07", "ss08", "ss09";  
+
+  
+  --neutral-farbton: 0;        
+  --neutral-chroma: 0;         
+  --round: 1;                  
+  --shade: #000000;            
+  
+  --lw-text-kopf: calc(0.005em - 0.02 * max(0px, 1em - 12px) - 0.025 * max(0px, 1em - 16px) - 0.0232 * max(0px, 1em - 32px) + 0.0192 * max(0px, 1em - 72px)); --lw-text-text: calc(0.005em - 0.02 * max(0px, 1em - 12px) - 0.025 * max(0px, 1em - 16px) - 0.0232 * max(0px, 1em - 32px) + 0.0192 * max(0px, 1em - 72px));   
+  --lw-mono-kopf: calc(0.005em - 0.02 * max(0px, 1em - 12px) - 0.009 * max(0px, 1em - 16px) - 0.0114 * max(0px, 1em - 32px) + 0.0104 * max(0px, 1em - 72px)); --lw-mono-text: calc(0.005em - 0.02 * max(0px, 1em - 12px) - 0.009 * max(0px, 1em - 16px) - 0.0114 * max(0px, 1em - 32px) + 0.0104 * max(0px, 1em - 72px));   
+  --track-head: 0em;   
+  
+}
+
+
+:root {
+  color-scheme: light;
+  
+  --page: #F6F8FB;             
+  --surface: #FCFDFE;          
+  --surface-2: #FDFDFE;        
+  --card: #FDFDFE;             
+  --surface-hover: #EAECF0;    
+  --surface-3: #FFFFFF;        
+  --stage: var(--page);        
+  --stage-tile: var(--surface-2);   
+  --fill-quiet: color-mix(in srgb, #0A0D11 9.5%, transparent);   
+  --header-glass: color-mix(in srgb, #F6F8FB 85%, transparent);
+
+  --ink: color-mix(in srgb, #0A0D11 98.1%, transparent);     
+  --text: color-mix(in srgb, #0A0D11 85.3%, transparent);  
+  --text-2: color-mix(in srgb, #0A0D11 77.9%, transparent);
+  --text-3: color-mix(in srgb, #0A0D11 64.7%, transparent);  
+  --text-4: color-mix(in srgb, #0A0D11 47.7%, transparent);  
+  --text-placeholder: color-mix(in srgb, #0A0D11 47.7%, transparent);  
+  --tone-ring: 22%;            
+
+  --line: color-mix(in srgb, #0A0D11 9.5%, transparent);     
+  --edge-hell: var(--line);   
+  --line-strong: color-mix(in srgb, #0A0D11 19.7%, transparent); 
+  --line-raised: var(--line); --line-sunk: var(--line); --line-strong-raised: var(--line-strong); --line-strong-sunk: var(--line-strong); --line-page: var(--line); --line-strong-page: var(--line-strong);   
+  --line-raise: color-mix(in srgb, #0A0D11 32%, transparent);  
+  --dot: color-mix(in srgb, #0A0D11 12%, transparent);
+  --logo-filter: brightness(0) opacity(.6);
+
+  --accent: #007056;           
+  --badge-ink: #007056;          
+  --accent-ink: var(--accent);   
+  --accent-2: #00624C;         
+  --accent-3: #008F68;         
+  --accent-surface: #B8F2D9;   
+  --accent-surface-hover: #A5F2D0; 
+  --accent-surface-2: #73EDBF; 
+  --ascii-dim: #A7CAB7;        
+  --accent-ring: color-mix(in srgb, #007056 22%, transparent);
+  --on-accent: #00624C;        
+
+  --notice: #765209;  --notice-surface: #FCE4C2;
+  --error: #913543;   --error-surface: #FFDBDF;
+  --info: #435591;    --info-surface: #E2E7FF;
+  --alt: #67468F;     --alt-surface: #EDE1FF;
+
+  --g-1: #007056; --g-1-light: #C3F5DF; --g-1-dark: #73EDBF;
+  --g-2: #67468F; --g-2-light: #EDE1FF; --g-2-dark: #DDC3FF;
+  --g-3: #435591; --g-3-light: #E2E7FF; --g-3-dark: #BCCFFF;
+  --g-4: #765209; --g-4-light: #FCE4C2; --g-4-dark: #FAC683;
+  --g-5: #913543; --g-5-light: #FFDBDF; --g-5-dark: #FFB5BD;
+  --g-6: #4C4E51; --g-6-light: color-mix(in srgb, var(--ink) 7%, transparent);   
+  --g-6-dark: #B6B7B9;
+
+  
+  --shadow-menu: 0 0 0 1px color-mix(in srgb, #000000 8%, transparent), 0 4px 8px -4px color-mix(in srgb, #000000 4%, transparent), 0 16px 24px -8px color-mix(in srgb, #000000 6%, transparent);
+  --shadow-raise: 0 2px 2px color-mix(in srgb, #000000 4%, transparent), 0 8px 16px -4px color-mix(in srgb, #000000 4%, transparent);
+
+  
+  --object: #16181B;           
+  --object-raised: #2D2F32;    
+  --object-line: #404244;      
+  --on-object: #E1E1E1;        
+  --on-object-3: #A6A7A8;      
+
+  
+  --art-base: #0A0D11;         
+  --art-panel: #16181B;        
+  --art-line: #2D2F32;         
+  --art-1: #14DC8E;            
+  --art-2: #008F68;            
+  --art-dim: #05513D;          
+  --on-art: #E1E1E1;           
+  --on-art-2: #A6A7A8;         
+  --on-art-3: #848587;         
+}
+
+
+:root[data-modus="dunkel"], :root:not([data-modus="hell"]),
+
+.k-art, .k-on-art, [data-kunst-insel] {
+  color-scheme: dark;
+  --art-on: var(--art-base);   
+  
+  --page: #0A0D11;             
+  --surface: #111317;          
+  --surface-2: #17191C;        
+  --card: #17191C;             
+  --surface-hover: #1E2023;    
+  --surface-3: #303235;        
+  --stage: var(--page);        
+  --stage-tile: var(--surface-2);   
+  --fill-quiet: #1E2023;       
+  --header-glass: color-mix(in srgb, #0A0D11 85%, transparent);  
+
+  
+  --ink: #F0F0F0;              
+  --text: #C9C9CA;             
+  --text-2: #B0B1B2;           
+  --text-3: #8C8D8F;           
+  --text-placeholder: #6B6C6E; 
+  --tone-ring: 15%;            
+  --text-4: #5F6063;           
+
+  
+  --line: color-mix(in srgb, #FFFFFF 7.8%, transparent);   
+  --edge-hell: transparent;   
+  --line-strong: color-mix(in srgb, #FFFFFF 15.5%, transparent);   
+  --line-raised: color-mix(in srgb, var(--ink) 5.6%, var(--card));   
+  --line-page: var(--line); --line-strong-page: var(--line-strong);   
+  --line-sunk: color-mix(in srgb, var(--ink) 7.7%, var(--card));   
+  --line-strong-raised: color-mix(in srgb, var(--ink) 13.4%, var(--card));   
+  --line-strong-sunk: color-mix(in srgb, var(--ink) 15.3%, var(--card));   
+  --line-raise: #454749;       
+  --dot: color-mix(in srgb, #FFFFFF 10%, transparent);   
+  --logo-filter: brightness(0) invert(1) opacity(.62);   
+
+  
+  --accent: #14DC8E;           
+  --badge-ink: #14DC8E;          
+  --accent-ink: var(--accent);   
+  --accent-2: #03B984;         
+  --accent-3: #008F68;         
+  --accent-surface: #002720;   
+  --accent-surface-hover: #003B31; 
+  --accent-surface-2: #05513D; 
+  --ascii-dim: #05513D;        
+  --accent-ring: color-mix(in srgb, #14DC8E 15%, transparent);   
+  --on-accent: #14DC8E;        
+
+  
+  --notice: #FFC157;  --notice-surface: #291900;
+  --error: #FF6D85;   --error-surface: #331018;
+  --info: #809FFF;    --info-surface: #131B34;
+  --alt: #CD8CFF;     --alt-surface: #241430;    
+
+  
+  --g-1: #14DC8E; --g-1-light: #002720; --g-1-dark: #05513D;   
+  --g-2: #CD8CFF; --g-2-light: #241430; --g-2-dark: #4D3163;   
+  --g-3: #809FFF; --g-3-light: #131B34; --g-3-dark: #353D68;   
+  --g-4: #FFC157; --g-4-light: #291900; --g-4-dark: #563900;   
+  --g-5: #FF6D85; --g-5-light: #331018; --g-5-dark: #6A2234;   
+  --g-6: #A6A7A8; --g-6-light: #16181B; --g-6-dark: #404244;   
+
+  
+  --shadow-menu: 0 0 0 1px color-mix(in srgb, #FFFFFF 5%, transparent), 0 16px 24px -8px color-mix(in srgb, #000000 6%, transparent);
+  --shadow-raise: none;   
+}

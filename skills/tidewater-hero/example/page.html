@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(d){if(!d.hasAttribute("data-modus")&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)d.setAttribute("data-modus","dunkel");})(document.documentElement);</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ostrel – incident warning for platform teams</title>
+<meta name="description" content="Probes on every host and a 6-hour forecast that warn your on-call 47 minutes before users notice. Used by 410 teams. Start a free 30-day trial.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ostrel – incident warning for platform teams">
+<meta property="og:description" content="Probes on every host and a 6-hour forecast that warn your on-call 47 minutes before users notice. Used by 410 teams. Start a free 30-day trial.">
+<meta property="og:url" content="https://ostrel.example/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#FCFCFC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151312" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../rules/brand.css">
+<link rel="stylesheet" href="../rules/tokens.css">
+<link rel="stylesheet" href="../components/components.css">
+<link rel="stylesheet" href="../sections/sections.css">
+<script defer src="../components/components.js"></script>
+<script defer src="../sections/js/sections.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Ostrel","url":"https://ostrel.example/"}</script>
+</head>
+<body>
+
+<header class="k-header"><div class="k-header__in">
+  <a class="k-header__brand" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M6.5 12h3l1.5-3.5 2.5 7 1.5-3.5h2.5"/></svg>Ostrel</a>
+  <nav class="k-header__nav" aria-label="Main">
+    <div class="k-navitem"><button class="k-navlink" type="button" aria-controls="dw-menu">Product <svg viewBox="0 0 24 24" stroke-width="1.5" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <div class="k-menu" id="dw-menu"><div class="k-menu__col"><p class="k-menu__label">Platform</p><a href="#probes">Probes</a><a href="#tour">Forecast</a><a href="#tour">On-call alerts</a></div><div class="k-menu__col"><p class="k-menu__label">For</p><a href="#cases">Platform teams</a><a href="#cases">SRE teams</a><a href="#pricing">Enterprises</a></div></div></div>
+    <div class="k-navitem"><a class="k-navlink" href="#cases">Customers</a></div>
+    <div class="k-navitem"><a class="k-navlink" href="#pricing">Pricing</a></div>
+    <div class="k-navitem"><a class="k-navlink" href="#faq">FAQ</a></div>
+  </nav>
+  <div class="k-header__actions"><a class="k-header__signin" href="#">Sign in</a><a class="k-btn k-btn--ghost k-btn--sm" href="#pricing"><span>Pricing</span></a><a class="k-btn k-btn--primary k-btn--sm" href="#trial"><span>Start a trial</span></a>
+    <button class="k-burger" type="button" aria-label="Menu" aria-controls="dw-sheet"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button></div>
+</div></header>
+<nav class="k-sheet" id="dw-sheet" aria-label="Menu"><a href="#probes">Probes</a><a href="#tour">Forecast</a><a href="#cases">Customers</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+
+<main class="k-main">
+
+<section class="k-section k-section--flush m-pagehead" id="hero" data-muster="t2" data-muster-grund="T2: the product can be shown in one window (a live incident view); T3 rejected – the figures belong to proof further down, T1 is home-only">
+  <div class="m-wrap">
+    <div class="k-head" data-k-reveal><span class="k-label">Incident warning</span><h1 class="k-h1">Know which service breaks first</h1><p class="k-lead">Probes on every host and a 6-hour capacity forecast. Your on-call hears about a failing service 47 minutes before users do.</p><div class="k-btn-row"><a class="k-btn k-btn--primary" href="#trial"><span>Start a trial</span></a></div></div>
+    <div class="k-stage" data-kunst-insel data-k-play data-grafik>
+      <div class="k-window" data-reveal style="--k-window-w:960px">
+        <div class="k-window__bar"><span class="k-window__dots"><i></i><i></i><i></i></span><span class="k-window__title">ostrel — prod-eu / incident 0412</span><i class="k-window__live" aria-hidden="true"></i></div>
+        <div class="k-window__body"><div class="k-app">
+          <div class="k-app__head"><span class="k-app__brand">▸ incident 0412</span><span class="is-dim">deploy 2 of 3 · traffic peak 18:40</span><span class="is-dim">01:26 elapsed</span></div>
+          <div class="k-progress"><span class="k-progress__state">Degraded</span><span class="k-progress__track"><span class="k-progress__fill" style="--k-p:64%"></span></span><span class="k-progress__count"><b>37</b> pods &gt; 60 %</span></div>
+          <div class="k-panes">
+            <div><p class="k-pane__title">Runbook <span>6</span></p>
+              <ul class="k-tasks"><li class="k-task is-done">Pause deploy 4127</li><li class="k-task is-done">Scale checkout to 10 pods</li><li class="k-task is-active">Roll back payments v2.14</li><li class="k-task">Drain node eu-3b</li><li class="k-task">Rotate stale API key</li></ul></div>
+            <div><p class="k-pane__title">Probe log <span>live</span></p>
+              <div class="k-log"><time>17:52</time><span>checkout-api <b>82 %</b> CPU · +6 %</span><time>17:53</time><span class="is-ok">autoscaler · 10 pods ready</span><time>17:55</time><span class="is-warn">payments p95 · SLO breach in 40 min</span><time>17:56</time><span>rollback sent to on-call</span></div></div>
+          </div>
+          <div class="k-keys"><span><b>M</b>Map</span><span><b>F</b>Forecast</span><span><b>O</b>On-call</span></div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="k-slab k-slab--docked m-slab-feats" id="probes" data-k-stack data-muster="t12" data-muster-grund="T12: three parallel facts about the probe dock under the hero stage; T13 rejected – no proof per item, T25 – too few items">
+  <div class="m-wrap"><div class="k-slab__block k-slab__rule" data-k-reveal><span class="k-label">On the host</span>
+    <div class="k-feats" data-k-stagger>
+      <div class="k-feat" data-k-reveal><svg class="k-feat__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3 4 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 3-7 6-11z"/></svg><p class="k-title">A check every ten seconds</p><p class="k-mono">Probes read latency, errors and saturation on every host and container.</p></div>
+      <div class="k-feat" data-k-reveal><svg class="k-feat__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="16" height="10" rx="2"/><path d="M21 11v2M6 10v4M9 10v4M12 10v4"/></svg><p class="k-title">Under 1 % of one core</p><p class="k-mono">One 9 MB binary. No sidecars, no kernel modules, no root.</p></div>
+      <div class="k-feat" data-k-reveal><svg class="k-feat__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19v-3M10 19v-7M15 19v-11M20 19V4"/></svg><p class="k-title">Any cloud, any cluster</p><p class="k-mono">Runs on any public cloud or bare metal, wherever the service lives.</p></div>
+    </div>
+  </div></div>
+</section>
+
+
+
+
+
+
+
+
+
+<section class="k-section" id="voices" data-muster="t16" data-ausnahme="the hairline at the top edge is the visible start (126 px); the checker measures the gap to the label below it" data-muster-grund="T16: three sentence-length quotes from different roles; one slot with a switcher">
+  <div class="m-wrap"><div class="k-quote"><span class="k-label k-quote__label">From the rotation</span>
+    <div class="k-quote__slot"><div class="k-switch">
+      <figure class="k-quote__card" data-k-slide><span class="k-quote__mark k-ava"><img src="../components/images/avatar/focused-data-analyst-glances-up-at-work.webp" width="40" height="40" alt="" decoding="async" data-k-laden></span><blockquote class="k-quote__text">“We used to grep logs at 2 a.m. Now the probes tell us where to look.”</blockquote><figcaption class="k-quote__who"><span class="k-quote__name">Grace Okafor</span><span class="k-quote__role">SRE lead, Norda</span></figcaption></figure>
+      <figure class="k-quote__card" data-k-slide><span class="k-quote__mark k-ava"><img src="../components/images/avatar/silver-haired-manager-in-a-quiet-office.webp" width="40" height="40" alt="" decoding="async" data-k-laden></span><blockquote class="k-quote__text">“The forecast gave us almost an hour. That is the difference between a slowdown and an outage.”</blockquote><figcaption class="k-quote__who"><span class="k-quote__name">Tomas Lindqvist</span><span class="k-quote__role">VP of Engineering, Ondera</span></figcaption></figure>
+      <figure class="k-quote__card" data-k-slide><span class="k-quote__mark k-ava"><img src="../components/images/avatar/founder-beside-the-office-glass-partition.webp" width="40" height="40" alt="" decoding="async" data-k-laden></span><blockquote class="k-quote__text">“One Helm chart, no sidecars. We finished the trial rollout in two days.”</blockquote><figcaption class="k-quote__who"><span class="k-quote__name">Aisha Rahman</span><span class="k-quote__role">Platform engineer, Saltmarsh</span></figcaption></figure>
+    </div>
+    <div class="k-switch__nav"><button type="button" data-k-prev aria-label="Previous quote"><svg viewBox="0 0 24 24" stroke-width="1.5" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" data-k-next aria-label="Next quote"><svg viewBox="0 0 24 24" stroke-width="1.5" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button><span data-k-count>01 / 03</span><span class="k-dots" style="margin-left:auto"></span></div></div>
+  </div></div>
+</section>
+
+
+
+
+
+
+
+
+
+<section class="k-section" id="trial" data-muster="t24" data-muster-grund="T24: the closing pair on every page; the stage shows what a trial's first week looks like">
+  <div class="m-wrap"><div class="k-close m-close">
+    <div class="k-tile-dark" data-kunst-insel data-k-reveal><svg class="m-close__mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M6.5 12h3l1.5-3.5 2.5 7 1.5-3.5h2.5"/></svg><p class="k-sub1">Be ready before the next release</p><div class="k-btn-row"><a class="k-btn k-btn--light" href="#"><span>Start a trial</span></a></div></div>
+    <div class="k-stage" data-tex="2" data-kunst-insel data-k-play data-grafik="akte">
+      <div class="k-window k-window--quiet" data-reveal style="--k-window-w:100%">
+        <div class="k-window__bar"><span class="k-window__dots"><i></i><i></i><i></i></span><span class="k-window__title">trial · week 1</span><i class="k-window__live" aria-hidden="true"></i></div>
+        <div class="k-window__body"><div class="k-app">
+          <div class="k-stats"><div class="k-stat"><span class="k-stat__label">Probes</span><span class="k-stat__value">25<small>/25</small></span></div><div class="k-stat"><span class="k-stat__label">Baseline</span><span class="k-stat__value">7<small> days</small></span></div><div class="k-stat"><span class="k-stat__label">Test alerts</span><span class="k-stat__value">3</span></div></div>
+          <dl class="k-kv"><dt>Cluster</dt><dd>prod-eu, 25 hosts picked with the team</dd><dt>Probes</dt><dd>deployed and reporting, Mon–Tue</dd><dt>Team</dt><dd>2 SREs, 1 on-call lead</dd><dt>Alerts</dt><dd>Chatter to #oncall, live Thu</dd><dt>Drill</dt><dd>game day Fri 14:00</dd></dl>
+          <div class="k-chips-art"><span>team briefed</span><span>rotation set</span><span>report Monday</span></div>
+        </div></div>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+</main>
+
+<footer class="k-footer">
+  <div class="k-footer__id"><a class="k-footer__brand" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M6.5 12h3l1.5-3.5 2.5 7 1.5-3.5h2.5"/></svg>Ostrel</a><p class="k-footer__claim">Incident warning for platform teams.</p><address class="k-footer__contact"><span class="k-label">Trials</span><span>Used by 410 teams</span><a href="mailto:trials@ostrel.example">trials@ostrel.example</a></address></div>
+  <div class="k-footer__cols">
+    <div><p>Product</p><a href="#probes">Probes</a><a href="#tour">Forecast</a><a href="#pricing">Pricing</a></div>
+    <div><p>Customers</p><a href="#cases">Fintech</a><a href="#cases">Retail</a><a href="#trust">Security</a></div>
+    <div><p>Company</p><a href="#">About</a><a href="#">Contact</a><a href="#">Status</a></div>
+  </div>
+  <div class="k-footer__meta"><span>© 2026 Ostrel Labs</span><a href="#impressum">Imprint</a><a href="#privacy">Privacy</a><a href="#terms">Terms</a></div>
+</footer>
+</body>
+</html>

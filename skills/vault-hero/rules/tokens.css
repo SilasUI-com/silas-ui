@@ -1,0 +1,229 @@
+
+:root {
+  --motion-on: 1;
+
+  
+  --sp-1: 4px;   --sp-2: 8px;   --sp-3: 13px;  --sp-4: 17px;  --sp-5: 21px;  --sp-6: 25px;  --sp-7: 29px;  --sp-8: 34px;
+  --sp-10: 42px; --sp-12: 50px; --sp-16: 67px; --sp-20: 84px; --sp-24: 101px; --sp-30: 126px; --sp-41: 172px;
+  --sp-14: 59px; --sp-49: 206px; --sp-56: 235px; --sp-72: 302px;
+
+  
+  --container: 1280px;          
+  --gutter: 42px;               
+  --grid-cols: 12;
+  --grid-gap: 25px;             
+  --grid-gap-sm: 8px;           
+  --header-h: 68px;             
+  --announce-h: 36px;           
+  --measure-text: calc(75 * var(--char-w, 7.6px));    
+  --measure-lead: 550px;        
+  --measure-quote: 1000px;      
+  --measure-head: 880px;        
+
+  
+  --section-pad: 189px;         
+  --section-pad-lg: 206px;      
+  --section-pad-band: 271px;    
+  --section-pad-close-top: 284px;    
+  --section-pad-close-bottom: 216px; 
+  --section-pad-head: 84px;     
+  --section-rule: var(--line-w);
+  --head-gap: 84px;             
+  --head-stack: 25px;           
+  --hero-stack: 50px;           
+  --card-pad: 29px;             
+  --card-pad-bottom: 34px;      
+  --card-pad-lg: 42px;          
+  --card-gap: 42px;             
+  --stack-xs: 6px;              
+  --stack-sm: 13px;             
+
+  
+  --fs-hero: 104px;  --lh-hero: 1.00;  --ls-hero: -0.07em;  --fw-hero: 400;   
+  --fs-d4: 92px;   --lh-d4: 1.00;  --ls-d4: -0.07em;  --fw-d4: 400;   
+  --fs-d3: 72px;   --lh-d3: 1.00;  --ls-d3: -0.07em;  --fw-d3: 400;   
+  --fs-d2: 64px;   --lh-d2: 1.00;  --ls-d2: -0.06em;  --fw-d2: 400;   
+  --fs-d1: 56px;   --lh-d1: 1.05;  --ls-d1: -0.06em;  --fw-d1: 400;   
+  --fs-d0: 48px;   --lh-d0: 1.10;  --ls-d0: -0.06em;                  
+  --fs-dm: 40px;   --lh-dm: 1.10;  --ls-dm: -0.05em;                  
+  --fs-ds: 32px;   --lh-ds: 1.10;  --ls-ds: -0.05em;                  
+  --fs-quote: 32px; --lh-quote: 1.30; --ls-quote: -0.04em;            
+  --fs-stat: 120px; --lh-stat: 1.10; --ls-stat: -0.05em; --fw-stat: 480; 
+  --fs-t3: 40px;   --lh-t3: 1.00;  --ls-t3: -0.03em;                  
+  --fs-t2: 32px;   --lh-t2: 1.10;  --ls-t2: -0.03em;                  
+  --fs-t1: 28px;   --lh-t1: 1.10;  --ls-t1: -0.03em;                  
+  --fs-t0: 24px;   --lh-t0: 1.10;  --ls-t0: -0.02em;                  
+  --fw-title: 480;
+  --fs-lead: 20px;  --lh-lead: 1.30; --ls-lead: calc(-0.02em + var(--track-text, 0em));              
+  --fs-body-lg: 18px; --lh-body-lg: 1.30; --ls-body-lg: calc(-0.02em + var(--track-text, 0em));      
+  --fs-body: 16px;  --lh-body: 1.30; --ls-body: calc(-0.02em + var(--track-text, 0em));              
+  --fs-ui: 14px;    --lh-ui: 1.30;  --ls-ui: calc(-0.01em + var(--track-text, 0em));                 
+  --fs-small: 12px; --lh-small: 1.30; --ls-small: calc(-0.01em + var(--track-text, 0em));            
+  --fs-g-achse: 12px;   
+  --schritt-takt: 350px;     
+  --buehne-max-b: 580px;     
+  --dur-schritt: 350ms;  --ease-schritt: cubic-bezier(.44, 0, .56, 1);   
+  --fs-article: 20px; --lh-article: 1.60; --ls-article: calc(-0.02em + var(--track-text, 0em));      
+  --fs-article-h2: 24px; --lh-article-h2: 1.20; --ls-article-h2: -0.03em;  
+  --fw-text: 400;   --fw-strong: 500;
+
+  
+  --r: calc(4.25px * var(--round, 1));         
+  --r-xs: calc(2.12px * var(--round, 1));     
+  --r-sm: calc(3.19px * var(--round, 1));     
+  --r-window: calc(17px * var(--round, 1)); 
+  --r-pill: 999px;                          
+
+  
+  --line-w: 1px;          
+  --focus-w: 2px;         
+  --focus-offset: 2px;
+
+  
+  --shadow-card: 0 0 0 var(--line-w) var(--hairline), 0 12px 32px -10px color-mix(in srgb, var(--shade) 16%, transparent);  
+  --shadow-pop: 0 0 0 var(--line-w) var(--hairline), 0 16px 40px -12px color-mix(in srgb, var(--shade) 22%, transparent);  
+
+  
+  --btn-h: 32px;   --btn-pad-x: 16px;     
+  --btn-h-lg: 44px; --btn-pad-x-lg: 20px; 
+  --knob: 28px;    --knob-lg: 40px;       
+  --field-h: 44px; --field-pad-x: 12px;   
+  --ava-sm: 28px;  --ava-md: 40px;  --ava-lg: 56px;   
+  --icon: 16px;    --icon-sm: 14px;       
+  --icon-stroke: 1.5px;                   
+  --logo-h: 52px;  --logo-h-sm: 28px;     
+  --logo-row: 100px;                      
+  --card-h-tall: 424px; --card-h-link: 250px;   
+
+  
+  --dur-hover: calc(200ms * var(--motion-on));        
+  --dur-knob: calc(400ms * var(--motion-on));         
+  --dur-enter: calc(850ms * var(--motion-on));        
+  --dur-word: calc(1300ms * var(--motion-on));        
+  --dur-texture: calc(700ms * var(--motion-on));      
+  --word-step: 160ms;                                 
+  --word-travel: 0.25cap;                             
+  --word-step-sm: 70ms;  --dur-word-sm: calc(900ms * var(--motion-on));   
+  --enter-y: 14px;  --enter-y-sm: 10px;               
+  --enter-delay-1: 400ms; --enter-delay-2: 560ms;     
+  --dur-folge: calc(600ms * var(--motion-on));        
+  --ease-ui: cubic-bezier(.09, .45, .24, 1);          
+  --ease-out-expo: cubic-bezier(.16, 1, .3, 1);       
+  
+  --dur-reveal: calc(400ms * var(--motion-on));       
+  --reveal-y: 16px;                                   
+  --reveal-step: 80ms;                                
+  --dur-panel: calc(400ms * var(--motion-on));        
+  --dur-scrim: calc(300ms * var(--motion-on));        
+  --dur-items: calc(500ms * var(--motion-on));        
+  --items-step: 100ms;
+  --dur-swap: calc(600ms * var(--motion-on));         
+  --dur-swap-out: calc(300ms * var(--motion-on));
+  --dur-slide: calc(600ms * var(--motion-on));        
+  --dur-logo: calc(150ms * var(--motion-on));         
+  --dur-media: calc(500ms * var(--motion-on));        
+  --media-zoom: 1.02;
+  --dur-sheet: calc(340ms * var(--motion-on));        
+  
+  --dur-g: calc(240ms * var(--motion-on));            
+  --g-span: 360ms;                                    
+  --g-y: 6px;                                         
+  --g-tick: 80ms;                                     
+  
+  --g-ink: var(--mock-text-2);                        
+  --g-ink-2: var(--mock-text-3);                      
+  --g-ink-3: var(--mock-text-4);                      
+  --g-grid: var(--mock-line);                         
+  --g-dash: 6px;  --g-dash-gap: 4px;                  
+  
+  --g-support: .9;                                    
+  --g-context: .62;                                   
+  --g-near: var(--g-support);  --g-far: var(--g-context);   
+  --line-raised: var(--line);   
+  --line-sunk: var(--line);     
+  --g-rand: 0 0 0 var(--line-w) var(--mock-line);     
+  --g-scale-near: .9;  --g-scale-far: .8;             
+  --g-fade-len: 160px;                                
+  --g-overscan: 100%;                                 
+  --g-air: 48px;                                      
+  --g-shadow-float: inset 0 0 0 1.5px var(--mock-ring), var(--g-rand),   
+    0 calc(94px * var(--g-schatten, 1)) calc(175px * var(--g-schatten, 1)) color-mix(in srgb, var(--shade) calc(6% * var(--g-depth)), transparent),
+    0 calc(39px * var(--g-schatten, 1)) calc(73px * var(--g-schatten, 1)) color-mix(in srgb, var(--shade) calc(4% * var(--g-depth)), transparent),
+    0 calc(21px * var(--g-schatten, 1)) calc(39px * var(--g-schatten, 1)) color-mix(in srgb, var(--shade) calc(4% * var(--g-depth)), transparent),
+    0 calc(12px * var(--g-schatten, 1)) calc(22px * var(--g-schatten, 1)) color-mix(in srgb, var(--shade) calc(3% * var(--g-depth)), transparent),
+    0 calc(6px * var(--g-schatten, 1)) calc(12px * var(--g-schatten, 1)) color-mix(in srgb, var(--shade) calc(2% * var(--g-depth)), transparent),
+    0 calc(2.5px * var(--g-schatten, 1)) calc(5px * var(--g-schatten, 1)) color-mix(in srgb, var(--shade) calc(2% * var(--g-depth)), transparent);   
+  --g-blur-in: 8px;  --g-rise: 16px;  --g-scale-in: .94;   
+  --dur-g-in: calc(700ms * var(--motion-on));         
+  --g-max-start: 450ms;                               
+  --g-step: 80ms;                                     
+  --ease-g: cubic-bezier(.16, 1, .3, 1);              
+  --dur-g-loop: 3000ms;                               
+  --ease-g-loop: cubic-bezier(.45, 0, .55, 1);        
+  --dur-g-feed: 18000ms;                              
+  --ease-g-feed: cubic-bezier(.45, 0, .15, 1);
+  --dur-g-swap: calc(300ms * var(--motion-on));       
+  --ease-g-swap: cubic-bezier(.25, .1, .35, 1);
+  --dur-g-data: calc(850ms * var(--motion-on));       
+  --g-swap-every: 6000ms;                             
+  --ease-reveal: cubic-bezier(.25, 1, .5, 1);         
+  --ease-panel: cubic-bezier(.22, 1, .36, 1);         
+  --ease-items: cubic-bezier(.12, .23, .5, 1);        
+  --ease-scrim: cubic-bezier(.3, .3, .3, 1);          
+  --ease-std: cubic-bezier(.4, 0, .2, 1);             
+  --ease-spring: linear(0, .0575, .1803, .3208, .4551, .5729, .6711, .7501, .8122, .8601, .8966, .924, .9445, .9596, .9708, .9789, .9848, .9891, .9922, .9944, .996, .9972, .998, .9986, 1); 
+}
+@media (prefers-reduced-motion: reduce) { :root { --motion-on: 0; } }
+@media (max-width: 1023px) {
+  :root {
+    --section-pad: 101px;  --section-pad-lg: 126px;  --section-pad-band: 118px;   
+    --section-pad-close-top: 134px; --section-pad-close-bottom: 101px;
+    --section-pad-head: 101px;   
+    --fs-hero: 80px; --fs-d4: 72px; --fw-d4: 400; --fs-d3: 56px; --lh-d3: 1.05; --ls-d3: -0.06em; --fw-d3: 400;
+    --fs-d2: 56px; --lh-d2: 1.05; --fs-d1: 48px; --lh-d1: 1.10; --fs-d0: 40px; --ls-d0: -0.05em; --fs-dm: 32px;
+    --fs-stat: 92px; --fs-t3: 32px; --lh-t3: 1.10; --fs-t2: 28px; --fs-t1: 24px; --ls-t1: -0.02em; --fs-t0: 20px; --lh-t0: 1.20;
+    --fs-lead: 18px; --head-gap: 67px;
+  }
+}
+@media (max-width: 767px) {
+  :root {
+    --gutter: 25px;                       
+    --section-pad: 84px; --section-pad-lg: 101px; --section-pad-band: 134px;   
+    --section-pad-close-top: 76px; --section-pad-close-bottom: 76px;           
+    --hero-stack: 42px; --head-gap: 50px;
+    --fs-hero: 60px; --fs-d4: 56px; --lh-d4: 1.05; --ls-d4: -0.06em; --fw-d4: 400;
+    --fs-d3: 48px; --lh-d3: 1.10; --fs-d2: 48px; --lh-d2: 1.10; --fs-d1: 40px; --lh-d1: 1.10; --ls-d1: -0.05em;
+    --fs-stat: 72px; --fs-t3: 28px; --fs-t2: 24px; --ls-t2: -0.02em;
+    --card-pad-lg: 38px; --logo-h: 28px; --card-h-tall: 380px;
+  }
+}
+
+
+
+
+:root {
+  --ls-hero: var(--lw-display-kopf, 0em);
+  --ls-d4: var(--lw-display-kopf, 0em);
+  --ls-d3: var(--lw-display-kopf, 0em);
+  --ls-d2: var(--lw-display-kopf, 0em);
+  --ls-d1: var(--lw-display-kopf, 0em);
+  --ls-d0: var(--lw-display-kopf, 0em);
+  --ls-dm: var(--lw-display-kopf, 0em);
+  --ls-ds: var(--lw-display-kopf, 0em);
+  --ls-quote: var(--lw-display-kopf, 0em);
+  --ls-stat: var(--lw-title-kopf, 0em);
+  --ls-t3: var(--lw-title-kopf, 0em);
+  --ls-t2: var(--lw-title-kopf, 0em);
+  --ls-t1: var(--lw-title-kopf, 0em);
+  --ls-t0: var(--lw-title-kopf, 0em);
+  --ls-article-h2: var(--lw-title-kopf, 0em);
+  --ls-lead: var(--lw-text-text, 0em);
+  --ls-body-lg: var(--lw-text-text, 0em);
+  --ls-body: var(--lw-text-text, 0em);
+  --ls-ui: var(--lw-text-text, 0em);
+  --ls-small: var(--lw-text-text, 0em);
+  --ls-article: var(--lw-text-text, 0em);
+}
+:where(h1, h2, h3, h4, h5, h6) { letter-spacing: var(--lw-title-kopf, normal); }
+:where(p, li, a, button, label, td, th, dd, dt, figcaption, small, blockquote, input, textarea, select, span, div, b, strong, em, i):where(:not(:is(h1, h2, h3, h4, h5, h6, [class*="label"], [class*="eyebrow"], [class*="caps"], [class*="kicker"], [class*="badge"], [class*="tag"], [class*="chip"], [class*="logo"], [class*="wordmark"]) *)) { letter-spacing: var(--lw-text-text, normal); }
+

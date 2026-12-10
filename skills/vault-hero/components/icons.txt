@@ -1,0 +1,5 @@
+# Icons (Lucide subset, ISC licence below). Use: <svg class="k-icon" viewBox="0 0 24 24" aria-hidden="true">PATHS</svg>
+# One icon per line: name<TAB>paths. Never draw an icon yourself.
+#
+# 
+

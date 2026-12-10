@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>(function(d){if(!d.hasAttribute("data-modus")&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)d.setAttribute("data-modus","dunkel");})(document.documentElement);</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hero example</title>
+<meta name="description" content="Probes on every host and a 6-hour forecast that warn your on-call 47 minutes before users notice. Used by 410 teams. Start a free 30-day trial.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ostrel – incident warning for platform teams">
+<meta property="og:description" content="Probes on every host and a 6-hour forecast that warn your on-call 47 minutes before users notice. Used by 410 teams. Start a free 30-day trial.">
+<meta property="og:url" content="https://ostrel.example/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#FCFCFC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151312" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../rules/brand.css">
+<link rel="stylesheet" href="../rules/tokens.css">
+<link rel="stylesheet" href="../components/components.css">
+<link rel="stylesheet" href="../sections/sections.css">
+<script defer src="../components/components.js"></script>
+<script defer src="../sections/js/sections.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Ostrel","url":"https://ostrel.example/"}</script>
+</head>
+<body>
+
+<header class="k-header"><div class="k-header__in">
+  <a class="k-header__brand" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M6.5 12h3l1.5-3.5 2.5 7 1.5-3.5h2.5"/></svg>Ostrel</a>
+  <nav class="k-header__nav" aria-label="Main">
+    <div class="k-navitem"><button class="k-navlink" type="button" aria-controls="dw-menu">Product <svg viewBox="0 0 24 24" stroke-width="1.5" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+      <div class="k-menu" id="dw-menu"><div class="k-menu__col"><p class="k-menu__label">Platform</p><a href="#probes">Probes</a><a href="#tour">Forecast</a><a href="#tour">On-call alerts</a></div><div class="k-menu__col"><p class="k-menu__label">For</p><a href="#cases">Platform teams</a><a href="#cases">SRE teams</a><a href="#pricing">Enterprises</a></div></div></div>
+    <div class="k-navitem"><a class="k-navlink" href="#cases">Customers</a></div>
+    <div class="k-navitem"><a class="k-navlink" href="#pricing">Pricing</a></div>
+    <div class="k-navitem"><a class="k-navlink" href="#faq">FAQ</a></div>
+  </nav>
+  <div class="k-header__actions"><a class="k-header__signin" href="#">Sign in</a><a class="k-btn k-btn--ghost k-btn--sm" href="#pricing"><span>Pricing</span></a><a class="k-btn k-btn--primary k-btn--sm" href="#trial"><span>Start a trial</span></a>
+    <button class="k-burger" type="button" aria-label="Menu" aria-controls="dw-sheet"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button></div>
+</div></header>
+<nav class="k-sheet" id="dw-sheet" aria-label="Menu"><a href="#probes">Probes</a><a href="#tour">Forecast</a><a href="#cases">Customers</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+
+<main class="k-main">
+
+<section id="hero" class="k-section k-section--flush m-pagehead" data-muster="t2" data-muster-grund="T2: the product can be shown in one window (a live incident view); T3 rejected – the figures belong to proof further down, T1 is home-only">
+  <div class="m-wrap">
+    <div class="k-head" data-k-reveal><span class="k-label">Incident warning</span><h1 class="k-h1">Know which service breaks first</h1><p class="k-lead">Probes on every host and a 6-hour capacity forecast. Your on-call hears about a failing service 47 minutes before users do.</p><div class="k-btn-row"><a class="k-btn k-btn--primary" href="#trial"><span>Start a trial</span></a></div></div>
+    <div class="k-stage" data-kunst-insel data-k-play data-grafik>
+      <div class="k-window" data-reveal style="--k-window-w:960px">
+        <div class="k-window__bar"><span class="k-window__dots"><i></i><i></i><i></i></span><span class="k-window__title">ostrel — prod-eu / incident 0412</span><i class="k-window__live" aria-hidden="true"></i></div>
+        <div class="k-window__body"><div class="k-app">
+          <div class="k-app__head"><span class="k-app__brand">▸ incident 0412</span><span class="is-dim">deploy 2 of 3 · traffic peak 18:40</span><span class="is-dim">01:26 elapsed</span></div>
+          <div class="k-progress"><span class="k-progress__state">Degraded</span><span class="k-progress__track"><span class="k-progress__fill" style="--k-p:64%"></span></span><span class="k-progress__count"><b>37</b> pods &gt; 60 %</span></div>
+          <div class="k-panes">
+            <div><p class="k-pane__title">Runbook <span>6</span></p>
+              <ul class="k-tasks"><li class="k-task is-done">Pause deploy 4127</li><li class="k-task is-done">Scale checkout to 10 pods</li><li class="k-task is-active">Roll back payments v2.14</li><li class="k-task">Drain node eu-3b</li><li class="k-task">Rotate stale API key</li></ul></div>
+            <div><p class="k-pane__title">Probe log <span>live</span></p>
+              <div class="k-log"><time>17:52</time><span>checkout-api <b>82 %</b> CPU · +6 %</span><time>17:53</time><span class="is-ok">autoscaler · 10 pods ready</span><time>17:55</time><span class="is-warn">payments p95 · SLO breach in 40 min</span><time>17:56</time><span>rollback sent to on-call</span></div></div>
+          </div>
+          <div class="k-keys"><span><b>M</b>Map</span><span><b>F</b>Forecast</span><span><b>O</b>On-call</span></div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section></main>
+
+</body>
+</html>

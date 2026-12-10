@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="{{language}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<script>(function(d){if(!d.hasAttribute("data-modus")&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)d.setAttribute("data-modus","dunkel");})(document.documentElement);</script>
+
+<title>{{title: offer + search term, ≤ 60 characters}}</title>
+<meta name="description" content="{{description: offer, for whom, one proof; 120–155 characters}}">
+<link rel="canonical" href="{{domain}}/{{path}}">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{domain}}/{{path}}">
+<meta property="og:image" content="{{domain}}/share-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FCFCFC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151312" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="{{favicon.svg}}" type="image/svg+xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+
+<link rel="stylesheet" href="rules/brand.css">
+<link rel="stylesheet" href="rules/tokens.css">
+<link rel="stylesheet" href="components/components.css">
+<link rel="stylesheet" href="sections/sections.css">
+<link rel="stylesheet" href="page.css">
+<script defer src="components/components.js"></script>
+<script defer src="sections/js/sections.js"></script>
+<!-- Structured data only with real facts from the brief (home page); no FAQPage (no rich results any more), no self-written rating.
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"{{company}}","url":"{{domain}}","logo":"{{domain}}/logo.png",
+ "sameAs":["{{profile-url}}"],"contactPoint":{"@type":"ContactPoint","email":"{{email}}","contactType":"customer support"}}
+</script>
+Product/software additionally: {"@type":"SoftwareApplication","name":"…","applicationCategory":"BusinessApplication","offers":{"@type":"Offer","price":"…","priceCurrency":"EUR"}}
+Place/service business instead of Organization: "@type":"LocalBusiness" with address, telephone, openingHours, areaServed. -->
+</head>

@@ -1,0 +1,125 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap");
+
+:root {
+  
+  --font-head: "Geist", system-ui, sans-serif;          
+  --font-text: "Geist", system-ui, sans-serif;          
+  --font-mono: "Geist Mono", ui-monospace, monospace;   
+  --label-case: uppercase;                              
+  --label-track: 0.01em;                                
+  --char-w: 7.4px;        
+  --char-w-mono: 9.6px;   
+  --head-weight: 400;     
+  --display-weight: 400;      
+  --strong-weight: 500;   
+
+  
+  --round: 1;             
+  --shade: #000000;       
+  --neutral-farbton: 48;  
+  
+  --lw-head-kopf: calc(0.015em - 0.06 * max(0px, 1em - 12px) + 0.005 * max(0px, 1em - 16px) - 0.0214 * max(0px, 1em - 32px) + 0.0184 * max(0px, 1em - 72px)); --lw-head-text: calc(0.015em - 0.06 * max(0px, 1em - 12px) + 0.005 * max(0px, 1em - 16px) - 0.0214 * max(0px, 1em - 32px) + 0.0184 * max(0px, 1em - 72px));   
+  --lw-text-kopf: calc(0.015em - 0.06 * max(0px, 1em - 12px) + 0.005 * max(0px, 1em - 16px) - 0.0214 * max(0px, 1em - 32px) + 0.0184 * max(0px, 1em - 72px)); --lw-text-text: calc(0.015em - 0.06 * max(0px, 1em - 12px) + 0.005 * max(0px, 1em - 16px) - 0.0214 * max(0px, 1em - 32px) + 0.0184 * max(0px, 1em - 72px));   
+  --lw-mono-kopf: calc(0.005em - 0.02 * max(0px, 1em - 12px) - 0.009 * max(0px, 1em - 16px) - 0.0114 * max(0px, 1em - 32px) + 0.0104 * max(0px, 1em - 72px)); --lw-mono-text: calc(0.005em - 0.02 * max(0px, 1em - 12px) - 0.009 * max(0px, 1em - 16px) - 0.0114 * max(0px, 1em - 32px) + 0.0104 * max(0px, 1em - 72px));   
+  
+}
+
+
+:root {
+  color-scheme: light;
+  
+  --page: #FCFCFC;            
+  --sunken: #EEEEEE;          
+  --card: #FFFFFF;            
+  --surface-hover: #F3F3F3;   
+  --header-glass: color-mix(in srgb, #FCFCFC 82%, transparent);   
+
+  
+  --ink: #010101;             
+  --text: #595552;            
+  --text-2: #484442;          
+  --text-3: #6C6664;          
+  --text-placeholder: #6C6664;
+
+  
+  --line: #BFBAB7;            
+  --line-strong: #AAA3A0;     
+  --line-dots: #AAA3A0;       
+  --line-raised: var(--line); --line-sunk: var(--line);
+
+  
+  --band: #191716;            
+  --on-band: #F2F2F2;         
+  --on-band-2: #AAA3A0;       
+  --on-band-3: #8E8784;       
+  --band-line: color-mix(in srgb, #FFFFFF 14%, transparent);
+  --band-accent: var(--accent);   
+  --footer: #0E0E0E;          
+
+  
+  --accent: #F17340;          
+  --accent-2: #F55F24;        
+  --accent-strong: #CB5002;   
+  --accent-ink: #B03E00;      
+  --on-accent: #010101;
+  --focus: #B03E00;           
+
+  
+  --btn-bg: var(--ink);       --btn-ink: var(--page);         
+  --btn-ghost-bg: var(--page); --btn-ghost-ink: var(--ink);  
+  --btn-hatch: color-mix(in srgb, var(--btn-ink) 22%, transparent);   
+
+  
+  --art-stage: #0A0B0E;       
+  --art-tint: #0A0B0E;        
+  --art-veil: rgba(0, 0, 0, .32);          
+  --art-grid: rgba(255, 255, 255, .035);   
+  --art-mark: rgba(255, 255, 255, .10);    
+  --art-window: #080706;      
+  --art-window-a: .88;
+  --art-bar: #121212;         
+  --art-deep: #141211;        
+  --art-line: #231E1A;        
+  --art-edge: rgba(255, 255, 255, .08);    
+  --on-art: #F2F2F2;          
+  --on-art-2: #ABA5A1;        
+  --on-art-3: #8F8883;        
+  --on-art-4: #827B76;        
+  --art-chip: #F8F8F7;        
+  --art-ok: #62AB97;          
+  --art-ok-2: #77B57B;
+  --art-warn: #EBB63A;        
+  --art-hot: #E0642A;         
+  --art-clay: #DF7A3B; --art-rust: #B96D48; --art-tan: #A3865B; --art-dim: #877B68;   
+  --win-red: #FF6664; --win-yellow: #FFC12B; --win-green: #1BCC53;                     
+}
+
+
+:root[data-modus="dunkel"] {
+  color-scheme: dark;
+  --page: #151312;            
+  --sunken: #0E0C0B;          
+  --card: #201D1C;            
+  --surface-hover: #292624;
+  --header-glass: color-mix(in srgb, #151312 82%, transparent);
+  --ink: #F2F2F2;
+  --text: #AAA3A0;            
+  --text-2: #D5D2D0;
+  --text-3: #99928F;          
+  --text-placeholder: #99928F;
+  --line: #4A4644;            
+  --line-strong: #5F5A57;
+  --line-dots: #5F5A57;
+  --line-raised: #4E4A48; --line-sunk: #45413F;
+  --band: #E8E6E4;            
+  --on-band: #010101;
+  --on-band-2: #484442;
+  --on-band-3: #595552;
+  --band-line: color-mix(in srgb, #010101 14%, transparent);
+  --band-accent: #CB5002;
+  --footer: #E8E6E4;
+  --accent-ink: #F17340;      
+  --on-accent: #010101;
+  --focus: #F17340;
+}

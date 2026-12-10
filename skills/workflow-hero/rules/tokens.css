@@ -1,0 +1,663 @@
+
+
+
+:root, .k-on-art, :has(> .k-wash), :has(> .k-blobs) {
+  color-scheme: light;
+  
+  
+  --grey-spread: 1.07;
+  --text-muted: color-mix(in srgb, var(--ink) 74.4%, transparent);   
+  --text-2: var(--text-muted);          
+  --text-3: var(--text-subtle);         
+  --surface: var(--surface-subtle);     
+  --line: color-mix(in srgb, var(--ink) 8%, transparent);          
+  --line-strong: color-mix(in srgb, var(--ink) 32.1%, transparent);    
+  
+  --mock-gray-1: color-mix(in srgb, var(--ink) 3.2%, transparent);     
+  --mock-gray-2: color-mix(in srgb, var(--ink) 4.8%, transparent);   
+  --mock-gray-3: color-mix(in srgb, var(--ink) 8%, transparent);   
+  --mock-gray-4: color-mix(in srgb, var(--ink) 11.8%, transparent);    
+  --mock-gray-5: color-mix(in srgb, var(--ink) 23.5%, transparent);    
+  
+  --mock-tint-1: 5%;  --mock-tint-2: 10%;  --mock-tint-3: 14%;  --mock-tint-4: 20%;
+  
+  --guide-line: color-mix(in srgb, var(--ink) 8%, transparent);
+  --guide-w: 1px;
+  --guide-dash: 3 3;                 
+  --guide-pitch: var(--sp-7);        
+  --line-underline-hover: color-mix(in srgb, var(--ink) 60%, transparent);
+  --line-input: color-mix(in srgb, var(--ink) 12.2%, transparent);   
+  --line-control: color-mix(in srgb, var(--ink) 50%, transparent);   
+  --line-input-focus: color-mix(in srgb, var(--ink) 80%, transparent);
+  --ring-field: color-mix(in srgb, var(--ink) 5.9%, transparent);
+  --ring-focus: color-mix(in srgb, var(--accent) 50%, transparent);
+  --hover-fill: color-mix(in srgb, var(--primary, var(--ink)) 80%, transparent);     
+  --hover-tint: color-mix(in srgb, var(--ink) 2%, transparent);      
+  --overlay-mobile: color-mix(in srgb, var(--background) 60%, transparent);
+  --mask-fade: linear-gradient(to right, transparent, black var(--fade-edge), black calc(100% - var(--fade-edge)), transparent);
+  --fade-edge: 48px;
+
+  
+  --dark: var(--ink);
+  --dark-raised: var(--ink-hover);
+  --on-dark: var(--page);
+  --on-dark-2: color-mix(in srgb, var(--on-dark) 68%, transparent);  
+  --on-dark-3: var(--inverse-muted);                                 
+  --dline: color-mix(in srgb, var(--on-dark) 14%, transparent);      
+  --dline-input: color-mix(in srgb, var(--on-dark) 36%, transparent);
+  --dark-card: color-mix(in srgb, var(--on-dark) 5%, transparent);   
+  --dark-hover: color-mix(in srgb, var(--on-dark) 5%, transparent);  
+  --glass: color-mix(in srgb, var(--on-object) 16%, transparent);    
+
+  
+  --card: var(--page);
+  
+  --tint-base: var(--page);
+  --tint-ring: transparent;          
+  
+  --on-object-2: color-mix(in srgb, var(--on-object) 68%, transparent);
+  --object-line: color-mix(in srgb, var(--on-object) 14%, transparent);
+  
+  --on-art-2: color-mix(in srgb, var(--on-art) 69.5%, transparent);
+
+  
+  --ring: var(--line);              
+  --sh-ring: 0 0 0 1px var(--ring);
+  
+  --sunk-ring: var(--line);         
+  --sunk-line: color-mix(in srgb, var(--ink) 8%, transparent);   
+  --sh-ring-sunk: 0 0 0 1px var(--sunk-ring);
+  --line-flat: color-mix(in srgb, var(--ink) 8%, transparent);   
+  --raised-line-input: color-mix(in srgb, var(--ink) 12.2%, transparent);   
+  --hairline-sunk: var(--hairline);  
+  --hairline-raised: var(--hairline);   
+  --sunk-ring-raised: var(--line);   
+  --dline-raised: var(--dline);      
+  --sunk-line-input: color-mix(in srgb, var(--ink) 12.2%, transparent);   
+  
+  --stage-surface: var(--surface-subtle);
+  --stage-edge: var(--sh-ring-sunk);
+  --shadow-floating-2xs: var(--sh-ring),
+    0 1px 1px -0.5px color-mix(in srgb, var(--shade) 1.2%, transparent),
+    0 3px 3px -1.5px color-mix(in srgb, var(--shade) 0.8%, transparent),
+    0 6px 6px -3px color-mix(in srgb, var(--shade) 0.8%, transparent);
+  --shadow-floating-xs: var(--sh-ring),
+    0 1px 1px -0.5px color-mix(in srgb, var(--shade) 1.6%, transparent),
+    0 3px 3px -1.5px color-mix(in srgb, var(--shade) 1.6%, transparent),
+    0 6px 6px -3px color-mix(in srgb, var(--shade) 1.2%, transparent),
+    0 12px 12px -6px color-mix(in srgb, var(--shade) 1.2%, transparent),
+    0 24px 24px -12px color-mix(in srgb, var(--shade) 1.2%, transparent);
+  --shadow-floating-sm: var(--sh-ring),
+    0 1px 1px -0.5px color-mix(in srgb, var(--shade) 2.4%, transparent),
+    0 3px 3px -1.5px color-mix(in srgb, var(--shade) 2.4%, transparent),
+    0 6px 6px -3px color-mix(in srgb, var(--shade) 2%, transparent),
+    0 12px 12px -6px color-mix(in srgb, var(--shade) 2%, transparent),
+    0 24px 24px -12px color-mix(in srgb, var(--shade) 2%, transparent);
+  --shadow-floating: var(--sh-ring),
+    0 1px 1px -0.5px color-mix(in srgb, var(--shade) 5.1%, transparent),
+    0 3px 3px -1.5px color-mix(in srgb, var(--shade) 5.1%, transparent),
+    0 6px 6px -3px color-mix(in srgb, var(--shade) 3.9%, transparent),
+    0 12px 12px -6px color-mix(in srgb, var(--shade) 3.9%, transparent),
+    0 24px 24px -12px color-mix(in srgb, var(--shade) 3.9%, transparent);
+  --shadow-field: 0 1px 2px color-mix(in srgb, var(--shade) 5.1%, transparent);
+  --focus-ring: 0 0 0 3px var(--ring-focus);            
+  --focus-ring-field: 0 0 0 2px var(--ring-field);      
+  --focus-ring-icon: 0 0 0 2px var(--page), 0 0 0 4px var(--accent);
+}
+
+
+:root {
+
+  
+  --ff-head: var(--font-head);    
+  --ff-text: var(--font-text);    
+  --ff-mono: var(--font-mono);    
+  --fw-light: 300; --fw-regular: 400; --fw-medium: 500; --fw-semibold: 600;
+  --fw-head: var(--head-weight);              
+  --fw-head-strong: var(--head-weight-strong);
+  --fw-stat: var(--stat-weight);              
+  --fw-ui: var(--fw-medium);
+  --ls-head: var(--head-tracking);            
+  --ls-none: 0em;
+  --ls-caps: 0em;                             
+
+  
+  --fs-display: 72px;   --lh-display: 72px;     
+  --fs-display-m: 60px; --lh-display-m: 60px;   
+  --fs-h1: 48px;        --lh-h1: 48px;          
+  --fs-h2-xl: 48px;     --lh-h2-xl: 48px;       
+  --fs-h2: 36px;        --lh-h2: 40px;          
+  --fs-h2-cta: 36px;    --lh-h2-cta: 40px;      
+  --fs-h3-lg: 30px;     --lh-h3-lg: 34px;       
+  --fs-quote-lg: 30px;  --lh-quote-lg: 41px;    
+  --fs-h3-md: 24px;     --lh-h3-md: 32px;       
+  --fs-h3: 20px;        --lh-h3: 28px;          
+  --fs-quote: 20px;     --lh-quote: 28px;       
+  --fs-h4-lg: 18px;     --lh-h4-lg: 28px;       
+  --fs-h4: 16px;        --lh-h4: 24px;          
+  --fs-lead: 16px;      --lh-lead: 24px;  --lh-prose: 26px;  
+  --fs-lead-lg: 18px;   --lh-lead-lg: 25px;     
+  --fs-body: 14px;      --lh-body: 20px;  --lh-body-loose: 22.75px; --lh-list: 28px;
+  --fs-ui: 14px;        --lh-ui: 20px;          
+  --fs-eyebrow: 14px;   --lh-eyebrow: 20px;     
+  --fs-small: 12px;     --lh-small: 16px;       
+  --fs-label: 12px;     --lh-label: 16px;       
+  --fs-stat: 60px;      --lh-stat: 60px;        
+  --fs-stat-sm: 36px;   --lh-stat-sm: 40px;     
+  --fs-counter: 128px;  --lh-counter: 128px;    
+  --fs-input: 14px;     --lh-input: 20px;
+  --fs-menu: 16px;      --lh-menu: 24px;        
+  --fs-g-label: 12px;   --lh-g-label: 16px;     
+  --fs-g-min: 11px;                             
+
+  
+  --space-unit-base: 4px;
+  --space-shift: 1.08;
+  --space-unit: calc(var(--space-unit-base) * var(--space-shift));   
+  --sp-0-5: 2px; --sp-1: 4px; --sp-1-5: 6px; --sp-2: 9px; --sp-2-5: 11px; --sp-3: 13px;
+  --sp-3-5: 15px; --sp-4: 17px; --sp-4-5: 19px; --sp-5: 22px; --sp-6: 26px; --sp-6-5: 28px;
+  --sp-7: 30px; --sp-8: 35px; --sp-9: 39px; --sp-10: 43px; --sp-12: 52px; --sp-13: 56px;
+  --sp-16: 69px; --sp-20: 86px; --sp-24: 104px; --sp-36: 156px; --sp-40: 173px;
+
+  
+  --container: 1440px;              
+  --gutter: var(--sp-10);           
+  --container-inner: calc(var(--container) - 2 * var(--gutter)); 
+  --container-narrow: 960px;        
+  --nav-h: 52px;
+  --announce-h: 32px;
+  --section-y: var(--sp-16);        
+  --section-y-lg: var(--sp-24);     
+  --section-y-xl: var(--sp-40);     
+  --section-y-sm: var(--sp-10);     
+  --section-y-xs: var(--sp-6);      
+  --head-gap: var(--sp-4);          
+  --head-gap-tight: var(--sp-2-5);  
+  --head-gap-h2: var(--sp-5);       
+  --head-to-content: var(--sp-12);  
+  --head-to-content-sm: var(--sp-6);
+  --stack-actions: var(--sp-8);     
+  --gap-grid: var(--sp-5);          
+  --gap-tiles: var(--sp-3);         
+  --gap-tight: var(--sp-2);         
+  --gap-hairline-grid: 1px;         
+  --gap-split: var(--sp-5);         
+  --gap-split-wide: var(--sp-16);   
+  --gap-feed: var(--sp-12);         
+  --gap-sidebar: var(--sp-12);      
+  --footer-col-gap: var(--sp-8);    
+  --footer-link-gap: var(--sp-2);   
+
+  
+  --measure-xs: 384px;     
+  --measure-body: 480px;   
+  --measure-head: 660px;   
+  --measure-prose: 544px;  
+  --measure-rail: 440px;   
+  --measure-sidebar: 256px;
+
+  
+  --radius-shift: 1.08;
+  --radius:      calc(10px * var(--radius-shift) * var(--round));  
+  --radius-md:   calc(8px * var(--radius-shift) * var(--round));   
+  --radius-sm:   calc(6px * var(--radius-shift) * var(--round));   
+  --radius-lg:   calc(12px * var(--radius-shift) * var(--round));  
+  --radius-xl:   calc(16px * var(--radius-shift) * var(--round));  
+  --radius-pill: 9999px;                     
+  --border-w: 1px; --border-w-avatar: 2px;
+  --icon-stroke: 1.7px;
+
+  --blur-glass: 8px;
+  --blur-mobile-overlay: 4px;
+  --blur-blob: 48px;                                    
+
+  
+  --btn-h-sm: 32px; --btn-pad-sm: 0 var(--sp-3-5);     
+  --btn-h-md: 36px; --btn-pad-md: 0 var(--sp-4-5);     
+  --btn-h-lg: 40px; --btn-pad-lg: 0 var(--sp-6-5);
+  --btn-gap: var(--sp-2); --btn-icon: 16px; --btn-icon-gap: var(--sp-1-5);
+  --icon-btn: 36px; --icon-btn-sm: 28px;
+  --chip-h: 26px; --chip-pad: var(--sp-1) var(--sp-2-5); --chip-gap: var(--sp-1-5);
+  --badge-h: 28px; --count-h: 20px; --count-pad: var(--sp-0-5) var(--sp-1-5);
+  --field-h: 40px; --field-pad: var(--sp-1) var(--sp-3); --textarea-h: 60px;
+  --field-gap: var(--sp-2); --form-row-gap: var(--sp-6); --form-col-gap: var(--sp-6);
+  --search-h: 34px;
+  --card-pad: var(--sp-7);       
+  --card-pad-lg: var(--sp-8);    
+  --card-pad-sm: var(--sp-5);    
+  --card-pad-form: var(--sp-10); 
+  --card-gap: var(--sp-6);       
+  --logo-tile-h: 96px; --logo-h: 20px;
+  --window-bar: 36px; --window-dot: 8px; --window-row: 32px; --stage-pad: var(--sp-12);
+  --acc-row-h: 64px; --acc-row-pad: var(--sp-5) 0; --chevron: 16px;
+  --table-row-h: 57px; --table-cell-pad: var(--sp-4); --table-head-pad: var(--sp-6) var(--sp-4) var(--sp-5);
+  --check: 16px; --check-tick: 10px;
+  --tab-h: 32px; --showcase-item-h: 88px;
+  --avatar-sm: 24px; --avatar-md: 32px; --avatar-lg: 40px;
+  --icon-xs: 12px; --icon-s: 14px; --icon-m: 16px; --icon-l: 18px; --icon-xl: 24px;
+  --dot: 8px; --timeline-dot: 10px;
+  --menu-btn: 36px; --menu-row-h: 44px;
+
+  
+  --graphic-share-min: 0.25; --graphic-share-max: 0.65;  
+  --window-offset: 0.12;          
+  
+  --duo-main-w: auto;             
+  --duo-main-min-h: 480px;        
+  --duo-second-w: 55%;            
+  --blob-count: 3; --blob-size: 0.35; --blob-alpha: 0.45;
+  --contrast-min: 4.5; --contrast-large: 3; --contrast-ui: 3;
+
+  
+  --motion-on: 1;                                   
+  --dur-instant:  calc(100ms * var(--motion-on));
+  --dur-fast:     calc(150ms * var(--motion-on));   
+  --dur-base:     calc(200ms * var(--motion-on));   
+  --dur-moderate: calc(250ms * var(--motion-on));   
+  --dur-slow:     calc(300ms * var(--motion-on));   
+  --dur-roll:     calc(500ms * var(--motion-on));   
+  --dur-spring:   calc(500ms * var(--motion-on));   
+  --dur-ambient:  calc(8s * var(--motion-on));      
+  --dur-float:    calc(4.25s * var(--motion-on));   
+  --dur-cursor:   calc(9.6s * var(--motion-on));    
+  --dur-shimmer:  calc(1s * var(--motion-on));
+  --dur-pulse:    calc(2s * var(--motion-on));
+  --dur-spin:     calc(700ms * var(--motion-on));
+  
+  --loop-step:    calc(2400ms * var(--motion-on));  
+  --loop-travel:  calc(2400ms * var(--motion-on));  
+  --loop-breathe: calc(4.25s * var(--motion-on));   
+  --loop-redraw:  calc(6s * var(--motion-on));      
+  --loop-wait:    calc(4.25s * var(--motion-on));   
+  --loop-breathe-amp: .06;                          
+  --loop-tick-range: .03;                           
+  --loop-travel-dot: 6px;                           
+  
+  --opacity-disabled: .5;
+  
+  --map-road-w: 6px;               
+  --map-road-minor-w: 3px;         
+  --map-route-w: 2px;              
+  --map-route-dash: 5 5;           
+  --map-place: var(--sp-3);        
+  --ease-standard: cubic-bezier(.4, 0, .2, 1);
+  --ease-out:      cubic-bezier(0, 0, .2, 1);
+  --ease-enter:    cubic-bezier(.22, 1, .36, 1);
+  --ease-enter-strong: cubic-bezier(.23, 1, .32, 1);   
+  --ease-exit:     cubic-bezier(.4, 0, 1, 1);
+  --ease-shift:    cubic-bezier(.77, 0, .175, 1);      
+  --ease-roll:     cubic-bezier(.625, .05, 0, 1);      
+  --ease-pop:      cubic-bezier(.34, 1.56, .64, 1);
+  --ease-soft:     cubic-bezier(.25, .46, .45, .94);   
+  --ease-pulse:    cubic-bezier(.4, 0, .6, 1);
+  --ease-ambient:  ease-in-out;
+  --ease-spring: linear(0 0%, 0.0555 4.1%, 0.1747 8.2%, 0.3122 12.2%, 0.4447 16.3%, 0.5618 20.4%, 0.6601 24.5%, 0.7399 28.6%, 0.8031 32.7%, 0.8522 36.7%, 0.8899 40.8%, 0.9185 44.9%, 0.94 49%, 0.956 53.1%, 0.9679 57.1%, 0.9767 61.2%, 0.9831 65.3%, 0.9878 69.4%, 0.9912 73.5%, 0.9937 77.6%, 0.9955 81.6%, 0.9967 85.7%, 0.9977 89.8%, 0.9983 93.9%, 0.9988 98%, 1 100%);
+  
+  --ease-out-quint: var(--ease-enter);
+  --ease-out-expo-ish: var(--ease-enter-strong);
+  --ease-inout-strong: var(--ease-shift);
+  
+  --reveal-distance: calc(8px * var(--motion-on));
+  --reveal-blur: calc(2px * var(--motion-on));
+  --reveal-dur: calc(300ms * var(--motion-on));
+  --reveal-ease: var(--ease-enter);
+  --stagger: calc(40ms * var(--motion-on));
+  --i: 0;                                           
+  --step-delay: calc(300ms * var(--motion-on));     
+  --step-dur: calc(350ms * var(--motion-on));
+  
+  --roll-distance: -1.5em;
+  --roll-stagger: calc(10ms * var(--motion-on));
+  
+  --hover-dim: .7;  --hover-dim-strong: .6;
+  --nudge: calc(1px * var(--motion-on));  --nudge-lg: calc(2px * var(--motion-on));
+  --zoom-hover: calc(1 + .03 * var(--motion-on));
+  --dot-hover-scale: calc(1 + .25 * var(--motion-on));
+  --ticker-interval: 1s;                            
+  --ticker-step: 900ms;                             
+  --ticker-visible: 4;                              
+  --ticker-edge-scale: .5455;                       
+  --ticker-edge-turn: .826;                         
+  --drift: calc(24px * var(--motion-on));          
+  
+
+  
+  --ctl-h-xs: var(--icon-btn-sm);                 
+  --ctl-h-sm: var(--btn-h-sm);                    
+  --ctl-h-md: var(--search-h);                    
+  --row-h: calc(var(--sp-10) + var(--sp-1));      
+  --row-h-dense: var(--sp-9);                     
+  --row-h-head: var(--sp-9);                      
+  --cell-pad-x: var(--sp-3);                      
+  --row-pad-y: var(--sp-3);                       
+  --cell-gap: var(--sp-3);                        
+  --fs-num: 14px; --lh-num: 20px;                 
+  --ff-num: var(--ff-mono); --fw-num: var(--fw-medium);   
+  --app-fs: var(--fs-body); --app-lh: var(--lh-body);       
+  --app-fs-sm: var(--fs-small); --app-lh-sm: var(--lh-small);
+  --app-fw-head: var(--fw-medium);                
+  --app-side: calc(var(--sp-12) * 5);             
+  --app-rail: calc(var(--sp-16) + var(--sp-1));   
+  --app-rail-item: calc(var(--sp-12) + var(--sp-3));
+  --app-nav-row: var(--sp-7);                     
+  --app-top-h: var(--nav-h);                      
+  --app-pad: var(--sp-6);                         
+  --app-gap: var(--sp-4);                         
+  --panel-pad: var(--sp-5);                       
+  --tag-h: var(--count-h);                        
+  --tag-pad: 0 var(--sp-2);
+  --progress-h: var(--sp-1-5);                    
+  --tile-fs: var(--fs-stat-sm); --tile-lh: var(--lh-stat-sm);   
+  --chart-h: var(--sp-40);                        
+  --spark-h: var(--sp-8);                         
+  
+  
+  --z-sticky: 10; --z-float: 20; --z-popover: 30; --z-drawer: 40; --z-consent: 45; --z-dialog: 50; --z-toast: 60;
+  --scrim: color-mix(in srgb, var(--ink) 24%, transparent);   
+  --scrim-blur: var(--blur-mobile-overlay);        
+  --drawer-w: var(--measure-body);                 
+  --dialog-w: var(--measure-rail);                 
+  --toast-w: var(--measure-xs);                    
+  --popover-w: calc(var(--measure-sidebar) + var(--sp-16)); 
+  --toast-ms: 5000;                                
+}
+
+
+.k-mini {
+  --ctl-h-xs: var(--sp-6); --ctl-h-sm: var(--sp-7); --ctl-h-md: var(--sp-7);
+  --row-h: var(--sp-7); --row-h-dense: var(--sp-7); --row-h-head: var(--sp-6);
+  --cell-pad-x: var(--sp-2-5); --cell-gap: var(--sp-3); --row-pad-y: var(--sp-2);   
+  --fs-num: 13px; --lh-num: 18px;
+  --app-fs: 13px; --app-lh: 18px;
+  --app-fs-sm: var(--fs-g-label); --app-lh-sm: var(--lh-g-label);
+  --app-side: calc(var(--sp-12) * 4 + var(--sp-4));   
+  --app-rail: var(--sp-12); --app-rail-item: var(--sp-10);
+  --app-nav-row: var(--sp-7); --app-top-h: var(--sp-9);
+  --app-pad: var(--sp-3); --app-gap: var(--sp-3); --panel-pad: var(--sp-3);   
+  --tag-h: var(--count-h); --progress-h: var(--sp-1);
+  --tile-fs: var(--fs-h3-md); --tile-lh: var(--lh-h3-md); --chart-h: var(--sp-24); --spark-h: var(--sp-6);
+  --icon-btn-sm: var(--sp-6); --btn-h-sm: var(--sp-7); --search-h: var(--sp-7);
+  --avatar-md: var(--sp-6); --avatar-sm: var(--sp-5);
+  --scrim-blur: calc(var(--blur-mobile-overlay) / 4);  
+  font-size: var(--app-fs); line-height: var(--app-lh);
+}
+
+
+:root {
+  --inset-min: var(--sp-4);        
+  --row-pad-min: var(--sp-2);      
+  --stack-min: var(--sp-4);        
+  --icon-gap: var(--sp-2);         
+
+  
+  --g-stack: var(--sp-3);          
+  --g-item-gap: var(--sp-2);       
+  --g-row-gap: var(--sp-2);        
+  --g-icon-gap: var(--sp-1-5);     
+  --g-pad: var(--sp-3);            
+  --g-line-gap: var(--sp-0-5);     
+  --g-label-gap: var(--sp-1);      
+  --g-stack-lg: var(--sp-4);       
+  --win-inset-lg: var(--sp-5);     
+  --win-inset: var(--sp-4);        
+  --g-chip-pad-y: var(--sp-0-5);   
+  --g-chip-pad-x: var(--sp-2);     
+  --g-pill-pad-x: var(--sp-3);     
+  --g-btn-h: var(--sp-6);          
+  --g-field-h: var(--sp-8);        
+  --g-tile: var(--avatar-sm);      
+  --g-tile-lg: var(--sp-7);        
+  --g-bar-h: var(--sp-1-5);        
+  --g-track-h: var(--sp-1);        
+  --g-knob: var(--sp-4);           
+  --g-indent: var(--sp-4);         
+  --g-col-xs: var(--sp-12);        
+  --g-col-sm: var(--sp-16);        
+  --g-col-md: var(--sp-24);        
+  --g-col-lg: var(--sp-36);        
+  --g-col-side: calc(var(--sp-40) + var(--sp-12));   
+  --g-col-panel: calc(var(--sp-40) * 2);             
+  --g-chart-h: var(--sp-12);       
+  --g-winbar-h: var(--sp-6);       
+  --g-col-btn: calc(var(--sp-24) + var(--sp-4));   
+  --g-stage-min-h: calc(var(--sp-40) + var(--sp-24));   
+  --g-stage-min-h-sm: calc(var(--sp-40) + var(--sp-12)); 
+  --g-scene-max: 20;               
+  --g-rows-max: 5;                 
+}
+
+.k-mini, .k-stage, .k-window, [data-grafik] {
+  --inset-min: var(--sp-3);        
+  --row-pad-min: var(--sp-1-5);    
+  --stack-min: var(--sp-3);        
+  --icon-gap: var(--sp-1-5);       
+}
+.k-mini { --win-inset: var(--sp-3); }
+
+
+:root, .k-on-art, :has(> .k-wash), :has(> .k-blobs) {
+  --tone-1: var(--g-1); --tone-2: var(--g-2); --tone-3: var(--g-3);
+  --tone-4: var(--g-4); --tone-5: var(--g-5); --tone-6: var(--g-6);
+  --tone-1-tint: var(--g-1-light); --tone-2-tint: var(--g-2-light); --tone-3-tint: var(--g-3-light);
+  --tone-4-tint: var(--g-4-light); --tone-5-tint: var(--g-5-light); --tone-6-tint: var(--g-6-light);
+  --tone-wash: var(--g-wash);      
+  
+  --sel: var(--g-1);
+  --sel-bg: var(--mention-bg);
+  --mono-filter: brightness(0);           
+  --cert-filter-page: grayscale(1);       
+  --tone-band-mix: 60%;            
+}
+
+
+:root {
+  --empty-norm-bottom: 88px;         
+  --empty-max-bottom: 132px;         
+  --empty-norm-overhang: 11px;       
+  --empty-max-overhang: 126px;
+  --empty-max-side-window: 28px;     
+  --empty-norm-side: 97px;           
+  --empty-max-side: 180px;
+  --empty-norm-gap: 32px;            
+  --empty-max-gap: 74px;
+  --fill-min: 0.1;                   
+  --fill-norm-min: 0.2;
+  --fill-norm-max: 0.9;              
+  --parts-max-vignette: 25;          
+  --parts-max-window: 87;            
+  --parts-max: 142;                  
+  --density-max: 6.5;                
+  --accents-max: 8;                  
+  --sizes-max: 5;                    
+  --rows-max: 6;                     
+  --cols-per-300-max: 5;             
+  --chars-norm-title: 22;            
+  --chars-max-title-vignette: 14;
+  --chars-norm-chip: 18;             
+  --chars-norm-label: 19;            
+  --chars-norm-cell: 14;             
+  --fade-len: 88px;                  
+  --graphic-share-min: 0.17;         
+  --graphic-share-max: 0.64;
+}
+
+
+:root {
+  --photo-ratio: 16 / 9;                 
+  --photo-fit: cover;                    
+  --photo-position: 50% 50%;             
+  --photo-radius: var(--radius);         
+  --photo-radius-sm: var(--radius-sm);   
+  --photo-radius-card: var(--radius-md); 
+  --photo-ring: inset 0 0 0 var(--border-w) var(--line);   
+  --photo-scrim: linear-gradient(to top,  
+    color-mix(in srgb, #000 85%, transparent) 0%,
+    color-mix(in srgb, #000 30%, transparent) 50%,
+    color-mix(in srgb, #000 10%, transparent) 100%);
+  --photo-caption-inset: var(--card-pad-lg); 
+  --photo-caption-gap: var(--sp-3);      
+  --photo-meta: color-mix(in srgb, var(--on-object) 72%, transparent);   
+  --photo-zoom: var(--zoom-hover);       
+  --photo-bg-opacity: 0.25;              
+}
+
+
+:root {
+  --sp-11: 48px;                          
+  --sp-14: 60px;                          
+  
+  --ff-prose-head: var(--ff-head);
+  --fs-h1-article: var(--fs-h1);  --lh-h1-article: var(--lh-h1);   
+  --fs-prose: 17px;      --lh-prose-17: 28px;      
+  --fs-lede: 22px;       --lh-lede: 32px;          
+  --fs-dek: 18px;        --lh-dek: 28px;           
+  --fs-prose-h2: 30px;   --lh-prose-h2: 34px;      
+  --fs-prose-h3: 24px;   --lh-prose-h3: 30px;      
+  --fs-prose-h4: var(--fs-h3); --lh-prose-h4: var(--lh-h3);   
+  --fs-meta: 13px;       --lh-meta: 18px;          
+  --fw-prose-strong: var(--fw-semibold);           
+  
+  --prose-text: var(--ink);                        
+  --prose-meta: var(--text-subtle);                
+  --prose-link: var(--g-3-dark);                   
+  --prose-link-hover: var(--ink);                  
+  --prose-link-offset: 0.16em;                     
+  --prose-quote-bar: 2px;                          
+  --toc-line: var(--line);                         
+  
+  --container-article: 1024px;                     
+  --measure-article: 584px;                        
+  --measure-article-h1: 24ch;                      
+  --measure-article-dek: var(--measure-article);  
+  --toc-w: 220px;                                  
+  --toc-gap: var(--sp-16);                         
+  --toc-sticky-top: var(--sp-24);                  
+  --toc-max-h: calc(100vh - 120px);                
+  --toc-item-pad: var(--sp-2) var(--sp-2) var(--sp-2) var(--sp-4);   
+  --toc-sub-indent: var(--sp-7);                   
+  --toc-sub-pad-y: var(--sp-1-5);                  
+  --toc-bar: 2px;                                  
+  --anchor-offset: var(--sp-20);                   
+  
+  --article-head-pad-top: var(--sp-24);            
+  --article-head-gap: var(--sp-7);                 
+  --article-hero-gap: var(--sp-12);                
+  --article-body-gap: var(--sp-16);                
+  --article-end-gap: var(--sp-24);                 
+  --article-hero-ratio: 3 / 2;
+  --breadcrumb-gap: var(--sp-1-5);                 
+  --byline-gap: var(--sp-3);                       
+  --byline-line-gap: var(--sp-0-5);                
+  --byline-meta-gap: var(--sp-1);                  
+  --avatar-xl: 56px;                               
+  --radius-xs: calc(4px * var(--radius-shift) * var(--round));           
+  
+  --prose-p-gap: var(--sp-5);                      
+  --prose-lede-after: var(--sp-8);                 
+  --prose-h2-before: var(--sp-14); --prose-h2-after: var(--sp-4);   
+  --prose-h3-before: var(--sp-12); --prose-h3-after: var(--sp-3);   
+  --prose-h4-before: var(--sp-8);  --prose-h4-after: var(--sp-2);   
+  --prose-list-before: var(--sp-4); --prose-list-after: var(--sp-4);
+  --prose-li-gap: var(--sp-2);                     
+  --prose-ul-indent: var(--sp-5);                  
+  --prose-ol-indent: calc(var(--sp-8) + var(--sp-0-5));   
+  --prose-li-pad: var(--sp-2);                     
+  --prose-figure-y: var(--sp-8);                   
+  --prose-quote-y: var(--sp-6);                    
+  --prose-quote-pad: var(--sp-5);                  
+  --prose-block-y: var(--sp-6);                    
+  --prose-caption-gap: var(--sp-2);                
+  --code-fs: var(--fs-body);  --code-lh: 22px;     
+  --code-pad: var(--sp-4) var(--sp-5);             
+  --callout-pad: var(--card-pad-sm);               
+  
+  --related-head-gap: var(--sp-20);                
+  --post-grid-gap-x: var(--sp-8);                  
+  --post-grid-gap-y: var(--sp-16);                 
+  --postcard-media-gap: var(--sp-6);               
+  --postcard-meta-gap: var(--sp-4);                
+  --postcard-text-gap: var(--sp-4);                
+  --postcard-meta-inline: var(--sp-4);             
+  --postcard-pad: var(--sp-6);                     
+  --postcard-media-ratio: 3 / 2;                   
+  --card-media-ratio: 1200 / 630;                  
+  --featured-pad: var(--sp-12);                    
+  --blog-filter-after: var(--sp-16);               
+  --pager-before: var(--sp-12);                    
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --motion-on: 0; }
+}
+
+
+@media (max-width: 1023px) {
+  :root {
+    --gutter: var(--sp-8);
+    --section-y-lg: var(--sp-20); --section-y-xl: var(--sp-24);
+    --fs-display: 60px; --lh-display: 60px;
+    --fs-display-m: 48px; --lh-display-m: 48px;
+    --fs-h1: 42px; --lh-h1: 44px;
+    --fs-h2-xl: 40px; --lh-h2-xl: 42px;
+    --fs-h2: 32px; --lh-h2: 36px;
+    --fs-stat: 48px; --lh-stat: 48px;
+    --fs-counter: 96px; --lh-counter: 96px;
+    --gap-split-wide: var(--sp-10);
+    
+    --fs-h1-article: 36px; --lh-h1-article: 38px;
+    --article-head-pad-top: var(--sp-16); --article-hero-gap: var(--sp-10); --article-body-gap: var(--sp-10);
+  }
+}
+
+
+@media (max-width: 767px) {
+  :root {
+    --gutter: var(--sp-6);                 
+    --section-y: var(--sp-10);             
+    --section-y-lg: var(--sp-16);          
+    --section-y-xl: var(--sp-16);          
+    --section-y-sm: var(--sp-6);           
+    --section-y-xs: var(--sp-6);
+    --head-to-content: var(--sp-8);        
+    --gap-grid: var(--sp-4);               
+    --gap-split: var(--sp-5); --gap-split-wide: var(--sp-8); --gap-feed: var(--sp-8);
+    --card-pad: var(--sp-5); --card-pad-lg: var(--sp-6); --card-pad-form: var(--sp-6);
+    --stage-pad: var(--sp-4);
+    --app-pad: var(--sp-4);                
+    --fs-display: 48px; --lh-display: 48px;
+    --fs-display-m: 36px; --lh-display-m: 40px;
+    --fs-h1: 36px;      --lh-h1: 40px;
+    --fs-h2-xl: 30px;   --lh-h2-xl: 34px;
+    --fs-h2: 30px;      --lh-h2: 34px;
+    --fs-h2-cta: 24px;  --lh-h2-cta: 32px;
+    --fs-h3-lg: 24px;   --lh-h3-lg: 32px;
+    --fs-quote-lg: 24px;--lh-quote-lg: 33px;
+    --fs-h3-md: 20px;   --lh-h3-md: 28px;
+    --fs-quote: 16px;   --lh-quote: 24px;
+    --fs-stat: 40px;    --lh-stat: 40px;   
+    --fs-stat-sm: 30px; --lh-stat-sm: 36px;
+    --fs-counter: 52px; --lh-counter: 52px;
+    
+    --fs-h1-article: 32px; --lh-h1-article: 34px;
+    --fs-lede: 20px;       --lh-lede: 29px;
+    --fs-dek: 17px;        --lh-dek: 26px;
+    --fs-prose-h2: 26px;   --lh-prose-h2: 32px;
+    --fs-prose-h3: 22px;   --lh-prose-h3: 28px;
+    --fs-prose-h4: 19px;   --lh-prose-h4: 26px;
+    --prose-h2-before: var(--sp-11); --prose-h3-before: var(--sp-9);
+    --article-head-pad-top: var(--sp-12); --article-head-gap: var(--sp-6);
+    --article-hero-gap: var(--sp-8); --article-body-gap: var(--sp-8); --article-end-gap: var(--sp-16);
+    --post-grid-gap-y: var(--sp-12);
+    --postcard-media-gap: var(--sp-5); --postcard-meta-gap: var(--sp-3); --postcard-pad: var(--sp-5);
+    --featured-pad: var(--sp-6);
+  }
+}
+
+
+
+:root {
+  --ls-head: var(--lw-head-kopf, 0em);
+}
+:where(h1, h2, h3, h4, h5, h6) { letter-spacing: var(--lw-head-kopf, normal); }
+:where(p, li, a, button, label, td, th, dd, dt, figcaption, small, blockquote, input, textarea, select, span, div, b, strong, em, i):where(:not(:is(h1, h2, h3, h4, h5, h6, [class*="label"], [class*="eyebrow"], [class*="caps"], [class*="kicker"], [class*="badge"], [class*="tag"], [class*="chip"], [class*="logo"], [class*="wordmark"]) *)) { letter-spacing: var(--lw-text-text, normal); }
+

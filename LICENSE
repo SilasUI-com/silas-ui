@@ -1,0 +1,36 @@
+Silas UI Free Hero Kit Licence
+Version 1.0, 10 December 2026
+
+Licensor: Justin Jaeger, Elberfelder Straße 75, 58285 Gevelsberg, Germany (Silas UI, https://silasui.com)
+Contact: support@silasui.com
+
+1. What this covers
+   "The Kit" means everything in this repository: the five hero kits under skills/, the command, the
+   checker, the documentation and the example files.
+
+2. What you may do (free of charge, worldwide, no time limit)
+   a. Use the Kit to build websites and web pages for yourself, your company and your clients.
+   b. Use, change and sell the pages you build with it, including in client projects. You do not
+      need to credit Silas UI in those pages.
+   c. Change the Kit for your own use and keep it in your own (also private) repositories.
+
+3. What you may not do
+   a. Redistribute, sell, sublicense or publish the Kit itself, or a substantial part of it, as a
+      design system, UI kit, template collection, theme, skill, plugin or similar product - whether
+      free or paid, changed or unchanged.
+   b. Remove this licence from copies of the Kit.
+   Sharing a link to the official repository is always allowed.
+
+4. Third-party parts
+   Fonts are not part of the Kit; they load from Google Fonts under their own open licences.
+   The icon subset in skills/*/components/icons.txt comes from Lucide (ISC licence; the notice is
+   included at the top of each file).
+
+5. No warranty
+   The Kit is provided "as is", without warranty of any kind. To the extent permitted by law, the
+   Licensor is not liable for any damage arising from its use. Mandatory statutory liability (for
+   intent, gross negligence and injury to life, body or health) remains unaffected.
+
+6. The full styles
+   The complete styles (all section patterns, page types, the full checker and updates) are a
+   separate paid product under their own licence: https://silasui.com

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" data-label="text">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(d){if(!d.hasAttribute("data-modus")&&window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches)d.setAttribute("data-modus","hell");})(document.documentElement);</script>
+<title>Hero example</title>
+<meta name="description" content="Clearnote joins your Callwave, Meetloop and Huddlr calls, writes the summary and action items within a minute, and makes every past meeting searchable.">
+<link rel="stylesheet" href="brand.css">
+<link rel="stylesheet" href="kit/rules/tokens.css">
+<link rel="stylesheet" href="kit/components/components.css">
+<link rel="stylesheet" href="kit/sections/sections.css">
+<style>
+/* Page CSS – layout of the derived sections only. Role tokens only (no hex, no literal px, no raw --sp-*). */
+
+/* Results (derived): stats row + actions under a two-tone head */
+.p-ergebnis__actions { margin-top: var(--head-gap); }
+
+/* N1 timeline (derived, GRAMMAR §4): one line through the step markers, equal columns */
+.p-steps-wrap { container-type: inline-size; }
+.p-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--grid-gap-cards); margin: 0; padding: 0; list-style: none; }
+.p-step { display: flex; flex-direction: column; gap: var(--head-stack, var(--grid-gap)); min-width: 0; }
+.p-step__mark { display: flex; align-items: center; height: var(--badge-h); }
+.p-step:not(:last-child) .p-step__mark::after { content: ""; flex: 1; height: var(--line-w); background: var(--line); margin-right: calc(-1 * var(--grid-gap-cards)); }
+.p-step .k-h3, .p-step .k-small { margin: 0; }
+.p-step .k-small { max-width: var(--measure-text); color: var(--text-3); }
+.p-steps + .k-scene { margin-top: var(--head-gap); }
+@container (max-width: 640px) {
+  .p-steps { grid-template-columns: minmax(0, 1fr); }
+  .p-step .p-step__mark::after { display: none; }
+}
+
+/* Split (derived): text 5/12 | stage 7/12 */
+.p-split { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--grid-gap-cards); align-items: start; }
+.p-split__text { grid-column: 1 / span 6; min-width: 0; }
+.p-split__stage { grid-column: 7 / -1; min-width: 0; }
+@media (max-width: 1023px) { .p-split__text, .p-split__stage { grid-column: 1 / -1; } }
+
+/* N3-style index rows (derived): two columns of person rows with a quote */
+.p-voices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 0; margin: 0; padding: 0; list-style: none; }
+.p-voices > li { padding-block: var(--card-pad); border-top: var(--line-w) solid var(--line); min-width: 0; }
+.p-voices > li:nth-child(odd) { padding-inline-end: var(--grid-gap-cards); }
+@media (max-width: 767px) { .p-voices > li:nth-child(odd) { padding-inline-end: 0; } }
+.p-voices > li:nth-last-child(-n+2) { padding-bottom: 0; }
+@media (max-width: 767px) { .p-voices > li:nth-last-child(2) { padding-bottom: var(--card-pad); } }
+.p-voices .k-person p { margin: 0; }
+.p-voices .k-body { margin-top: var(--grid-gap); max-width: var(--measure-text); color: var(--text-2); }
+@media (max-width: 767px) { .p-voices { grid-template-columns: minmax(0, 1fr); } }
+
+/* N2 pricing (derived): plans in balanced rows, note below */
+.p-plans .k-plan { display: flex; flex-direction: column; gap: var(--grid-gap); min-width: 0; }
+.p-plans .k-plan .k-tonerows { flex: 1 0 auto; }
+.p-plans .k-plan__price { margin: 0; }
+.p-note { margin-top: var(--grid-gap-cards); color: var(--text-3); }
+
+/* N4 FAQ (derived): sticky head 4/12 | accordion 7/12 from column 6 */
+.p-faq { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--grid-gap-cards); align-items: start; }
+.p-faq__head { grid-column: 1 / span 4; position: sticky; top: calc(var(--header-h) + var(--head-gap)); min-width: 0; }
+.p-faq__list { grid-column: 6 / -1; min-width: 0; }
+@media (max-width: 1023px) { .p-faq { row-gap: var(--head-gap); } .p-faq__head, .p-faq__list { grid-column: 1 / -1; position: static; } }
+</style>
+<script defer src="kit/components/components.js"></script>
+<script defer src="kit/sections/js/sections.js"></script>
+</head>
+<body>
+
+<header class="k-header">
+  <div class="k-header__inner">
+    <a class="k-header__logo" href="#" aria-label="Clearnote home">clearnote</a>
+    <nav class="k-header__nav" aria-label="Main">
+      <a class="k-btn k-btn--quiet" href="#funktionen">Features</a>
+      <a class="k-btn k-btn--quiet" href="#ablauf">How it works</a>
+      <a class="k-btn k-btn--quiet" href="#sicherheit">Security</a>
+      <a class="k-btn k-btn--quiet" href="#preise">Pricing</a>
+    </nav>
+    <div class="k-header__end"><a class="k-btn k-btn--secondary" href="#start">Book a demo</a><a class="k-btn k-btn--primary" href="#preise">Start free</a></div>
+  </div>
+</header>
+
+<main>
+
+<!-- 1 · Hero (T1) -->
+<!-- Starter: replace every text, name and value with the user's product; keep classes and structure. -->
+<section id="hero" class="m-section m-t1" data-muster="t1" data-pad="hero" data-logos="ohne" data-muster-grund="T1 tabs=3 logos=none fig=present – home page, the visitor must first SEE a call being written up while it runs; the satellite shows the three things that come out of it (summary, actions, answers). Considered T2 (no stage object) and T9 (window without the promise). No customer logos exist → logos=none.">
+  <div class="m-wrap" data-breite="weit">
+    <div class="m-t1__stage">
+      <!-- Scene: satellite – the visitor must SEE what the team gets from the call → native form: a small tabbed readout
+           (summary, action items, an answer from past meetings) → tour every 4 s + caret on the summary. -->
+      <div class="k-console m-t1__console" data-grafik data-k-autoplay data-k-loop="caret">
+        <div class="k-console__bar">
+          <div class="k-console__tabs" role="tablist" aria-label="Output">
+            <button class="k-console__tab" role="tab" id="h-ta" aria-controls="h-pa" aria-selected="true">Summary</button>
+            <button class="k-console__tab" role="tab" id="h-tb" aria-controls="h-pb" aria-selected="false" tabindex="-1">Actions</button>
+            <button class="k-console__tab" role="tab" id="h-tc" aria-controls="h-pc" aria-selected="false" tabindex="-1">Ask</button>
+          </div>
+          <span class="k-console__skel" aria-hidden="true"></span>
+        </div>
+        <div class="k-console__body" role="tabpanel" id="h-pa" aria-labelledby="h-ta"><span class="dim">product sync · 31 min · 4 people</span><span class="ok">decided   rollout starts 14 May</span><span class="dim">open      does Acme need SSO first?</span><span><span class="p">~&gt;</span> <span class="k-caret"></span></span></div>
+        <div class="k-console__body" role="tabpanel" id="h-pb" aria-labelledby="h-tb" hidden><span class="dim">Tom    fix CSV export     Fri</span><span class="dim">Ana    rollout plan       Mon</span><span class="dim">Mei    ask Acme about SSO Wed</span><span class="ok">3 items sent to Trackly</span></div>
+        <div class="k-console__body" role="tabpanel" id="h-pc" aria-labelledby="h-tc" hidden><span class="dim">what did we promise Acme?</span><span class="ok">rollout by 14 May, export first</span><span class="dim">source  Acme kickoff · 12:41</span><span class="dim">source  weekly sync · 08:15</span></div>
+      </div>
+      <span class="k-fig m-t1__fig"><span class="k-fig__no">Fig. 1</span>Product sync · live</span>
+      <!-- Scene: main – the visitor must SEE Clearnote inside a real video call, writing down who says what → native form:
+           the call window with four participant tiles and the live caption line → solo object on a dot stage; loop = speaker
+           cycle (the speaking ring moves, the caption swaps to that person's line). -->
+      <div class="m-t1__art" data-grafik data-k-play>
+        <div class="k-scene k-dots" data-k-part>
+          <div class="k-scene__set">
+            <div class="k-scene__main">
+              <div class="k-call" data-k-loop="cycle" data-k-sel=".k-call__tile" data-k-cls="is-speaking">
+                <div class="k-call__head"><span class="k-call__title">Product sync</span><span class="k-badge">Recording</span><span class="k-call__time">00:31:12</span></div>
+                <div class="k-call__grid">
+                  <figure class="k-call__tile is-speaking" data-ton="1" data-k-who="Ana" data-k-say="Let's move the rollout to the 14th."><img src="kit/components/images/call-400/creative-founder-by-the-atelier-window.webp" width="400" height="250" alt="" loading="lazy"><figcaption class="k-call__name">Ana Kim</figcaption></figure>
+                  <figure class="k-call__tile" data-ton="2" data-k-who="Tom" data-k-say="Acme needs the CSV export first."><img src="kit/components/images/call-400/focused-data-analyst-glances-up-at-work.webp" width="400" height="250" alt="" loading="lazy"><figcaption class="k-call__name">Tom Berg</figcaption></figure>
+                  <figure class="k-call__tile" data-ton="3" data-k-who="Mei" data-k-say="I'll check if they need SSO."><img src="kit/components/images/call-400/customer-success-manager-at-her-workstation.webp" width="400" height="250" alt="" loading="lazy"><figcaption class="k-call__name">Mei Lin</figcaption></figure>
+                  <figure class="k-call__tile" data-ton="4" data-k-who="Joe" data-k-say="Then the 14th works for support."><img src="kit/components/images/call-400/founder-beside-the-office-glass-partition.webp" width="400" height="250" alt="" loading="lazy"><figcaption class="k-call__name">Joe Ortiz</figcaption></figure>
+                </div>
+                <p class="k-call__caption" data-k-caption><span class="k-call__who">Ana</span><span>Let's move the rollout to the 14th.</span></p>
+                <div class="k-call__bar"><span class="k-call__btn">Mic</span><span class="k-call__btn">Cam</span><span class="k-call__btn">Share</span><span class="k-call__btn k-call__btn--leave">Leave</span></div>
+              </div>
+            </div>
+            <div class="k-scene__sats" data-lage="unten" data-k-wipe>
+              <div class="k-satcard"><span class="k-satcard__label">Notes sent <span class="k-badge k-badge--neutral">47 s</span></span><span class="k-satcard__rows"><span class="k-satcard__row"><b>Chatter #product</b><time>summary</time></span><span class="k-satcard__row"><b>Trackly</b><time>3 items</time></span><span class="k-satcard__row"><b>Pipewell</b><time>call notes</time></span></span></div>
+            </div>
+          </div>
+        </div>
+        <p class="k-ascii__axis" data-k-part>Callwave · Meetloop · Huddlr</p>
+      </div>
+      <h1 class="k-display m-t1__h1">Every meeting, written up in a minute</h1>
+    </div>
+  </div>
+</section></main>
+
+</body>
+</html>

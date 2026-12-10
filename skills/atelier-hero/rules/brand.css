@@ -1,0 +1,162 @@
+
+
+@import url("https://fonts.googleapis.com/css2?family=Momo+Trust+Sans:wght@400;500;600&family=Hanken+Grotesk:wght@400;500;600&family=Mona+Sans:wght@400;500;600&family=Funnel+Sans:wght@400;500;600&family=Inter:opsz,wght@14..32,400..600&family=Geist+Mono:wght@400&family=PT+Serif&display=swap");
+
+
+:root, .k-on-art, .k-art:not([data-art="flach"]), [data-kunst-insel] {
+  
+  
+  --font-head: "Momo Trust Sans", "Hanken Grotesk", system-ui, sans-serif; --font-lead: "Hanken Grotesk", "Inter", system-ui, sans-serif;
+  --font-text: "Inter", system-ui, sans-serif;                              
+  --font-mono: "Geist Mono", ui-monospace, monospace;                       
+  --label-case: uppercase;                                                  
+  --label-track: 1;                                                         
+  --button-case: none;                                                      
+  --button-track: 0em;                                                      
+  --font-quote: "PT Serif", Georgia, serif;                                 
+  --head-weight: 400;                                                       
+  --text-strong-weight: 500;                                                
+
+  
+  --round: 1;             
+  --shade: #181514;       
+
+  
+  --neutral-tint-c: 0;  --neutral-tint-h: 39;
+
+  
+  --page: #FAF8F1;            
+  --background: #F2F0EE;      
+  --surface: #EDEBE4;         
+  --surface-hover: #E4E2DA;   
+  --surface-raised: #FFFFFF;  
+  --surface-tile: #E7E4E2;    
+
+  
+  --ink: #181514;             
+  --text-body-muted: color-mix(in srgb, #181514 74.2%, transparent);  
+  --text-muted: color-mix(in srgb, #181514 63.6%, transparent);       
+  --text-decor: color-mix(in srgb, #181514 42.4%, transparent);       
+
+  
+  --line: color-mix(in srgb, #000000 10.6%, transparent);             
+  --line-subtle: color-mix(in srgb, #000000 10.6%, transparent);      
+  --line-input: color-mix(in srgb, #181514 15.9%, transparent);       
+
+  
+  --accent: #FE5500;          
+  --accent-hover: #D95426;    
+  --accent-on-dark: #FF703E;  
+  --accent-text: #C33F00;     
+  --on-accent: #FBFBF8;       
+  
+  --band-primary: #FE5500;  --on-band-primary: #FBFBF8;  --band-primary-hover: #D95426;
+
+  
+  --dark: #181514;            
+  --dark-deep: #11100E;       
+  --dark-card: color-mix(in srgb, #FFFFFF 5.3%, transparent);         
+  --dark-glass: color-mix(in srgb, var(--object) 40%, transparent);  --dark-glass-hover: color-mix(in srgb, var(--object) 60%, transparent);   
+  --dark-raised: #272320;     
+  --dark-chip: #322E2B;       
+  --dark-terminal: color-mix(in srgb, #191816 90%, transparent);    
+  --on-dark: #FFFFFF;
+  --on-dark-1: color-mix(in srgb, #FFFFFF 84.8%, transparent);        
+  --on-dark-2: color-mix(in srgb, #FFFFFF 58.3%, transparent);        
+  --on-dark-3: color-mix(in srgb, #FFFFFF 53%, transparent);        
+  --on-dark-warm: #EEE9E1;                                          
+  --dline: color-mix(in srgb, #FFFFFF 8.5%, transparent);             
+
+  
+  --success: #61B35E;         
+  --success-text: #4A5420;    
+  --success-bg: color-mix(in srgb, #5D6D32 10%, transparent);
+  --danger: #D95426;          
+  --danger-text: #A33F00;     
+  --danger-bg: color-mix(in srgb, #D95426 10%, transparent);
+  --warning-text: #A33F00;    
+  
+  --warning: #E4B740;               
+  --success-mark: #5D6D32;          
+  --success-line: #61B35E;          
+  --accent-text-strong: #A33F00;    
+  --band-secondary-hover: #EEE9E1;  
+  --focus: var(--accent);           
+
+  
+  --g-1: #FE5500; --g-1-light: #FFF1EB; --g-1-dark: #A33F00;   
+  --g-2: #5D6D32; --g-2-light: #F2F4EA; --g-2-dark: #4A5420;   
+  --g-3: #61B35E; --g-3-light: #ECF8ED; --g-3-dark: #2B583E;   
+  --g-4: #F6E7D7; --g-4-light: #FCF4EC; --g-4-dark: #8F887F;   
+  --g-5: #EEE9E1; --g-5-light: #FAF8F1; --g-5-dark: #272320;   
+  --g-6: #8F887F; --g-6-light: #EFEDE6; --g-6-dark: #44413D;   
+  --g-7: #E4B740; --g-7-light: #FDF6E2; --g-7-dark: #8A6714;   
+  --g-8: #7EBAE3; --g-8-light: #EDF6FD; --g-8-dark: #305C7F;   
+
+  
+  --art-1: #DCD6C6; --art-1-light: #F6F2EA;   
+  --art-2: #8F9C6F; --art-2-light: #DFE5C6;   
+  --art-3: #5C564E; --art-3-light: #BCB4A8;   
+  --art-1-tint: #D1B891; --art-2-tint: #8F9C6F; --art-3-tint: #6B5A47;   
+  --art-hi: #FFFFFF;          
+  --art-shade: #181514;       
+  
+  --on-art: #181514;  --on-art-3: #595754;
+  
+  --object: #181514;  --object-raised: #272320;  --object-chip: #322E2B;  --on-object: #FFFFFF;  --on-object-3: #9A9998;
+  
+  --lw-head-kopf: calc(0.008em - 0.032 * max(0px, 1em - 12px) - 0.02 * max(0px, 1em - 16px) - 0.0248 * max(0px, 1em - 32px) + 0.0208 * max(0px, 1em - 72px)); --lw-head-text: calc(0.008em - 0.032 * max(0px, 1em - 12px) - 0.02 * max(0px, 1em - 16px) - 0.0248 * max(0px, 1em - 32px) + 0.0208 * max(0px, 1em - 72px));   
+  --lw-lead-kopf: calc(0.006em - 0.024 * max(0px, 1em - 12px) - 0.02 * max(0px, 1em - 16px) - 0.0206 * max(0px, 1em - 32px) + 0.0176 * max(0px, 1em - 72px)); --lw-lead-text: calc(0.006em - 0.024 * max(0px, 1em - 12px) - 0.02 * max(0px, 1em - 16px) - 0.0206 * max(0px, 1em - 32px) + 0.0176 * max(0px, 1em - 72px));   
+  --lw-text-kopf: calc(0.009em - 0.036 * max(0px, 1em - 12px) + 0.001 * max(0px, 1em - 16px) - 0.014 * max(0px, 1em - 32px) + 0.012 * max(0px, 1em - 72px)); --lw-text-text: calc(0.009em - 0.036 * max(0px, 1em - 12px) + 0.001 * max(0px, 1em - 16px) - 0.014 * max(0px, 1em - 32px) + 0.012 * max(0px, 1em - 72px));   
+  --lw-mono-kopf: calc(0.005em - 0.02 * max(0px, 1em - 12px) - 0.009 * max(0px, 1em - 16px) - 0.0114 * max(0px, 1em - 32px) + 0.0104 * max(0px, 1em - 72px)); --lw-mono-text: calc(0.005em - 0.02 * max(0px, 1em - 12px) - 0.009 * max(0px, 1em - 16px) - 0.0114 * max(0px, 1em - 32px) + 0.0104 * max(0px, 1em - 72px));   
+  --lw-quote-kopf: calc(0.005em - 0.02 * max(0px, 1em - 12px) - 0.023 * max(0px, 1em - 16px) - 0.0224 * max(0px, 1em - 32px) + 0.0184 * max(0px, 1em - 72px)); --lw-quote-text: calc(0.005em - 0.02 * max(0px, 1em - 12px) - 0.023 * max(0px, 1em - 16px) - 0.0224 * max(0px, 1em - 32px) + 0.0184 * max(0px, 1em - 72px));   
+  
+}
+
+
+:root[data-modus="dunkel"] {
+  
+  color-scheme: dark;
+  --shade: #000000;
+  --page: #181514;  --background: #141110;  --surface: #0C0908;  --surface-hover: #0A0605;  --surface-raised: #282524;  --surface-tile: #0A0706;
+  --ink: #EFEAE8;
+  --text-body-muted: color-mix(in srgb, var(--ink) 74.2%, transparent);
+  --text-muted: color-mix(in srgb, var(--ink) 63.6%, transparent);
+  --text-decor: color-mix(in srgb, var(--ink) 42.4%, transparent);
+  --line: color-mix(in srgb, var(--ink) 10%, transparent);   
+  --line-subtle: color-mix(in srgb, var(--ink) 9.8%, transparent);    --line-edge: color-mix(in srgb, var(--ink) 10%, var(--page));  --dline-edge: color-mix(in srgb, #1A1715 13%, var(--dark));      
+  --row-line: color-mix(in srgb, var(--ink) 5%, transparent);   
+  --line-input: color-mix(in srgb, var(--ink) 13%, transparent);   
+  --head-line: color-mix(in srgb, var(--ink) 10.3%, transparent);   
+  --accent-text: #F37453;  --on-mark: #181514;   
+  
+  
+  --dark: #F9F7F3;  --dark-deep: #F0EEE8;  --dark-raised: #FFFFFC;  --dark-chip: #FFFFFF;
+  --dark-card: color-mix(in srgb, #FFFFFF 58.3%, transparent);  --dark-terminal: color-mix(in srgb, #FFFFFC 92%, transparent);
+  --dark-glass: color-mix(in srgb, var(--object) 72%, transparent);  --dark-glass-hover: color-mix(in srgb, var(--object) 84%, transparent);   
+  --on-dark: #1A1715;
+  --on-dark-1: color-mix(in srgb, #1A1715 84.8%, transparent);  --on-dark-2: color-mix(in srgb, #1A1715 74.2%, transparent);  --on-dark-3: color-mix(in srgb, #1A1715 70%, transparent);
+  --well-ink: #000000;  --well-mix: 22%;
+  --term-ok: #1A6E37;  --term-warn: #765B17;  --term-info: #2B5374;   
+  --on-dark-warm: #2A2621;  --dline: color-mix(in srgb, #1A1715 13%, transparent);     --accent-on-dark: #B12313;
+  --success-text: #A2AD76;  --danger: #DB572A;  --danger-text: #F69A75;  --warning-text: #F69A75;  --success: #4B9C4E;
+  --g-1-light: #4B241A; --g-1-dark: #FFBBA6;
+  --success-mark: #8D9C6D;  --success-line: #66C776;  --accent-text-strong: #FFBBA6;  --band-secondary-hover: #272423;   
+  --g-2: #8D9C6D; --g-2-light: #2E3420; --g-2-dark: #CDD4B7;
+  --g-3: #66C776; --g-3-light: #1A381E; --g-3-dark: #B3DDB6;
+  --g-4: #322A21; --g-4-light: #201C17; --g-4-dark: #C1B9B0;
+  --g-5: #272423; --g-5-light: #181514;
+  --g-6: #A69F96; --g-6-light: #0D0A09; --g-6-dark: #C4BFB7;
+  --g-7-light: #3F2E0C; --g-7-dark: #E4CDA1;
+  --g-8-light: #213341; --g-8-dark: #BCD5E6;
+  
+  --tone-2: #373F24;  --tone-4: #3A352A;
+  --mono-filter: brightness(0) invert(1);
+  --tone-fill: 30%;  --tone-fill-strong: 45%;
+  --mock-gray-1: color-mix(in srgb, #000000 17%, transparent);  --mock-gray-2: color-mix(in srgb, #000000 21.2%, transparent);   
+  
+  --shadow-ring: 0 0 0 1px color-mix(in srgb, var(--ink) 4.5%, var(--surface-raised));   
+  --shadow-xs: 0 1px 2px color-mix(in srgb, var(--shade) 24%, transparent);   
+  --shadow-lift: 0 0 0 1px var(--line);
+  --k-panel-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 9%, var(--surface-raised));   
+}

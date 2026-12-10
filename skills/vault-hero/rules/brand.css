@@ -1,0 +1,172 @@
+
+
+
+@import url("https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..500&family=Fustat:wght@400..600&family=Geist+Mono:wght@400..500&display=swap");
+
+
+:root, .k-on-art, [data-kunst-insel] {
+  
+  --font-display: "Newsreader", Georgia, serif;   
+  --font-title: "Fustat", "Inter", system-ui, sans-serif;           
+  --font-text: "Fustat", "Inter", system-ui, sans-serif;            
+  --font-mono: "Geist Mono", ui-monospace, monospace;              
+  --display-features: "liga" 1;                                     
+  --track-head: 0.03em;                                             
+  --track-text: 0.035em;   
+  --char-w: 7.0px;   
+  --cap-shift: 0.06em;   
+  --label-case: none;      
+  --label-track: 0em;      
+
+  
+  --round: 1;                 
+  --shade: #131313;           
+
+  
+  --page: #FFFFFF;            
+  --card: #FFFFFF;            
+  --section-bg: #F6F5F3;      
+  --background: #F6F5F3;      
+  --surface-subtle: #F6F5F3;  
+  --surface-hover: #F3F1EF;   
+  --muted: #FBFBFB;           
+  --fill-quiet: color-mix(in srgb, #131313 6.36%, transparent);   
+  --fill-quiet-hover: color-mix(in srgb, #131313 10.6%, transparent);
+
+  
+  --ink: #131313;             
+  --ink-hover: #696969;       
+  --text-body-muted: #2C2C2C; 
+  --text-muted: #616161;      
+  --text-subtle: #616161;     
+  --text-decor: #868686;      
+  --logo-ink: color-mix(in srgb, #131313 61.48%, transparent);    
+
+  
+  --line: color-mix(in srgb, #AAA4A0 21.2%, transparent);        
+  --hairline: color-mix(in srgb, #131313 6.36%, transparent);     
+  --line-control: color-mix(in srgb, #AAA4A0 21.2%, transparent);
+
+  
+  --primary: #0D3329;         
+  --primary-hover: #105840;   
+  --on-primary: #FFFFFF;      
+  --hover-fill: #105840;      
+  --accent: #105840;          
+  --accent-text: #105840;
+  --focus: #105840;
+
+  
+  --dark: #0D3329;            
+  --dark-deep: #0C2721;       
+  --dark-card: color-mix(in srgb, #FFFFFF 10%, #0D3329);      
+  --dark-raised: color-mix(in srgb, #FFFFFF 15%, #0D3329);    
+  --dark-chip: color-mix(in srgb, #FFFFFF 15%, transparent);  
+  --on-dark: #FFFFFF;
+  --on-dark-1: color-mix(in srgb, #FFFFFF 80%, transparent);  
+  --on-dark-2: color-mix(in srgb, #FFFFFF 70%, transparent);  
+  --on-dark-3: color-mix(in srgb, #FFFFFF 65%, transparent);  
+  --dline: color-mix(in srgb, #FFFFFF 12%, transparent);      
+  --dline-input: color-mix(in srgb, #FFFFFF 40%, transparent);
+  --band-primary: #FFFFFF;  --on-band-primary: #131313;  --band-primary-hover: #F7F6F4;  
+  --texture-ink: #FFFFFF;     
+  --texture-alpha: 0.09;
+
+  
+  --success: #1EA46A;         
+  --success-text: #076847;    
+  --success-bg: color-mix(in srgb, #1EA46A 10%, transparent);
+  --danger: #DE492E;          
+  --danger-text: #B6332D;     
+  --danger-bg: color-mix(in srgb, #DE492E 10%, transparent);
+  --info: #166DBD;            
+  --info-text: #005D99;       
+  --warning-text: #845800;    
+  --cream: #F7F4ED;           
+
+  
+  
+  --g-1: var(--mock-brand); --g-2: var(--mock-c2); --g-3: var(--mock-c3); --g-4: var(--mock-c4);
+
+  
+  --mock-bg: #FDFDFC;  --mock-ground: #FDFDFC;  --mock-raised: #F8F8F7;  --mock-well: #F0EFEE;
+  --mock-ring: #FFFFFF;  --mock-line: color-mix(in srgb, #0A0808 10.6%, transparent);
+  --mock-text: #1B1816;  --mock-text-2: #383430;  --mock-text-3: #605954;  --mock-text-4: #A6A09C;   
+  --mock-brand: #10593F;  --mock-on-brand: #FFFFFF;  --mock-c2: #3E91BF;  --mock-c3: #3A627C;  --mock-c4: #A27A90;   
+  
+  --g-paper: #F6F5F3;  --g-paper-2: #F4F3F0;  --g-floor: #E5E3DF;
+  --g-depth: 1;  --g-edge: #FFFFFF;          
+  --g-tone-top: 62%;  --g-tone-bot: 25%;     
+
+  
+  --art-base: #0D3329;  --art-deep: #0C2721;  --art-1: #105840;  --art-hi: #FFFFFF;  --art-shade: #081B16;
+  --on-art: #FFFFFF;  --on-art-2: color-mix(in srgb, #FFFFFF 80%, transparent);  --on-art-3: color-mix(in srgb, #FFFFFF 72%, transparent);
+  
+  --object: #131313;  --object-raised: #282828;  --on-object: #FFFFFF;  --on-object-2: color-mix(in srgb, #FFFFFF 80%, transparent);  --on-object-3: color-mix(in srgb, #FFFFFF 65%, transparent);
+  --mono-filter: none;
+  
+  --lw-display-kopf: calc(0.005em - 0.02 * max(0px, 1em - 12px) - 0.011 * max(0px, 1em - 16px) - 0.0158 * max(0px, 1em - 32px) + 0.0128 * max(0px, 1em - 72px)); --lw-display-text: calc(0.005em - 0.02 * max(0px, 1em - 12px) - 0.011 * max(0px, 1em - 16px) - 0.0158 * max(0px, 1em - 32px) + 0.0128 * max(0px, 1em - 72px));   
+  --lw-title-kopf: calc(0.03em - 0.04 * max(0px, 1em - 12px) - 0.012 * max(0px, 1em - 16px) - 0.0222 * max(0px, 1em - 32px) + 0.0192 * max(0px, 1em - 72px)); --lw-title-text: calc(0.03em - 0.04 * max(0px, 1em - 12px) - 0.012 * max(0px, 1em - 16px) - 0.0222 * max(0px, 1em - 32px) + 0.0192 * max(0px, 1em - 72px));   
+  --lw-text-kopf: calc(0.03em - 0.04 * max(0px, 1em - 12px) - 0.012 * max(0px, 1em - 16px) - 0.0222 * max(0px, 1em - 32px) + 0.0192 * max(0px, 1em - 72px)); --lw-text-text: calc(0.03em - 0.04 * max(0px, 1em - 12px) - 0.012 * max(0px, 1em - 16px) - 0.0222 * max(0px, 1em - 32px) + 0.0192 * max(0px, 1em - 72px));   
+  --lw-mono-kopf: calc(0.005em - 0.02 * max(0px, 1em - 12px) - 0.009 * max(0px, 1em - 16px) - 0.0114 * max(0px, 1em - 32px) + 0.0104 * max(0px, 1em - 72px)); --lw-mono-text: calc(0.005em - 0.02 * max(0px, 1em - 12px) - 0.009 * max(0px, 1em - 16px) - 0.0114 * max(0px, 1em - 32px) + 0.0104 * max(0px, 1em - 72px));   
+  --track-head: 0em;   
+  --track-text: 0em;   
+  
+}
+
+
+:root[data-modus="dunkel"] {
+  color-scheme: dark;
+  --shade: #000000;
+  --page: #131313;  --card: #1E1E1E;  --section-bg: #0F0F0F;  --background: #0F0F0F;
+  --surface-subtle: #0C0C0C;  --surface-hover: #080808;  --muted: #0C0C0C;
+  --fill-quiet: color-mix(in srgb, #F1F1F1 8.48%, transparent);  --fill-quiet-hover: color-mix(in srgb, #F1F1F1 14.84%, transparent);
+  --ink: #F1F1F1;  --ink-hover: color-mix(in srgb, #F1F1F1 63.6%, transparent);
+  --text-body-muted: color-mix(in srgb, #F1F1F1 86.92%, transparent);
+  --text-muted: color-mix(in srgb, #F1F1F1 63.6%, transparent);  --text-subtle: color-mix(in srgb, #F1F1F1 63.6%, transparent);
+  --text-decor: color-mix(in srgb, #F1F1F1 42.4%, transparent);
+  --logo-ink: color-mix(in srgb, #F1F1F1 47.7%, transparent);
+  --line: color-mix(in srgb, #FFFFFF 6.81%, transparent);  --hairline: color-mix(in srgb, #FFFFFF 7.42%, transparent);   
+  --line-control: color-mix(in srgb, #FFFFFF 6.78%, transparent);   
+  --primary: #0D3329;  --primary-hover: #105840;  --on-primary: #FFFFFF;  --hover-fill: #105840;   
+  --accent: #83D5B0;  --accent-text: #83D5B0;  --focus: #83D5B0;
+  
+  --dark: #DAF3E5;  --dark-deep: #CBECDD;
+  --dark-card: #EDFCF5;  --dark-raised: #F9FFFC;  --dark-chip: color-mix(in srgb, #0D3329 10%, transparent);
+  --on-dark: #0D3329;
+  --on-dark-1: color-mix(in srgb, #0D3329 88%, transparent);  --on-dark-2: color-mix(in srgb, #0D3329 80%, transparent);  --on-dark-3: color-mix(in srgb, #0D3329 76%, transparent);
+  --dline: color-mix(in srgb, #0D3329 20%, transparent);  --dline-input: color-mix(in srgb, #0D3329 58%, transparent);   
+  --band-primary: #0D3329;  --on-band-primary: #FFFFFF;  --band-primary-hover: #105840;
+  --texture-ink: #0D3329;
+  --success: #45C284;  --success-text: #7BD9A3;  --success-bg: color-mix(in srgb, #45C284 14%, transparent);
+  --danger: #F56A5B;  --danger-text: #FC9E8A;  --danger-bg: color-mix(in srgb, #F56A5B 14%, transparent);
+  --info: #63AFF1;  --info-text: #63AFF1;  --warning-text: #F8BA67;
+  --cream: #202020;
+  --mock-bg: #1E1E1E;  --mock-ground: #131313;  --mock-raised: #101010;  --mock-well: #0C0C0C;
+  --mock-ring: color-mix(in srgb, #FFFFFF 6.36%, transparent);  --mock-line: color-mix(in srgb, #FFFFFF 7.84%, var(--mock-bg));  
+  --mock-text: #F1F1F1;  --mock-text-2: color-mix(in srgb, #F1F1F1 86.92%, transparent);  --mock-text-3: color-mix(in srgb, #F1F1F1 65.72%, transparent);  --mock-text-4: color-mix(in srgb, #F1F1F1 42.4%, transparent);
+  --mock-brand: #83D5B0;  --mock-on-brand: #0D3329;  --mock-c2: #7FC0E6;  --mock-c3: #92B6CE;  --mock-c4: #C8A9BC;
+  
+  --g-paper: #101010;  --g-paper-2: #0E0E0E;  --g-floor: #070707;
+  --g-depth: 4;  --g-edge: color-mix(in srgb, #FFFFFF 9%, transparent);
+  --g-tone-top: 58%;  --g-tone-bot: 20%;
+  --mock-filter: none;
+  --mono-filter: brightness(0) invert(1);
+  --line-raised: color-mix(in srgb, #FFFFFF 6%, var(--card));  --line-sunk: color-mix(in srgb, #FFFFFF 6.4%, var(--page));   
+  --line-control: var(--line-raised);   
+  --shadow-card: 0 0 0 var(--line-w) var(--line-raised);  --shadow-pop: 0 0 0 var(--line-w) var(--line-raised);   
+}
+
+:root[data-modus="dunkel"] :is(.k-on-art, [data-kunst-insel]) { color-scheme: light; }
+
+
+:root[data-modus="dunkel"][data-band="fest"] {
+  --dark: #0D3329;  --dark-deep: #0C2721;  --dark-card: color-mix(in srgb, #FFFFFF 10%, #0D3329);  --dark-raised: color-mix(in srgb, #FFFFFF 15%, #0D3329);
+  --dark-chip: color-mix(in srgb, #FFFFFF 15%, transparent);  --on-dark: #FFFFFF;  --on-dark-1: color-mix(in srgb, #FFFFFF 80%, transparent);
+  --on-dark-2: color-mix(in srgb, #FFFFFF 70%, transparent);  --on-dark-3: color-mix(in srgb, #FFFFFF 65%, transparent);
+  --dline: color-mix(in srgb, #FFFFFF 12%, transparent);  --dline-input: color-mix(in srgb, #FFFFFF 40%, transparent);
+  --band-primary: #FFFFFF;  --on-band-primary: #131313;  --band-primary-hover: #F7F6F4;  --texture-ink: #FFFFFF;
+}
+
+:root[data-modus="dunkel"][data-buehne="modus"] .k-stage { background-color: var(--surface-subtle); --band-base: var(--surface-subtle); --band-deep: var(--surface-muted, var(--surface-subtle)); --band-lit: var(--surface-subtle); --band-on: var(--ink); }
+

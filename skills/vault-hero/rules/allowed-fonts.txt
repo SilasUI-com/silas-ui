@@ -1,0 +1,69 @@
+# Allowed font families (Google Fonts). Use only these for headings, text and buttons.
+# Weights: headings and buttons 400, 500 or 600 (never 300, never above 600); body text 400.
+
+# Sans
+Rethink Sans
+Atkinson Hyperlegible Next
+Figtree
+Hanken Grotesk
+Momo Trust Sans
+Google Sans
+Inter
+Poppins
+Zalando Sans
+DM Sans
+Work Sans
+Manrope
+IBM Plex Sans
+Outfit
+Plus Jakarta Sans
+Space Grotesk
+Inter Tight
+Almarai
+Questrial
+Instrument Sans
+Albert Sans
+Google Sans Flex
+Mozilla Headline
+Mozilla Text
+Onest
+Geist
+Syne
+IBM Plex Sans Condensed
+Golos Text
+Parkinsans
+Stack Sans Headline
+Stack Sans Text
+Anuphan
+Mona Sans
+Funnel Sans
+Wix Madefor Display
+Wix Madefor Text
+Radio Canada Big
+Host Grotesk
+Fustat
+Zalando Sans SemiExpanded
+TASA Orbiter
+Inclusive Sans
+Asta Sans
+# Serif
+Fraunces
+Libre Caslon Text
+PT Serif
+Libre Baskerville
+Instrument Serif
+STIX Two Text
+Vollkorn
+Newsreader
+Gloock
+Averia Serif Libre
+# Display
+Dela Gothic One
+Funnel Display
+# Mono (always allowed)
+JetBrains Mono
+Roboto Mono
+IBM Plex Mono
+DM Mono
+Space Mono
+Geist Mono

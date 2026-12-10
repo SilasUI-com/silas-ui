@@ -1,0 +1,342 @@
+
+
+:root, .k-on-art, .k-art:not([data-art="flach"]), [data-kunst-insel] {
+  color-scheme: light;
+  
+  --on-object-1: color-mix(in srgb, var(--on-object) 80%, transparent);
+  --on-object-2: color-mix(in srgb, var(--on-object) 55%, transparent);
+  --object-line: color-mix(in srgb, var(--on-object) 8%, transparent);
+  
+  --on-art-2: color-mix(in srgb, var(--on-art) 70%, transparent);
+  
+  --term-ok: var(--success-line);  --term-warn: var(--warning);  --term-info: var(--g-8);
+  
+  --well-ink: var(--ink);  --well-mix: 4%;
+  
+  --on-mark: var(--on-accent);
+  --shadow-ring: 0 0 0 1px color-mix(in srgb, var(--shade) 6%, transparent), 0 1px 2px color-mix(in srgb, var(--shade) 4%, transparent), 0 2px 6px color-mix(in srgb, var(--shade) 4%, transparent); 
+  --shadow-xs: 0 1px 2px color-mix(in srgb, var(--shade) 5%, transparent);   
+  --shadow-lift: 0 0 0 1px color-mix(in srgb, var(--shade) 6%, transparent), 0 2px 4px color-mix(in srgb, var(--shade) 4%, transparent), 0 8px 24px color-mix(in srgb, var(--shade) 7%, transparent); 
+  --shadow-dialog: 0 28px 90px color-mix(in srgb, var(--shade) 34%, transparent); 
+  --row-line: color-mix(in srgb, var(--ink) 6.4%, transparent);   
+  --head-line: color-mix(in srgb, var(--ink) 13.8%, transparent);  
+  --mock-gray-1: color-mix(in srgb, var(--ink) 5.3%, transparent);    
+  --mock-gray-2: color-mix(in srgb, var(--ink) 6.4%, transparent);    
+  --mock-gray-3: color-mix(in srgb, var(--ink) 8.5%, transparent);    
+  --mock-gray-4: color-mix(in srgb, var(--ink) 13.8%, transparent);   
+  --mock-gray-5: color-mix(in srgb, var(--ink) 21.2%, transparent);   
+  --tone-1: var(--g-4);                                            
+  --tone-2: var(--art-2);                                          
+  --tone-3: color-mix(in srgb, var(--accent) 45%, var(--g-4));     
+  --tone-4: var(--art-1);                                          
+  --tone-5: var(--g-6);                                            
+}
+
+:root {
+  
+  --space-k: 1.07;  --radius-k: 1.07;  --ramp-k: 1.06;  --track-k: 1.08;
+  --sp-unit: 4px;               
+
+  
+  --motion-on: 1;
+
+  
+  --sp-1: round(calc(1 * var(--sp-unit) * var(--space-k)), 1px);  --sp-2: round(calc(2 * var(--sp-unit) * var(--space-k)), 1px);  --sp-3: round(calc(3 * var(--sp-unit) * var(--space-k)), 1px); --sp-4: round(calc(4 * var(--sp-unit) * var(--space-k)), 1px); --sp-5: round(calc(5 * var(--sp-unit) * var(--space-k)), 1px); --sp-6: round(calc(6 * var(--sp-unit) * var(--space-k)), 1px);
+  --sp-7: round(calc(7 * var(--sp-unit) * var(--space-k)), 1px); --sp-8: round(calc(8 * var(--sp-unit) * var(--space-k)), 1px); --sp-10: round(calc(10 * var(--sp-unit) * var(--space-k)), 1px); --sp-12: round(calc(12 * var(--sp-unit) * var(--space-k)), 1px); --sp-16: round(calc(16 * var(--sp-unit) * var(--space-k)), 1px); --sp-20: round(calc(20 * var(--sp-unit) * var(--space-k)), 1px); --sp-24: round(calc(24 * var(--sp-unit) * var(--space-k)), 1px); --sp-25: round(calc(25 * var(--sp-unit) * var(--space-k)), 1px);
+
+  
+  --container: 1360px;          
+  --gutter: round(calc(40px * var(--space-k)), 1px);               
+  --hero-split-copy: 52%;       
+  --hero-split-art: 48%;
+  --hero-min-h: 680px;          
+  --hero-min-h-home: 744px;
+  --hero-copy-pad-top: round(calc(160px * var(--space-k)), 1px);   
+  --hero-copy-pad-bottom: round(calc(80px * var(--space-k)), 1px);
+  --grid-gap: round(calc(24px * var(--space-k)), 1px);             
+  --grid-gap-tight: round(calc(6px * var(--space-k)), 1px);        
+  --col-gap-split: round(calc(64px * var(--space-k)), 1px);        
+  --measure-text: 575px;        
+  --measure-head: 560px;        
+
+  
+  --section-y-band: round(calc(100px * var(--space-k)), 1px);      
+  --section-y: round(calc(80px * var(--space-k)), 1px);            
+  --section-y-top: round(calc(96px * var(--space-k)), 1px);        
+  --section-y-sm: round(calc(64px * var(--space-k)), 1px);         
+  --section-y-xs: round(calc(40px * var(--space-k)), 1px);         
+  --head-gap: round(calc(24px * var(--space-k)), 1px);             
+  --head-gap-lg: round(calc(48px * var(--space-k)), 1px);          
+  --head-stack: round(calc(16px * var(--space-k)), 1px);           
+
+  
+  --fs-display: 46px;   --lh-display: 50px;   --ls-display: -0.04em;   
+  --fs-h2-lg: 40px;     --lh-h2-lg: 44px;     --ls-h2-lg: -0.03em;     
+  --fs-h2: 32px;        --lh-h2: 41.6px;      --ls-h2: -0.02em;        
+  --fs-stat: 40px;      --lh-stat: 44px;      --ls-stat: -0.03em;      
+  --fs-quote: 26px;     --lh-quote: 34px;     --ls-quote: -0.01em;     
+  --fs-art-h1: 54px;   --lh-art-h1: 56px;   --ls-art-h1: -0.04em;   
+  --fs-art-h2: 38px;   --lh-art-h2: 41.8px; --ls-art-h2: -0.03em;   
+  --fs-pull: 36px;      --lh-pull: 46px;      --ls-pull: -0.01em;      
+  --fs-quote-side: 22px; --lh-quote-side: 30px; 
+  --fs-lead: 20px;      --lh-lead: 28px;      --ls-lead: -0.02em;      
+  --fs-h3: 18px;        --lh-h3: 24px;        --ls-h3: 0;              
+  --fs-body: 16px;      --lh-body: 24px;      --ls-body: -0.006em;     
+  --fs-body-sm: 15px;   --lh-body-sm: 22px;   --ls-body-sm: 0;         
+  --fs-ui: 14px;        --lh-ui: 20px;        --ls-ui: -0.006em;       
+  --fs-small: 13px;     --lh-small: 18px;                              
+  --fs-caption: 12px;   --lh-caption: 16px;                            
+  --fs-label: 11px;     --lh-label: 16px;     --ls-label: calc(0.12em * var(--track-k) * var(--label-track, 1));      
+  --fs-eyebrow: 13px;   --lh-eyebrow: 16px;   --ls-eyebrow: calc(0.12em * var(--track-k));    
+  --fs-label-lg: 12px;  --lh-label-lg: 16px;  --ls-label-lg: calc(0.12em * var(--track-k) * var(--label-track, 1));   
+  --fs-mono: 12px;      --lh-mono: 18px;                               
+  --fs-mono-xs: 10px;   --lh-mono-xs: 14px;   --ls-mono-xs: calc(0.08em * var(--track-k) * var(--label-track, 1));    
+  --fs-btn: 16px;       --lh-btn: 24px;                                
+  --fs-btn-sm: 14px;    --lh-btn-sm: 24px;                             
+
+  
+  --r-xs: calc(2px * var(--round) * var(--radius-k));    
+  --r-sm: calc(3px * var(--round) * var(--radius-k));    
+  --r: calc(4px * var(--round) * var(--radius-k));       
+  --r-md: calc(6px * var(--round) * var(--radius-k));    
+  --r-lg: calc(8px * var(--round) * var(--radius-k));    
+  --r-xl: calc(12px * var(--round) * var(--radius-k));   
+  --r-pill: 999px;                     
+
+  
+
+  
+  --line-w: 1px;
+  --focus-w: 2px;               
+  --focus-offset: 2px;
+
+  
+  --btn-h: 36px;                
+  --btn-pad-x: 14px;            
+  --btn-pad-x-primary: 12px;
+  --icon-btn: 36px;             
+  --badge-h: 26px;  --badge-pad-x: 10px;   
+  --chip-h: 20px;   --chip-pad-x: 8px;     
+  --nav-h: 60px;                
+  --icon: 16px;                 
+  --icon-stroke: 1px;
+
+  
+  --z-sticky: 10;  --z-float: 20;  --z-popover: 30;  --z-drawer: 40;  --z-consent: 45;  --z-dialog: 50;  --z-toast: 60;
+  --announce-h: var(--btn-h);   
+  --chrome-edge: var(--sp-6);   
+
+  
+  --art-zoom: 190%;             
+  --art-focus: 50% 38%;         
+  --art-dim: 0.34;              
+  --step-art-h: 300px;          
+  --step-art-h-tall: 380px;
+  --art-inset: round(calc(28px * var(--space-k)), 1px);            
+
+  
+  --dur-fast: calc(150ms * var(--motion-on));    
+  --dur-base: calc(200ms * var(--motion-on));    
+  --dur-fill: calc(250ms * var(--motion-on));    
+  --dur-slow: calc(300ms * var(--motion-on));    
+  --dur-pop: calc(350ms * var(--motion-on));     
+  --dur-enter: calc(450ms * var(--motion-on));   
+  --dur-scene: calc(600ms * var(--motion-on));   
+  --dur-load: calc(850ms * var(--motion-on));    
+  --ease-tone: ease;                              
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);     
+  --ease-enter: cubic-bezier(0.33, 1, 0.68, 1);   
+  --ease-scrub: cubic-bezier(0.45, 0, 0.55, 1);   
+  --ease-linear: linear;                          
+  --reveal-y: 8px;  --reveal-y-lg: 24px;
+  --art-warm: 9%;               
+  --logo-h: 20px; --logo-h-mark: 28px; --logo-max-w: 128px;   
+  --marquee-speed: 18;          
+  --dots-cycle: calc(800ms * var(--motion-on));   
+  
+  --dur-slide: calc(500ms * var(--motion-on));    
+  --slide-shift: 48px;                            
+  --dur-stage-out: calc(200ms * var(--motion-on)); 
+  --dur-stage-in: calc(350ms * var(--motion-on));  
+  --stage-out-y: -6px; --stage-in-y: 10px;
+  --dur-desc: calc(300ms * var(--motion-on));     
+  --dur-swap-out: calc(350ms * var(--motion-on)); 
+  --dur-swap-in: calc(600ms * var(--motion-on));  
+  --dur-status: calc(400ms * var(--motion-on));   
+  --swap-delay: calc(100ms * var(--motion-on));   
+  --swap-blur: 6px; --swap-blur-sm: 4px;
+  
+  --dur-enter-g: calc(600ms * var(--motion-on));  
+  --enter-y: 10px;                                
+  --enter-blur: 4px;                              
+  --enter-delay: calc(60ms * var(--motion-on));   
+  --enter-stagger: calc(100ms * var(--motion-on)); 
+  --dur-graphic: var(--dur-enter-g);              
+  --play-at: 0.35;                                
+  --autoplay-tabs: 0ms; --autoplay-slider: 0ms; 
+  --stat-delay: calc(120ms * var(--motion-on)); --stat-stagger: calc(80ms * var(--motion-on)); 
+  --rise-stagger: var(--enter-stagger);           
+  --sq-stagger: calc(45ms * var(--motion-on));    
+  --ease-press: cubic-bezier(0.2, 0.8, 0.2, 1);   
+  --ease-media: cubic-bezier(0.32, 0.72, 0, 1);   
+
+  
+  --scene-pin: 1.6;             
+  --scene-wave: 0.06;           
+  --scene-travel: 0.24;         
+  --scene-smooth: 275ms;        
+  --scene-end-scale: 0.9;       
+}
+
+@media (max-width: 767px) {
+  :root {
+    --gutter: round(calc(16px * var(--space-k)), 1px);
+    --fs-display: 34px; --lh-display: 38px;
+    --fs-h2-lg: 30px;   --lh-h2-lg: 34px;
+    --fs-h2: 26px;      --lh-h2: 34px;
+    --fs-quote: 20px;   --lh-quote: 28px;
+    --fs-art-h1: 32px;  --lh-art-h1: 36px;
+    --fs-art-h2: 26px;  --lh-art-h2: 34px;   
+    --fs-pull: 23px;    --lh-pull: 30px;
+    --fs-stat: 34px;    --lh-stat: 44px;
+    --hero-copy-pad-top: round(calc(112px * var(--space-k)), 1px); --hero-copy-pad-bottom: round(calc(40px * var(--space-k)), 1px);
+    
+    --section-y: round(calc(48px * var(--space-k)), 1px); --section-y-top: round(calc(64px * var(--space-k)), 1px); --section-y-sm: round(calc(48px * var(--space-k)), 1px);
+    --step-art-h: 240px; --step-art-h-tall: 300px; --art-inset: round(calc(16px * var(--space-k)), 1px);
+    --scene-pin: 1; --scene-end-scale: 0.78;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --motion-on: 0; }
+}
+
+
+:root {
+  
+  --app-row-h: round(calc(44px * var(--space-k)), 1px);            
+  --app-row-h-dense: round(calc(36px * var(--space-k)), 1px);
+  --app-cell-x: round(calc(12px * var(--space-k)), 1px);           
+  --app-ctl-h: 32px;            
+  --app-sidebar: 240px;
+  --app-topbar: 60px;           
+  --app-panel-pad: round(calc(20px * var(--space-k)), 1px);        
+  --app-fs: 14px;  --app-lh: 20px;        
+  --app-fs-title: 14px;                   
+  --app-fs-meta: 12px; --app-lh-meta: 16px;
+  --app-fs-chip: 12px; --app-lh-chip: 16px;
+  --app-fs-tag: 10px;  --app-lh-tag: 14px; --app-ls-tag: calc(0.08em * var(--label-track, 1));   
+  --app-ref-w: 80px;            
+  --row-pad-y: round(calc(12px * var(--space-k)), 1px);            
+
+  
+  --tone-fill: 55%;  --tone-fill-strong: 85%;   
+  --mono-filter: brightness(0);   
+  --mock-tint: 10%;                                                 
+  --guide-line: var(--mock-gray-3);
+  --guide-w: 1px;
+
+  
+  --mock-card-pad-t: round(calc(14px * var(--space-k)), 1px); --mock-card-pad-x: round(calc(16px * var(--space-k)), 1px); --mock-card-pad-b: round(calc(16px * var(--space-k)), 1px);   
+  --mock-head-pb: round(calc(12px * var(--space-k)), 1px);         
+  --mock-w: 340px;              
+  --mock-w-sm: 280px;
+  --mock-share: 0.49;           
+  --mock-w-wide: 560px;         
+  
+  --mock-w-max: calc(var(--mock-w) + var(--mock-w-sm));   
+  --phone-w: calc(var(--mock-w-sm) * 0.8);               
+  --phone-h: calc(var(--phone-w) * 18.5 / 9);            
+  --r-phone: calc(var(--r-xl) * 2);                      
+  --terminal-pad: round(calc(20px * var(--space-k)), 1px);         
+  --terminal-gap: round(calc(8px * var(--space-k)), 1px);  --terminal-pad-sm: round(calc(14px * var(--space-k)), 1px);  --terminal-gap-sm: round(calc(6px * var(--space-k)), 1px);
+}
+
+
+.k-mini, [data-grafik] .k-mini {
+  --app-row-h: round(calc(34px * var(--space-k)), 1px);  --app-row-h-dense: round(calc(28px * var(--space-k)), 1px);
+  --app-cell-x: round(calc(10px * var(--space-k)), 1px); --app-ctl-h: 24px; --app-sidebar: 160px; --app-panel-pad: round(calc(16px * var(--space-k)), 1px);
+  --app-fs: 12px; --app-lh: 16px; --app-fs-title: 13px;
+  --app-fs-meta: 12px; --app-lh-meta: 16px;
+  --app-fs-chip: 11px; --app-lh-chip: 16px;
+  --app-ref-w: 66px;
+  --row-pad-y: round(calc(8px * var(--space-k)), 1px);
+}
+
+
+:root {
+  
+  --inset-min: round(calc(16px * var(--space-k)), 1px);     
+  --row-pad-min: round(calc(8px * var(--space-k)), 1px);    
+  --stack-min: round(calc(12px * var(--space-k)), 1px);     
+  --icon-gap: round(calc(8px * var(--space-k)), 1px);       
+
+  
+  --g-pad-sm: round(calc(12px * var(--space-k)), 1px);      
+  --g-pad: round(calc(16px * var(--space-k)), 1px);         
+  --g-pad-lg: round(calc(20px * var(--space-k)), 1px);      
+  --g-stack: round(calc(8px * var(--space-k)), 1px);        
+  --g-stack-lg: round(calc(12px * var(--space-k)), 1px);    
+  --g-item-gap: round(calc(8px * var(--space-k)), 1px);     
+  --g-row-gap: round(calc(10px * var(--space-k)), 1px);     
+  --g-group-gap: round(calc(16px * var(--space-k)), 1px);   
+  --g-icon-gap: var(--icon-gap);
+  --g-row-h: round(calc(34px * var(--space-k)), 1px);       
+  --g-row-h-lg: round(calc(38px * var(--space-k)), 1px);    
+  --g-lane-h: round(calc(56px * var(--space-k)), 1px);      
+  --g-lane-pad-x: round(calc(18px * var(--space-k)), 1px);  
+  --g-lane-pad-y: round(calc(12px * var(--space-k)), 1px);  
+  --g-chip-pad-y: 2px;   
+  --g-chip-pad-x: 8px;
+  --g-badge-pad-y: 4px;  
+  --g-badge-pad-x: 10px;
+  --g-pill-h: 44px;      
+  --g-pill-pad-x: 14px;  
+  --g-stage-pad-t: round(calc(120px * var(--space-k)), 1px);  
+  --g-stage-pad-x: round(calc(32px * var(--space-k)), 1px);
+  --g-stage-pad-b: round(calc(64px * var(--space-k)), 1px);
+  --g-terminal-gap: var(--g-stack);
+  
+  --divider-gap: round(calc(16px * var(--space-k)), 1px);   
+  --cert-h: 40px;        
+  --avatar-sm: 32px;     
+  --avatar: 48px;        
+  --avatar-lg: 64px;     
+  --shadow-room: 8px;
+  --terminal-w-max: 440px;     
+}
+
+.k-mini, .k-stage, .k-window, [data-grafik] {
+  --inset-min: round(calc(12px * var(--space-k)), 1px);     
+  --row-pad-min: round(calc(6px * var(--space-k)), 1px);    
+  --stack-min: round(calc(8px * var(--space-k)), 1px);      
+  --icon-gap: round(calc(8px * var(--space-k)), 1px);       
+  --divider-gap: round(calc(12px * var(--space-k)), 1px);   
+}
+@media (max-width: 767px) {
+  :root { --g-stage-pad-t: round(calc(40px * var(--space-k)), 1px); --g-stage-pad-x: round(calc(16px * var(--space-k)), 1px); --g-stage-pad-b: round(calc(40px * var(--space-k)), 1px); --g-pad-lg: round(calc(16px * var(--space-k)), 1px); }
+}
+
+
+
+:root {
+  --ls-display: var(--lw-head-kopf, 0em);
+  --ls-h2-lg: var(--lw-head-kopf, 0em);
+  --ls-h2: var(--lw-head-kopf, 0em);
+  --ls-stat: var(--lw-head-kopf, 0em);
+  --ls-quote: var(--lw-head-kopf, 0em);
+  --ls-art-h1: var(--lw-text-kopf, 0em);
+  --ls-art-h2: var(--lw-text-kopf, 0em);
+  --ls-pull: var(--lw-quote-kopf, 0em);
+  --ls-lead: var(--lw-lead-text, 0em);
+  --ls-h3: var(--lw-text-text, 0em);
+  --ls-body: var(--lw-text-text, 0em);
+  --ls-body-sm: var(--lw-text-text, 0em);
+  --ls-ui: var(--lw-text-text, 0em);
+}
+:where(h1, h2, h3, h4, h5, h6) { letter-spacing: var(--lw-head-kopf, normal); }
+:where(p, li, a, button, label, td, th, dd, dt, figcaption, small, blockquote, input, textarea, select, span, div, b, strong, em, i):where(:not(:is(h1, h2, h3, h4, h5, h6, [class*="label"], [class*="eyebrow"], [class*="caps"], [class*="kicker"], [class*="badge"], [class*="tag"], [class*="chip"], [class*="logo"], [class*="wordmark"]) *)) { letter-spacing: var(--lw-text-text, normal); }
+
+
+
+:root { --ls-btn-case: calc(var(--ls-ui) + var(--button-track, 0em)); }   
