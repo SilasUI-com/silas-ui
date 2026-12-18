@@ -308,17 +308,32 @@
     });
   }
 
+  var platzQ = [], platzR = 0;
+  function platzBuendeln(m) {
+    if (platzQ.indexOf(m) < 0) platzQ.push(m);
+    if (platzR) return;
+    var raf = window.requestAnimationFrame || function (cb) { return setTimeout(cb, 16); };
+    platzR = raf(function () { platzR = 0; var q = platzQ; platzQ = []; q.map(function (f) { return f(); }).forEach(function (w) { if (w) w(); }); });
+  }
+
+  function uebersprungen(el) { return !!(el.checkVisibility && el.checkVisibility() && !el.checkVisibility({ contentVisibilityAuto: true })); }
+  document.addEventListener("contentvisibilityautostatechange", function (e) {
+    if (e.skipped || !e.target.querySelectorAll) return;
+    e.target.querySelectorAll('.k-tabs[role="tablist"]').forEach(function (l) { if (l._kPlace) l._kPlace(); });
+  }, true);
   function initTabs(list) {
     var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
     var vertical = list.getAttribute("aria-orientation") === "vertical";
     var ind = list.querySelector(".k-tabs__indicator");
-    function place() {
-      if (!ind) return;
+    function messen() {
+      if (!ind || uebersprungen(list)) return null;
       var cur = tabs.filter(function (t) { return t.getAttribute("aria-selected") === "true"; })[0];
-      if (!cur) return;
-      list.style.setProperty("--k-x", (cur.offsetLeft - list.clientLeft) + "px");
-      list.style.setProperty("--k-w", cur.offsetWidth + "px");
+      if (!cur) return null;
+      var x = cur.offsetLeft - list.clientLeft, w = cur.offsetWidth;
+      return function () { list.style.setProperty("--k-x", x + "px"); list.style.setProperty("--k-w", w + "px"); };
     }
+    function place() { platzBuendeln(messen); }
+    list._kPlace = place;
 
     var scroller = list.parentElement && list.parentElement.classList.contains("k-tabs-scroll") ? list.parentElement : null;
     function reveal(t) {
@@ -339,7 +354,8 @@
       });
       gehen.forEach(function (g) { hidePanel(g[0], g[1]); });
       showPanel(panelOf(tabs[i]));
-      if (window.requestAnimationFrame) requestAnimationFrame(function () { place(); reveal(tabs[i]); }); else { place(); reveal(tabs[i]); }
+      var jetzt = function () { var w = messen(); if (w) w(); reveal(tabs[i]); };
+      if (window.requestAnimationFrame) requestAnimationFrame(jetzt); else jetzt();
       if (focus) tabs[i].focus({ preventScroll: true });
       emit(list, i, tabs[i].getAttribute("data-value"), auto);
     }
@@ -573,19 +589,21 @@
     ['.k-window', 480, 800],
     ['.k-carousel', 600, 900]
   ];
+
   function setupBreite(scope) {
-    var ro = RO ? new ResizeObserver(function (en) { en.forEach(function (e) { e.target._kBreite(); }); }) : null;
+    var ro = RO ? new ResizeObserver(function (en) {
+      en.map(function (e) { return [e.target, innerW(e.target)]; }).forEach(function (x) { x[0]._kSetzen(x[1]); });
+    }) : null;
     BREITEN.forEach(function (b) {
       Array.prototype.forEach.call(scope.querySelectorAll(b[0]), function (el) {
         if (el._kBreite) return;
-        el._kBreite = function () {
-          var w = innerW(el);
+        el._kSetzen = function (w) {
           if (!w) return;
           el.classList.toggle('is-kompakt', w < b[1]);
           if (b[2]) el.classList.toggle('is-schmal', w < b[2]);
         };
-        el._kBreite();
-        if (ro) ro.observe(el); else window.addEventListener('resize', el._kBreite);
+        el._kBreite = function () { el._kSetzen(innerW(el)); };
+        if (ro) ro.observe(el); else { el._kBreite(); window.addEventListener('resize', el._kBreite); }
       });
     });
   }
@@ -616,7 +634,16 @@
     return item ? (item.querySelector('.k-accordion__panel') || item) : null;
   }
   document.addEventListener('k:change', function (e) { replay(panelOf(e)); });
-  window.kGrafik = { replay: replay };
+
+  function hosts(scope) {
+    Array.prototype.forEach.call((scope || document).querySelectorAll('.k-wash, .k-blobs'), function (a) {
+      var p = a.parentElement;
+      if (p && !p.classList.contains('k-art-host')) p.classList.add('k-art-host');
+    });
+  }
+  hosts(document);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { hosts(document); });
+  window.kGrafik = { replay: replay, hosts: hosts };
 
   function setupPlay(scope) {
     var boxes = scope.querySelectorAll('[data-k-play]');
@@ -695,8 +722,8 @@
       t.classList.remove('is-reset');
     }
     function snap() { t.classList.add('is-reset'); render(); void track.offsetWidth; t.classList.remove('is-reset'); }
-    snap();
     if (RO) new ResizeObserver(function () { if (t.offsetWidth) snap(); }).observe(t);
+    else snap();
     if (reduce) return;
     window.setInterval(function () {
       if (reduce || !isLive(t) || document.hidden) return;
@@ -1290,6 +1317,16 @@
     return isNaN(n) ? fb : (/ms$/.test(v) ? n : (/s$/.test(v) ? n * 1000 : n));
   }
 
+  function drawerHost(el) {
+    if (el.classList.contains("k-drawer") && el.classList.contains("k-embed") && el.parentElement)
+      el.parentElement.classList.toggle("is-drawer-open", el.classList.contains("is-open"));
+  }
+
+  function drawerHosts() {
+    Array.prototype.forEach.call(document.querySelectorAll(".k-drawer.k-embed.is-open"), drawerHost);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", drawerHosts); else drawerHosts();
+
   function open(el, trigger) {
     if (!el || el.classList.contains("is-open")) return;
     el._kTrigger = trigger || document.activeElement;
@@ -1307,6 +1344,7 @@
       el._kTrigger.setAttribute("aria-expanded", "true");
     }
     el.classList.add("is-open");
+    drawerHost(el);
     el.removeAttribute("inert");
     stack.push(el);
     var first = el.querySelector("[autofocus]") || focusables(el)[0];
@@ -1318,6 +1356,7 @@
   function close(el) {
     if (!el || !el.classList.contains("is-open")) return;
     el.classList.remove("is-open");
+    drawerHost(el);
     stack = stack.filter(function (x) { return x !== el; });
     if (el._kScrim) {
       var s = el._kScrim; el._kScrim = null;

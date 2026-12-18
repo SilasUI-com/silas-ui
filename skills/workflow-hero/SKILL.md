@@ -66,5 +66,5 @@ Every brand file carries both modes; the checker switches `html[data-modus]` its
 - raised surfaces (cards, windows, menus) = `--card`; wells, stages, chips = their recessed roles – depth stays the same in both modes;
 - dark bands and bars use `--dark` / `--on-dark` – they turn **light** in dark mode;
 - device frames, photo underlays, captions over video = `--object*` – they stay dark;
-- pastel art (`.k-wash`, `.k-blobs`) never changes; text directly on art uses `--on-art*`;
+- pastel art (`.k-wash`, `.k-blobs`) never changes; text directly on art uses `--on-art*`; its parent carries `.k-art-host` (the art island; `components.js` adds it on start if missing);
 - no colour cast, and every text/background pair stays readable in both modes (DM1–DM7).

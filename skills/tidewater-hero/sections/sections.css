@@ -273,7 +273,7 @@ a.m-date:hover { background: var(--surface-hover); }
 .m-app--page { min-height: 100dvh; border: 0; border-radius: 0; overflow: visible; }
 .m-app--page > .m-app__side { position: sticky; top: 0; height: 100dvh; overflow-y: auto; }
 .m-app--page .m-app__bar { position: sticky; top: 0; z-index: var(--z-sticky); background: var(--header-glass); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
-.m-app--page .m-app__body { width: 100%; max-width: 1240px; }
+.m-app--page .m-app__body { width: 100%; }   
 @media (max-width: 767px) {
   .m-app--page > .m-app__side { display: flex; position: fixed; inset: auto 0 0 0; z-index: var(--z-sticky); height: auto; overflow: visible; flex-direction: row; gap: 0; padding: 6px var(--gutter) calc(6px + env(safe-area-inset-bottom)); border-right: 0; border-top: var(--line-w) solid var(--line); background: color-mix(in srgb, var(--sunken) 94%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }   
   .m-app--page :is(.m-app__ws, .m-app__me, .m-app__group, .m-app__link small) { display: none; }

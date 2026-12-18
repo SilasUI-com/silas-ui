@@ -11,7 +11,7 @@
 
 /* LIGHT block: on :root AND on every art island (same selector list as the color block in tokens.css), so content on
    brand art keeps its light-mode colors in dark mode. */
-:root, .k-on-art, :has(> .k-wash), :has(> .k-blobs) {
+:root, .k-on-art, .k-art-host {
   /* Fonts (rules/FONTS.md; only families from rules/allowed-fonts.txt) */
   --font-head: "Figtree", "Geist", system-ui, sans-serif;  /* default head font */
   /* Alternative head font – swap with the line above:

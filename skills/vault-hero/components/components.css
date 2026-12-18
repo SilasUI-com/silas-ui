@@ -12,7 +12,8 @@
 html { background: var(--page); color: var(--ink); font: var(--fw-text) var(--fs-body)/var(--lh-body) var(--font-text);
   letter-spacing: var(--ls-body); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
 body { background: var(--page);
-  overflow-wrap: break-word; hyphens: auto; hyphenate-limit-chars: 10 4 4; }   
+  overflow-wrap: break-word; hyphens: manual; }
+:where(html:lang(de)) body { hyphens: auto; hyphenate-limit-chars: 10 4 4; }   
 ::selection { background: color-mix(in srgb, var(--accent) 22%, transparent); }
 
 :where(img, video) { max-width: 100%; height: auto; }

@@ -113,11 +113,13 @@ When: explaining workflows: trigger → steps → result. Node center --x/--y an
 When (measured, `rules/GRAPHICS.md` §27): on pages that are 960 (or narrower) throughout, behind **all** stages and the closing card – there the stage is a framed image in a reading column (measured product, solution and changelog pages: 9 of 9 stages). Never on 1360 pages: there stages are grid cells and gray (home, company, pricing, customer, comparison pages). One surface per page; the pattern type (T21, T28, T29, T30, derived) does not decide. Built from `--g-*-light` (diagonal bands −14 … −24°, blur 24, light glow at the top right), at rest – no drift. As the first child of the stage/card:
 
 ```html
-<div class="k-stage" data-k-play>
+<div class="k-stage k-art-host" data-k-play>
  <div class="k-wash" aria-hidden="true"></div>
  …windows…
 </div>
 ```
+
+Host: the parent of `.k-wash` and `.k-blobs` carries `.k-art-host` (art island: light roles in both modes, `position: relative`, glass button on art). `components.js` adds the class on start where it is missing; for art inserted later call `kGrafik.hosts(scope)`. Never write `:has(>.k-wash)` or similar with an open subject: it restyles the whole page on every DOM insertion.
 
 Rule (applies by function, not by pattern type): gradients and soft color surfaces only with the technique of the measured reference and only per the page rule above. Your own pastel image may replace the wash (`img` cover, radius of the surface).
 
@@ -126,7 +128,7 @@ Rule (applies by function, not by pattern type): gradients and soft color surfac
 When: only where the measured reference shows round, soft color surfaces in the same pattern type (stages and cards of the measured reference carry a pastel image → `.k-wash`). Three blurred pastel surfaces drift in 8 s; labels lie opaquely on top.
 
 ```html
-<div class="k-stage" data-k-play style="min-height:240px">
+<div class="k-stage k-art-host" data-k-play style="min-height:240px">
  <div class="k-blobs"><span></span><span></span><span></span></div>
  <span class="k-glabel k-glabel--float" style="--x:12;--y:24"><span class="k-glabel__dot" data-tone="2"></span>Request understood</span>
  <span class="k-glabel k-glabel--float" style="--x:46;--y:52;animation-delay:-1.4s"><span class="k-glabel__dot" data-tone="6"></span>Customer found</span>

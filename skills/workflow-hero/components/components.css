@@ -305,7 +305,7 @@
 .k-btn--glass:hover,
 .k-btn--glass:active { background: color-mix(in srgb, var(--on-object) 24%, transparent); }
 
-:is(.k-on-art, :has(> .k-wash), :has(> .k-blobs)) .k-btn--glass { background: color-mix(in srgb, var(--art-hi) 60%, transparent); color: var(--on-art); box-shadow: inset 0 0 0 var(--border-w) color-mix(in srgb, var(--on-art) 12%, transparent); }
+:is(.k-on-art, .k-art-host) .k-btn--glass { background: color-mix(in srgb, var(--art-hi) 60%, transparent); color: var(--on-art); box-shadow: inset 0 0 0 var(--border-w) color-mix(in srgb, var(--on-art) 12%, transparent); }
 
 
 .k-btn--link {
@@ -2501,7 +2501,7 @@ a.k-head__eyebrow:focus-visible { outline: none; box-shadow: var(--focus-ring); 
 .k-list--icons .k-list__mark { color: var(--ink); }
 .k-list--grid {                             
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(10rem, calc(50% - var(--sp-6)))), 1fr));   
   column-gap: var(--sp-6);
   row-gap: var(--sp-4);
 }
@@ -3448,7 +3448,7 @@ a.k-head__eyebrow:focus-visible { outline: none; box-shadow: var(--focus-ring); 
 
 
 .k-wash { position: absolute; inset: 0; z-index: 0; overflow: hidden; border-radius: inherit; pointer-events: none; background: var(--art-base); }   
-:where(:has(> .k-wash), :has(> .k-blobs)) { position: relative; }   
+:where(.k-art-host) { position: relative; }   
 .k-wash::before {
   content: "";
   position: absolute;

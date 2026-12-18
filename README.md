@@ -2,11 +2,15 @@
 
 Silas UI gives Claude Code, Codex and Cursor a finished design style for your landing page: a hero or a complete one-pager (hero, features, social proof, CTA band, footer) with tokens, components, section patterns, your brand in light and dark, and a checker that measures the rendered page until it reports "No findings". Free, no account, no API key.
 
-## Same model, same brief
+## Five styles
 
-| Without a style | With silas-ui |
+| | |
 |---|---|
-| ![Hero built without a style](assets/before.webp) | ![Hero built with the Workflow hero kit](assets/after.webp) |
+| ![Workflow hero](assets/hero-workflow.webp) **Workflow** – product stage with app windows | ![Atelier hero](assets/hero-atelier.webp) **Atelier** – dark split band with a tactile art slot |
+| ![Datasheet hero](assets/hero-datasheet.webp) **Datasheet** – technical stage, console, mono labels | ![Vault hero](assets/hero-vault.webp) **Vault** – editorial serif statement, quiet and calm |
+| ![Tidewater hero](assets/hero-tidewater.webp) **Tidewater** – large type over a product window | |
+
+One brand colour (`--brand #4F46E5`) in all five styles: each picture is the style's starter hero after `setup.mjs`, rendered from this repository.
 
 ## Install
 
@@ -35,16 +39,6 @@ then tell the agent: "Read .silas-ui/AGENTS.md and build my hero."
 ```
 It asks at most three things – what the product is, who it is for, your brand colour or logo – then sets up a checked starter hero with your colour in one step, rewrites it for your product and runs the checker (light and dark). Swap the style word to try the same brand in another style: `atelier`, `datasheet`, `tidewater`, `vault`.
 
-## Five styles
-
-| | |
-|---|---|
-| ![Workflow hero](assets/hero-workflow.webp) **Workflow** – product stage with app windows | ![Atelier hero](assets/hero-atelier.webp) **Atelier** – dark split band with a tactile art slot |
-| ![Datasheet hero](assets/hero-datasheet.webp) **Datasheet** – technical stage, console, mono labels | ![Vault hero](assets/hero-vault.webp) **Vault** – editorial serif statement, quiet and calm |
-| ![Tidewater hero](assets/hero-tidewater.webp) **Tidewater** – large type over a product window | |
-
-One brand colour (`--brand #4F46E5`) in all five styles: each picture is the style's starter hero after `setup.mjs`, rendered from this repository.
-
 ## What you get (per style)
 
 - **A one-page landing page:** hero, feature section, social proof, CTA band and footer as a checked starter your AI rewrites for your product.
@@ -64,7 +58,7 @@ One brand colour (`--brand #4F46E5`) in all five styles: each picture is the sty
 | One starter page per style | Pricing, blog, article, dashboard, settings – six example pages |
 | Use in your own and client projects | Client licence, 12 months of updates, support |
 
-Need pricing, a blog or app screens? The full styles are at [silasui.com](https://silasui.com/?utm_source=github&utm_medium=readme&utm_campaign=free-plugin).
+Need pricing, a blog or app screens? The full styles start at $29 (founder price) at [silasui.com](https://silasui.com/?utm_source=github&utm_medium=readme&utm_campaign=free-plugin).
 
 ## Licence
 

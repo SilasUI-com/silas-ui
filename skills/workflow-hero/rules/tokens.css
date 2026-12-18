@@ -1,7 +1,7 @@
 
 
 
-:root, .k-on-art, :has(> .k-wash), :has(> .k-blobs) {
+:root, .k-on-art, .k-art-host {
   color-scheme: light;
   
   
@@ -435,7 +435,7 @@
 .k-mini { --win-inset: var(--sp-3); }
 
 
-:root, .k-on-art, :has(> .k-wash), :has(> .k-blobs) {
+:root, .k-on-art, .k-art-host {
   --tone-1: var(--g-1); --tone-2: var(--g-2); --tone-3: var(--g-3);
   --tone-4: var(--g-4); --tone-5: var(--g-5); --tone-6: var(--g-6);
   --tone-1-tint: var(--g-1-light); --tone-2-tint: var(--g-2-light); --tone-3-tint: var(--g-3-light);
@@ -612,7 +612,7 @@
 
 @media (max-width: 767px) {
   :root {
-    --gutter: var(--sp-6);                 
+    --gutter: min(var(--sp-6), 24px);      
     --section-y: var(--sp-10);             
     --section-y-lg: var(--sp-16);          
     --section-y-xl: var(--sp-16);          

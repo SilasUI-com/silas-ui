@@ -156,5 +156,5 @@ Only needed when the page sets non-essential cookies or loads trackers or embeds
 <main id="main">…</main>
 <footer class="k-footer">… <a href="#cookies" data-k-consent-open>Cookie settings</a> …</footer>
 <div class="k-ctabar" data-k-ctabar-hide="#contact"><span class="k-ctabar__text">Pilot from €1,400</span><a class="k-btn" href="#contact">Book a call</a></div>
-<a class="k-btn k-float" href="https://wa.me/493012345678" aria-label="Chat on WhatsApp"><svg class="k-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.992 16.342a2 2 0 0 1.094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></svg>WhatsApp</a>
+<a class="k-btn k-float" href="https://wa.me/493012345678" aria-label="Chat on WhatsApp"><svg class="k-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.992 16.342a2 2 0 0 1.094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></svg>Chat</a>
 ```

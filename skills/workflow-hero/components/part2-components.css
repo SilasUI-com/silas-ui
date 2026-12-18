@@ -1878,7 +1878,7 @@ th[aria-sort="ascending"] .k-sort-down, th[aria-sort="descending"] .k-sort-up { 
 .k-drawer.k-embed { width: var(--k-embed-w, min(var(--drawer-w), 100%)); }   
 @media (max-width: 767px) {   
   .k-drawer.k-embed { width: 100%; }
-  :has(> .k-drawer.k-embed.is-open) > :not(.k-embed) { display: none; }
+  .is-drawer-open > :not(.k-embed) { display: none; }   
 }
 
 

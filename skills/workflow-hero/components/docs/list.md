@@ -130,7 +130,7 @@ When: a dedicated changelog page: date column (sticky) + column 660 with media f
  <article class="k-feed__entry">
  <p class="k-feed__date"><span class="k-feed__day">November 27, 2026</span><span class="k-feed__ver">Version 4.2</span></p>
  <div class="k-feed__body">
- <div class="k-card__media" data-k-play><div class="k-blobs"><span></span><span></span><span></span></div><span class="k-glabel"><span class="k-glabel__dot" data-tone="2"></span>Approvals in chat</span></div>
+ <div class="k-card__media k-art-host" data-k-play><div class="k-blobs"><span></span><span></span><span></span></div><span class="k-glabel"><span class="k-glabel__dot" data-tone="2"></span>Approvals in chat</span></div>
  <h3 class="k-feed__title">Approvals in chat</h3>
  <p class="k-feed__text">Sensitive steps now wait for an okay right in the team chat. Whoever approves sees exactly what will happen beforehand.</p>
  <h4 class="k-feed__sub">More improvements</h4>

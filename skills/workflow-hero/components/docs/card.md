@@ -333,7 +333,7 @@ When: news, posts, video preview. Frame radius 10 with an inner line; without a 
 ```html
 <div class="k-card-grid k-card-grid--2">
  <a class="k-card k-card--media k-card--bare k-card--link" href="#">
- <div class="k-card__media" data-k-play>
+ <div class="k-card__media k-art-host" data-k-play>
  <div class="k-blobs"><span></span><span></span><span></span></div>
  <span class="k-glabel"><span class="k-glabel__dot" data-tone="2"></span>New templates</span>
  </div>
@@ -343,7 +343,7 @@ When: news, posts, video preview. Frame radius 10 with an inner line; without a 
  </div>
  </a>
  <a class="k-card k-card--media k-card--bare k-card--link" href="#">
- <div class="k-card__media" data-k-play>
+ <div class="k-card__media k-art-host" data-k-play>
  <div class="k-blobs k-blobs--fresh"><span></span><span></span><span></span></div>
  <span class="k-glabel"><span class="k-glabel__dot" data-tone="6"></span>Approvals</span>
  </div>
@@ -361,7 +361,7 @@ When: large proof in the carousel. Surface ink, graphic instead of photo, gradie
 
 ```html
 <a class="k-card k-card--media-dark k-card--link" href="#" data-k-play>
- <div class="k-card__bg"><div class="k-blobs"><span></span><span></span><span></span></div></div>
+ <div class="k-card__bg k-art-host"><div class="k-blobs"><span></span><span></span><span></span></div></div>
  <p class="k-mono-figure k-mono-figure--m">€3.2M</p>
  <p class="k-card__text">additional revenue in the first year – with the same team.</p>
  <span class="k-btn k-btn--glass k-btn--sm">View the story <svg class="k-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
